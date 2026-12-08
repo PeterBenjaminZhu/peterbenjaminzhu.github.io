@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>变换、对称性与守恒律 on 学物理的咸鱼</title>
+    <link>https://peterbenjaminzhu.github.io/topics/transformations-symmetries-conservation-laws/</link>
+    <description>Recent content in 变换、对称性与守恒律 on 学物理的咸鱼</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>zh-CN</language>
+    <managingEditor>19973397352@163.com (Peter Benjamin Zhu)</managingEditor>
+    <webMaster>19973397352@163.com (Peter Benjamin Zhu)</webMaster>
+    <copyright>© 2026 Peter Benjamin Zhu</copyright>
+    <lastBuildDate>Wed, 09 Dec 2026 01:59:15 +0800</lastBuildDate><atom:link href="https://peterbenjaminzhu.github.io/topics/transformations-symmetries-conservation-laws/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>镜像对称、宇称与手性——从几何变换到标准模型</title>
+      <link>https://peterbenjaminzhu.github.io/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/</link>
+      <pubDate>Wed, 09 Dec 2026 01:06:56 +0800</pubDate>
+      <author>19973397352@163.com (Peter Benjamin Zhu)</author>
+      <guid>https://peterbenjaminzhu.github.io/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/</guid>
+      <description>从欧氏反射与空间定向出发，讨论宇称、Dirac 与 Weyl 旋量、手性、螺旋度及标准模型中的弱相互作用</description>
+      
+    </item>
+    
+  </channel>
+</rss>

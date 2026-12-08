@@ -9,7 +9,17 @@
     <managingEditor>19973397352@163.com (Peter Benjamin Zhu)</managingEditor>
     <webMaster>19973397352@163.com (Peter Benjamin Zhu)</webMaster>
     <copyright>© 2026 Peter Benjamin Zhu</copyright>
-    <lastBuildDate>Mon, 16 Nov 2026 15:19:24 +0800</lastBuildDate><atom:link href="https://peterbenjaminzhu.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 09 Dec 2026 01:59:15 +0800</lastBuildDate><atom:link href="https://peterbenjaminzhu.github.io/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>镜像对称、宇称与手性——从几何变换到标准模型</title>
+      <link>https://peterbenjaminzhu.github.io/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/</link>
+      <pubDate>Wed, 09 Dec 2026 01:06:56 +0800</pubDate>
+      <author>19973397352@163.com (Peter Benjamin Zhu)</author>
+      <guid>https://peterbenjaminzhu.github.io/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/</guid>
+      <description>从欧氏反射与空间定向出发，讨论宇称、Dirac 与 Weyl 旋量、手性、螺旋度及标准模型中的弱相互作用</description>
+      
+    </item>
     
     <item>
       <title>微分几何入门与广义相对论(1)——集合与拓扑空间</title>

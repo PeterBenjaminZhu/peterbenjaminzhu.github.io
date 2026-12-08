@@ -1,0 +1,3416 @@
+<!doctype html>
+<html
+  lang="zh-CN"
+  dir="ltr"
+  class="scroll-smooth"
+  data-default-appearance="light"
+  data-auto-appearance="true"><head>
+  <meta charset="utf-8">
+  
+    <meta http-equiv="content-language" content="zh-CN">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <meta name="theme-color">
+
+  
+  
+    <title>镜像对称、宇称与手性——从几何变换到标准模型 &middot; 学物理的咸鱼</title>
+    <meta name="title" content="镜像对称、宇称与手性——从几何变换到标准模型 &middot; 学物理的咸鱼">
+  
+
+  
+  
+  
+  
+  
+    
+  
+    
+  
+    
+  
+  
+    <meta name="description" content="从欧氏反射与空间定向出发，讨论宇称、Dirac 与 Weyl 旋量、手性、螺旋度及标准模型中的弱相互作用">
+  
+  
+    <meta name="keywords" content="对称性,手性,QFT,群论,">
+  
+  
+  
+  <link rel="canonical" href="https://peterbenjaminzhu.github.io/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/">
+  
+  
+  
+
+  
+  
+    <meta name="author" content="Peter Benjamin Zhu">
+  
+  
+    
+      
+        
+      
+    
+      
+        
+          <link href="https://github.com/PeterBenjaminZhu" rel="me">
+        
+      
+    
+  
+
+  
+  <meta property="og:url" content="https://peterbenjaminzhu.github.io/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/">
+	<meta property="og:site_name" content="学物理的咸鱼">
+	<meta property="og:title" content="镜像对称、宇称与手性——从几何变换到标准模型">
+	<meta property="og:description" content="从欧氏反射与空间定向出发，讨论宇称、Dirac 与 Weyl 旋量、手性、螺旋度及标准模型中的弱相互作用">
+	<meta property="og:locale" content="zh_CN">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="topics">
+		<meta property="article:published_time" content="2026-12-09T01:06:56+08:00">
+		<meta property="article:modified_time" content="2026-12-09T01:59:15+08:00">
+
+  
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="镜像对称、宇称与手性——从几何变换到标准模型">
+	<meta name="twitter:description" content="从欧氏反射与空间定向出发，讨论宇称、Dirac 与 Weyl 旋量、手性、螺旋度及标准模型中的弱相互作用">
+
+  
+  
+  
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+  
+    
+  
+
+  
+  
+  
+  
+  
+  
+
+  
+
+  
+  
+  
+  
+  
+  
+  
+    
+  
+  
+    
+  
+  
+  <link
+    type="text/css"
+    rel="stylesheet"
+    href="/css/main.bundle.min.afa37b631f158a8ccd4138ab338c7f1292989640ba856de4f1976986832300624bc97612f92be7328e3f938496d1c7931d459db5f2697457e72f3bd9cfbfa1f8.css"
+    integrity="sha512-r6N7Yx8ViozNQTirM4x/EpKYlkC6hW3k8ZdphoMjAGJLyXYS&#43;SvnMo4/k4SW0ceTHUWdtfJpdFfnLzvZz7&#43;h&#43;A==">
+
+  
+  
+  <script
+    type="text/javascript"
+    src="/js/appearance.min.3619055ec357840536b584e638f4fbaff02ffc71abc327cfa25cdd3a1aed7af26697bb83f0d1d4ba9da065a990a91ed98a16ffb570a4ceb29b7e3edea1408612.js"
+    integrity="sha512-NhkFXsNXhAU2tYTmOPT7r/Av/HGrwyfPolzdOhrtevJml7uD8NHUup2gZamQqR7Zihb/tXCkzrKbfj7eoUCGEg=="></script>
+  
+
+
+  
+  
+  
+  
+  
+    
+    <script
+      type="text/javascript"
+      src="/js/zen-mode.min.9814dee9614d32aeb56239d118edfe20acd6231424f9b19c2dd48835038414130a5e946c0d1c9087d60e60e31840c9babfd217e3d4b95643dc8d651a71ccdf4a.js"
+      integrity="sha512-mBTe6WFNMq61YjnRGO3&#43;IKzWIxQk&#43;bGcLdSINQOEFBMKXpRsDRyQh9YOYOMYQMm6v9IX49S5VkPcjWUacczfSg=="></script>
+  
+  
+    
+    <script defer src="/lib/zoom/zoom.min.umd.a527109b68c082a70f3697716dd72a9d5aa8b545cf800cecbbc7399f2ca6f6e0ce3e431f2062b48bbfa47c9ea42822714060bef309be073f49b9c0e30d318d7b.js" integrity="sha512-pScQm2jAgqcPNpdxbdcqnVqotUXPgAzsu8c5nyym9uDOPkMfIGK0i7&#43;kfJ6kKCJxQGC&#43;8wm&#43;Bz9JucDjDTGNew=="></script>
+    
+    <script defer src="/js/medium-zoom.67b71ecf7eecce38673a92244d1ffd93edb5f1aeedd12e725d0f67fe901828fa3562f6a6d64ad290b36b7d7034b8ea16e63486d75d957bcf6a2732923e5d46e6.js" integrity="sha512-Z7cez37szjhnOpIkTR/9k&#43;218a7t0S5yXQ9n/pAYKPo1Yvam1krSkLNrfXA0uOoW5jSG112Ve89qJzKSPl1G5g=="></script>
+  
+  
+  
+  
+    
+    <script
+      type="text/javascript"
+      src="/js/reading-progress.min.5d84577898a2dc0e1ed36baf2acb508e94e0c0f59a7fdeef67c1aa264029d9a17ccaff47182411b19d9de2eec2d6ac67f610f61bd938aa18af177ed66030cff1.js"
+      integrity="sha512-XYRXeJii3A4e02uvKstQjpTgwPWaf97vZ8GqJkAp2aF8yv9HGCQRsZ2d4u7C1qxn9hD2G9k4qhivF37WYDDP8Q=="></script>
+  
+
+  
+  
+  
+    
+  
+  
+    
+    
+    
+  
+  
+    
+  
+  
+  
+  
+  
+  
+  
+    
+    <script
+      defer
+      type="text/javascript"
+      id="script-bundle"
+      src="/js/main.bundle.min.e19599ed404fc68724bcb9446a19faba37e5c3ba051c54a3ee44041d0c963e0351eb4ee60e3c5c86f9735e6c9fb190be0ce6d40c48bcb388a1500be8b46113d8.js"
+      integrity="sha512-4ZWZ7UBPxockvLlEahn6ujflw7oFHFSj7kQEHQyWPgNR607mDjxchvlzXmyfsZC&#43;DObUDEi8s4ihUAvotGET2A=="
+      data-copy="复制"
+      data-copied="已复制"></script>
+  
+
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+    
+  
+  <link rel="icon" href="/images/portrait_hu_f5023edcae1e8526.jpg" type="image/jpeg">
+
+
+  
+
+  
+  <script type="application/ld+json">
+  [{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "articleSection": "系统笔记",
+    "name": "镜像对称、宇称与手性——从几何变换到标准模型",
+    "headline": "镜像对称、宇称与手性——从几何变换到标准模型",
+    
+    "inLanguage": "zh-CN",
+    "url" : "https://peterbenjaminzhu.github.io/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/",
+    "author" : {
+      "@type": "Person",
+      "name": "Peter Benjamin Zhu",
+      "image": "https://peterbenjaminzhu.github.io/images/portrait.jpg",
+      "sameAs": ["https://github.com/PeterBenjaminZhu"]
+    },
+    "copyrightYear": "2026",
+    "dateCreated": "2026-12-09T01:06:56\u002b08:00",
+    "datePublished": "2026-12-09T01:06:56\u002b08:00",
+    
+    "dateModified": "2026-12-09T01:59:15\u002b08:00",
+    
+    "keywords": ["对称性","手性","QFT","群论"],
+    
+    "mainEntityOfPage": "https://peterbenjaminzhu.github.io/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/",
+    "wordCount":  2912 
+  }]
+  </script>
+
+
+
+  
+  
+    
+
+
+
+
+  
+
+  
+  
+
+  
+  
+    
+
+  <meta name="giscus:backlink" content="https://peterbenjaminzhu.github.io/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/">
+
+
+  
+  
+  
+    
+    <script defer src="/js/mobile-inline-math.min.bf269618eef4350cbaad20728598e9cb28ebb67b14b2f17ba66cbc3011bf1ac30c882ef45ee3cb358dd7724b6ee228bf0359451eec3cdab8e341c9e7e3ac4c19.js" integrity="sha512-vyaWGO70NQy6rSByhZjpyyjrtnsUsvF7pmy8MBG/GsMMiC70XuPLNY3Xcktu4ii/A1lFHuw82rjjQcnn46xMGQ=="></script>
+  
+  
+  
+  
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']],
+        tags: 'ams',
+        packages: {'[+]': ["tagformat"]},
+        macros: {},
+        tagformat: {id: (id) => 'eq-' + id.replace(/[^a-zA-Z0-9_.:-]/g, '-')}
+      },
+      loader: {load: ["[tex]/tagformat"]},
+      options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']},
+      chtml: {displayAlign: 'center', adaptiveCSS: false},
+      startup: {
+        pageReady() {
+          return MathJax.startup.defaultPageReady().then(() => {
+            
+            return window.siteWrapInlineMath().then(() => {
+              document.dispatchEvent(new Event('site:math-ready'));
+            });
+            
+          });
+        }
+      }
+    };
+  </script>
+  <script defer src="/vendor/mathjax/es5/tex-mml-chtml.js" id="MathJax-script"></script>
+  
+  <script defer src="/js/equation-links.min.be35510465f1f2e33831d7e329b614ed945d7b5efa8f71daed1682e695f172d26703d9299217685e6b2f9d1cf94f57571a982b8ed4428e142a6bb9ccf66a26a0.js" integrity="sha512-vjVRBGXx8uM4MdfjKbYU7ZRde176j3Ha7RaC5pXxctJnA9kpkhdoXmsvnRz5T1dXGpgrjtRCjhQqa7nM9momoA=="></script>
+
+
+  
+
+  
+  
+</head>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+  
+  <body class="flex flex-col h-screen m-auto leading-7 max-w-7xl px-6 sm:px-14 md:px-24 lg:px-32 text-lg bg-neutral text-neutral-900 dark:bg-neutral-800 dark:text-neutral bf-scrollbar">
+    
+    <div id="the-top" class="absolute flex self-center">
+      <a class="px-3 py-1 text-sm -translate-y-8 rounded-b-lg bg-primary-200 focus:translate-y-0 dark:bg-neutral-600" href="#main-content">
+        <span class="font-bold text-primary-600 pe-2 dark:text-primary-400">&darr;</span>
+        跳过正文
+      </a>
+    </div>
+    <header>
+      
+      
+        
+  <div class="min-h-32"></div>
+  <div class="fixed inset-x-0 top-3 z-100 px-3 sm:top-5 sm:px-6">
+    <div class="relative mx-auto max-w-7xl rounded-2xl border border-neutral-200/80 shadow-lg shadow-neutral-900/5 dark:border-neutral-700/80 [&_img.logo]:max-h-10 [&_img.logo]:max-w-10">
+      <div class="absolute inset-0 -z-10 rounded-2xl bg-neutral/60 backdrop-blur-xl dark:bg-neutral-800/60"></div>
+      <div class="px-3"><div class="main-menu flex items-center w-full gap-2 p-1 pl-0">
+  
+  
+    <a href="/" class="text-base font-medium truncate min-w-0 shrink">
+      学物理的咸鱼
+    </a>
+  
+  <div class="flex items-center ms-auto">
+    <div class="hidden md:flex">
+      <nav aria-label="主导航" class="flex items-center gap-x-5 h-12">
+  
+    
+  
+    <a href="/"  class="flex items-center bf-icon-color-hover" aria-label="首页" title="学物理的咸鱼">
+      
+      <span class="text-sm font-medium break-normal">首页</span>
+    </a>
+  
+
+  
+    <a href="/notes/"  class="flex items-center bf-icon-color-hover" aria-label="独立笔记" title="独立笔记">
+      
+      <span class="text-sm font-medium break-normal">独立笔记</span>
+    </a>
+  
+
+  
+    <a href="/topics/"  class="flex items-center bf-icon-color-hover" aria-label="系统笔记" title="系统笔记">
+      
+      <span class="text-sm font-medium break-normal">系统笔记</span>
+    </a>
+  
+
+  
+    <a href="/research/"  class="flex items-center bf-icon-color-hover" aria-label="研究" title="研究">
+      
+      <span class="text-sm font-medium break-normal">研究</span>
+    </a>
+  
+
+  
+    <a href="/projects/"  class="flex items-center bf-icon-color-hover" aria-label="项目" title="项目">
+      
+      <span class="text-sm font-medium break-normal">项目</span>
+    </a>
+  
+
+  
+    <a href="/about/"  class="flex items-center bf-icon-color-hover" aria-label="关于" title="关于我">
+      
+      <span class="text-sm font-medium break-normal">关于</span>
+    </a>
+  
+
+  
+    <a href="/contact/"  class="flex items-center bf-icon-color-hover" aria-label="联系" title="联系">
+      
+      <span class="text-sm font-medium break-normal">联系</span>
+    </a>
+  
+
+  
+  
+
+  
+  
+    <button id="appearance-switcher" class="site-nav-appearance" type="button" data-site-appearance data-appearance-state="system" data-label-system="跟随系统" data-label-light="浅色" data-label-dark="深色" data-label-format="当前外观：{current}；点击切换为{next}" aria-label="外观" title="外观">
+  <span data-appearance-icon="system" aria-hidden="true"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"></rect><path d="M8 21h8M12 17v4"></path></svg></span>
+  <span data-appearance-icon="light" aria-hidden="true"><span class="relative block icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M256 159.1c-53.02 0-95.1 42.98-95.1 95.1S202.1 351.1 256 351.1s95.1-42.98 95.1-95.1S309 159.1 256 159.1zM509.3 347L446.1 255.1l63.15-91.01c6.332-9.125 1.104-21.74-9.826-23.72l-109-19.7l-19.7-109c-1.975-10.93-14.59-16.16-23.72-9.824L256 65.89L164.1 2.736c-9.125-6.332-21.74-1.107-23.72 9.824L121.6 121.6L12.56 141.3C1.633 143.2-3.596 155.9 2.736 164.1L65.89 256l-63.15 91.01c-6.332 9.125-1.105 21.74 9.824 23.72l109 19.7l19.7 109c1.975 10.93 14.59 16.16 23.72 9.824L256 446.1l91.01 63.15c9.127 6.334 21.75 1.107 23.72-9.822l19.7-109l109-19.7C510.4 368.8 515.6 356.1 509.3 347zM256 383.1c-70.69 0-127.1-57.31-127.1-127.1c0-70.69 57.31-127.1 127.1-127.1s127.1 57.3 127.1 127.1C383.1 326.7 326.7 383.1 256 383.1z"/></svg>
+</span></span>
+  <span data-appearance-icon="dark" aria-hidden="true"><span class="relative block icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M32 256c0-123.8 100.3-224 223.8-224c11.36 0 29.7 1.668 40.9 3.746c9.616 1.777 11.75 14.63 3.279 19.44C245 86.5 211.2 144.6 211.2 207.8c0 109.7 99.71 193 208.3 172.3c9.561-1.805 16.28 9.324 10.11 16.95C387.9 448.6 324.8 480 255.8 480C132.1 480 32 379.6 32 256z"/></svg>
+</span></span>
+</button>
+
+  
+  
+    <button id="search-button" type="button" aria-label="搜索 (/)" class="flex items-center gap-2 rounded-lg border bf-border-color bf-border-color-hover bg-neutral-100/50 px-2 py-1 text-sm text-neutral-500 transition-colors hover:text-primary-600 dark:bg-neutral-800/50 dark:text-neutral-400 dark:hover:text-primary-400" title="搜索 (/)">
+      <span class="relative block icon"><svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="search" class="svg-inline--fa fa-search fa-w-16" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M505 442.7L405.3 343c-4.5-4.5-10.6-7-17-7H372c27.6-35.3 44-79.7 44-128C416 93.1 322.9 0 208 0S0 93.1 0 208s93.1 208 208 208c48.3 0 92.7-16.4 128-44v16.3c0 6.4 2.5 12.5 7 17l99.7 99.7c9.4 9.4 24.6 9.4 33.9 0l28.3-28.3c9.4-9.4 9.4-24.6.1-34zM208 336c-70.7 0-128-57.2-128-128 0-70.7 57.2-128 128-128 70.7 0 128 57.2 128 128 0 70.7-57.2 128-128 128z"/></svg>
+</span>
+      <kbd id="search-shortcut-hint" class="pointer-events-none font-sans text-xs text-neutral-500 dark:text-neutral-400" aria-hidden="true">⌘K</kbd>
+    </button>
+  
+</nav>
+
+
+
+    </div>
+    <div class="flex md:hidden">
+      
+<div class="mobile-header-row relative flex items-center h-14 gap-4">
+  
+    
+
+  
+  
+    <button id="appearance-switcher-mobile" class="site-nav-appearance" type="button" data-site-appearance data-appearance-state="system" data-label-system="跟随系统" data-label-light="浅色" data-label-dark="深色" data-label-format="当前外观：{current}；点击切换为{next}" aria-label="外观" title="外观">
+  <span data-appearance-icon="system" aria-hidden="true"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"></rect><path d="M8 21h8M12 17v4"></path></svg></span>
+  <span data-appearance-icon="light" aria-hidden="true"><span class="relative block icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M256 159.1c-53.02 0-95.1 42.98-95.1 95.1S202.1 351.1 256 351.1s95.1-42.98 95.1-95.1S309 159.1 256 159.1zM509.3 347L446.1 255.1l63.15-91.01c6.332-9.125 1.104-21.74-9.826-23.72l-109-19.7l-19.7-109c-1.975-10.93-14.59-16.16-23.72-9.824L256 65.89L164.1 2.736c-9.125-6.332-21.74-1.107-23.72 9.824L121.6 121.6L12.56 141.3C1.633 143.2-3.596 155.9 2.736 164.1L65.89 256l-63.15 91.01c-6.332 9.125-1.105 21.74 9.824 23.72l109 19.7l19.7 109c1.975 10.93 14.59 16.16 23.72 9.824L256 446.1l91.01 63.15c9.127 6.334 21.75 1.107 23.72-9.822l19.7-109l109-19.7C510.4 368.8 515.6 356.1 509.3 347zM256 383.1c-70.69 0-127.1-57.31-127.1-127.1c0-70.69 57.31-127.1 127.1-127.1s127.1 57.3 127.1 127.1C383.1 326.7 326.7 383.1 256 383.1z"/></svg>
+</span></span>
+  <span data-appearance-icon="dark" aria-hidden="true"><span class="relative block icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M32 256c0-123.8 100.3-224 223.8-224c11.36 0 29.7 1.668 40.9 3.746c9.616 1.777 11.75 14.63 3.279 19.44C245 86.5 211.2 144.6 211.2 207.8c0 109.7 99.71 193 208.3 172.3c9.561-1.805 16.28 9.324 10.11 16.95C387.9 448.6 324.8 480 255.8 480C132.1 480 32 379.6 32 256z"/></svg>
+</span></span>
+</button>
+
+  
+  
+    <button id="search-button-mobile" type="button" aria-label="搜索 (/)" class="flex items-center justify-center bf-icon-color-hover" title="搜索 (/)">
+      <span class="relative block icon"><svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="search" class="svg-inline--fa fa-search fa-w-16" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M505 442.7L405.3 343c-4.5-4.5-10.6-7-17-7H372c27.6-35.3 44-79.7 44-128C416 93.1 322.9 0 208 0S0 93.1 0 208s93.1 208 208 208c48.3 0 92.7-16.4 128-44v16.3c0 6.4 2.5 12.5 7 17l99.7 99.7c9.4 9.4 24.6 9.4 33.9 0l28.3-28.3c9.4-9.4 9.4-24.6.1-34zM208 336c-70.7 0-128-57.2-128-128 0-70.7 57.2-128 128-128 70.7 0 128 57.2 128 128 0 70.7-57.2 128-128 128z"/></svg>
+</span>
+    </button>
+  
+  
+    <input type="checkbox" id="mobile-menu-toggle" autocomplete="off" class="hidden peer">
+    <label for="mobile-menu-toggle" tabindex="0" role="button" aria-expanded="false" aria-controls="mobile-menu-dialog" aria-label="主导航" class="flex items-center justify-center cursor-pointer bf-icon-color-hover">
+      <span class="relative block icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path fill="currentColor" d="M0 96C0 78.33 14.33 64 32 64H416C433.7 64 448 78.33 448 96C448 113.7 433.7 128 416 128H32C14.33 128 0 113.7 0 96zM0 256C0 238.3 14.33 224 32 224H416C433.7 224 448 238.3 448 256C448 273.7 433.7 288 416 288H32C14.33 288 0 273.7 0 256zM416 448H32C14.33 448 0 433.7 0 416C0 398.3 14.33 384 32 384H416C433.7 384 448 398.3 448 416C448 433.7 433.7 448 416 448z"/></svg>
+</span>
+    </label>
+    <div id="mobile-menu-dialog" role="dialog" aria-modal="true" aria-label="主导航" style="scrollbar-gutter: stable;" class="z-50 invisible overflow-y-auto opacity-0 transition-[opacity,visibility] duration-300 peer-checked:visible peer-checked:opacity-100 fixed inset-0 px-6 py-20 bg-neutral-50/97 dark:bg-neutral-900/99 bf-scrollbar">
+      <label for="mobile-menu-toggle" tabindex="0" role="button" aria-expanded="false" aria-controls="mobile-menu-dialog" class="fixed end-8 top-5 z-50 h-12 w-12 rounded-full flex items-center justify-center cursor-pointer select-none bf-icon-color-hover border bf-border-color bf-border-color-hover bg-neutral-50 dark:bg-neutral-900">
+        <span class="sr-only"></span>
+        <span class="relative block icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><path fill="currentColor" d="M310.6 361.4c12.5 12.5 12.5 32.75 0 45.25C304.4 412.9 296.2 416 288 416s-16.38-3.125-22.62-9.375L160 301.3L54.63 406.6C48.38 412.9 40.19 416 32 416S15.63 412.9 9.375 406.6c-12.5-12.5-12.5-32.75 0-45.25l105.4-105.4L9.375 150.6c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L160 210.8l105.4-105.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-105.4 105.4L310.6 361.4z"/></svg>
+</span>
+      </label>
+      <nav aria-label="移动导航" class="mx-auto max-w-md space-y-6">
+        
+  
+    
+    <div class="px-2">
+      <div class="flex items-center gap-4">
+        <a href="/" aria-label="首页"  class="flex grow items-center gap-4 group bf-icon-color-hover text-neutral-700 dark:text-neutral-200">
+          
+          <span title="学物理的咸鱼" class="text-2xl font-bold tracking-tight">首页</span>
+        </a>
+        
+      </div>
+      
+    </div>
+  
+    
+    <div class="px-2">
+      <div class="flex items-center gap-4">
+        <a href="/notes/" aria-label="独立笔记"  class="flex grow items-center gap-4 group bf-icon-color-hover text-neutral-700 dark:text-neutral-200">
+          
+          <span title="独立笔记" class="text-2xl font-bold tracking-tight">独立笔记</span>
+        </a>
+        
+      </div>
+      
+    </div>
+  
+    
+    <div class="px-2">
+      <div class="flex items-center gap-4">
+        <a href="/topics/" aria-label="系统笔记"  class="flex grow items-center gap-4 group bf-icon-color-hover text-neutral-700 dark:text-neutral-200">
+          
+          <span title="系统笔记" class="text-2xl font-bold tracking-tight">系统笔记</span>
+        </a>
+        
+      </div>
+      
+    </div>
+  
+    
+    <div class="px-2">
+      <div class="flex items-center gap-4">
+        <a href="/research/" aria-label="研究"  class="flex grow items-center gap-4 group bf-icon-color-hover text-neutral-700 dark:text-neutral-200">
+          
+          <span title="研究" class="text-2xl font-bold tracking-tight">研究</span>
+        </a>
+        
+      </div>
+      
+    </div>
+  
+    
+    <div class="px-2">
+      <div class="flex items-center gap-4">
+        <a href="/projects/" aria-label="项目"  class="flex grow items-center gap-4 group bf-icon-color-hover text-neutral-700 dark:text-neutral-200">
+          
+          <span title="项目" class="text-2xl font-bold tracking-tight">项目</span>
+        </a>
+        
+      </div>
+      
+    </div>
+  
+    
+    <div class="px-2">
+      <div class="flex items-center gap-4">
+        <a href="/about/" aria-label="关于"  class="flex grow items-center gap-4 group bf-icon-color-hover text-neutral-700 dark:text-neutral-200">
+          
+          <span title="关于我" class="text-2xl font-bold tracking-tight">关于</span>
+        </a>
+        
+      </div>
+      
+    </div>
+  
+    
+    <div class="px-2">
+      <div class="flex items-center gap-4">
+        <a href="/contact/" aria-label="联系"  class="flex grow items-center gap-4 group bf-icon-color-hover text-neutral-700 dark:text-neutral-200">
+          
+          <span title="联系" class="text-2xl font-bold tracking-tight">联系</span>
+        </a>
+        
+      </div>
+      
+    </div>
+  
+
+        
+  
+
+        
+  
+
+      </nav>
+    </div>
+  
+</div>
+
+
+
+
+
+
+
+    </div>
+  </div>
+</div>
+
+
+
+
+  <script>
+    (function () {
+      var mainmenu = document.querySelector(".main-menu");
+      if (!mainmenu) return;
+
+      var path = window.location.pathname;
+      var links = mainmenu.querySelectorAll('a[href="' + path + '"]');
+
+      links.forEach(function (link) {
+        var targets = link.querySelectorAll("span");
+        targets.forEach(function (el) {
+          el.classList.add("active");
+        });
+      });
+    })();
+  </script>
+
+</div>
+    </div>
+  </div>
+
+
+      
+    </header>
+    <div class="relative flex flex-col grow">
+      <main id="main-content" class="grow">
+        
+  
+  
+  
+  
+  
+    
+  
+  
+  
+    <div
+  id="reading-progress"
+  class="fixed left-0 top-0 z-100 h-1 w-0 bg-primary-500 dark:bg-primary-400 print:hidden"
+  aria-hidden="true"></div>
+
+  
+  <article class="site-single site-reading-page">
+    
+      
+        
+
+
+
+
+
+  
+    
+    
+      
+    
+  
+
+
+
+
+
+
+
+
+
+  
+    
+    
+      
+      
+    
+  
+
+
+
+
+
+
+
+  
+
+
+
+    <div id="hero" class="h-[150px] md:h-[200px]"></div>
+  
+  <div
+    id="hero-background"
+    class="fixed inset-x-0 top-0 h-[800px] single_hero_background nozoom">
+    
+    
+    
+    <img
+      id="background-image"
+      src="/images/backgrounds/blue-gold-cosmic_hu_6990d67476efcf98.png"
+      role="presentation"
+      loading="eager"
+      decoding="async"
+      fetchpriority="high"
+      class="absolute inset-0 w-full h-full object-cover"
+       />
+    
+      <div
+        class="absolute inset-0 bg-gradient-to-t from-neutral to-transparent mix-blend-normal dark:from-neutral-800"></div>
+      <div
+        class="absolute inset-0 bg-gradient-to-t from-neutral to-neutral-100 opacity-60 mix-blend-normal dark:from-neutral-800 dark:to-neutral-800"></div>
+    
+  </div>
+
+  
+    
+      <div
+        id="background-blur"
+        class="fixed opacity-0 inset-x-0 top-0 h-full single_hero_background nozoom backdrop-blur-xl bg-neutral-100/75 dark:bg-neutral-800/60"></div>
+      
+      
+      <script
+        type="text/javascript"
+        src="/js/background-blur.min.2b8477cfbdb6843f33fd6f7c9a9a1343c895e878a7b55c32979586e6c6ba1018372c0c66a011abdbd7bc1a912f98ea249043c82bfae8fb04a0f37f854ee1e920.js"
+        integrity="sha512-K4R3z722hD8z/W98mpoTQ8iV6HintVwyl5WG5sa6EBg3LAxmoBGr29e8GpEvmOokkEPIK/ro&#43;wSg83&#43;FTuHpIA=="
+        data-blur-id="background-blur"></script>
+    
+  
+      
+    
+    <header id="single_header" class="site-page-heading">
+      <ol class="text-sm text-neutral-500 dark:text-neutral-400 print:hidden">
+  
+  
+    
+  
+    
+  
+    
+  
+  <li class="hidden">
+    <a class="hover:underline decoration-neutral-300 dark:underline-neutral-600" href="/"
+      >学物理的咸鱼</a
+    ><span class="px-1 text-primary-500">/</span>
+  </li>
+
+  
+  <li class="inline">
+    <a class="hover:underline decoration-neutral-300 dark:underline-neutral-600" href="/topics/"
+      >系统笔记</a
+    ><span class="px-1 text-primary-500">/</span>
+  </li>
+
+  
+  <li class="inline">
+    <a class="hover:underline decoration-neutral-300 dark:underline-neutral-600" href="/topics/transformations-symmetries-conservation-laws/"
+      >变换、对称性与守恒律</a
+    ><span class="px-1 text-primary-500">/</span>
+  </li>
+
+  
+  <li class="hidden">
+    <a class="hover:underline decoration-neutral-300 dark:underline-neutral-600" href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/"
+      >镜像对称、宇称与手性——从几何变换到标准模型</a
+    ><span class="px-1 text-primary-500">/</span>
+  </li>
+
+</ol>
+
+
+      <h1>镜像对称、宇称与手性——从几何变换到标准模型</h1>
+      
+        <div class="site-single-meta">
+
+
+
+
+
+  
+  
+
+
+
+  
+
+  
+  
+  
+    
+  
+
+  
+
+  
+    
+  
+
+  
+
+  
+
+  
+    
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+    
+  
+
+
+  <div class="flex flex-row flex-wrap items-center">
+    
+    
+      <time datetime="2026-12-09T01:06:56&#43;08:00">2026年12月9日</time><span class="px-2 text-primary-500">&middot;</span><span title="预计阅读">14 分钟</span><span class="px-2 text-primary-500">&middot;</span><span class="mb-[2px]">
+  <span
+    id="zen-mode-button"
+    class="text-lg hover:text-primary-500"
+    title="啟用阅读模式"
+    data-title-i18n-disable="啟用阅读模式"
+    data-title-i18n-enable="停用阅读模式">
+    <span class="inline-block align-text-bottom"><span class="relative block icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50" width="50px" height="50px">
+    <path fill="currentColor" d="M 12.980469 4 C 9.1204688 4 5.9804688 7.14 5.9804688 11 L 6 26 L 9.9804688 26 L 9.9804688 11 C 9.9804688 9.35 11.320469 8 12.980469 8 L 40.019531 8 C 41.679531 8 43.019531 9.35 43.019531 11 L 43.019531 39 C 43.019531 40.65 41.679531 42 40.019531 42 L 29 42 C 29 43.54 28.420938 44.94 27.460938 46 L 40.019531 46 C 43.879531 46 47.019531 42.86 47.019531 39 L 47.019531 11 C 47.019531 7.14 43.879531 4 40.019531 4 L 12.980469 4 z M 7 28 C 4.794 28 3 29.794 3 32 L 3 42 C 3 44.206 4.794 46 7 46 L 23 46 C 25.206 46 27 44.206 27 42 L 27 32 C 27 29.794 25.206 28 23 28 L 7 28 z M 7 32 L 23 32 L 23.001953 42 L 7 42 L 7 32 z"/>
+</svg></span></span>
+  </span>
+</span>
+
+    
+
+    
+    
+  </div>
+
+  
+
+  
+  
+
+</div>
+      
+    </header>
+    
+    
+    
+    
+    <section class="site-reading-layout site-has-chapters site-has-toc">
+      
+<aside class="site-chapters">
+  <details class="site-mobile-directory">
+    <summary>专题章节</summary>
+    <nav aria-label="专题章节">
+  <a class="site-topic-title" href="/topics/transformations-symmetries-conservation-laws/">变换、对称性与守恒律</a>
+  <ol>
+    
+    
+      <li><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/" aria-current="page">镜像对称、宇称与手性——从几何变换到标准模型</a></li>
+    
+  </ol>
+</nav>
+
+  </details>
+  <div class="site-desktop-directory">
+    <h2>专题章节</h2>
+    <nav aria-label="专题章节">
+  <a class="site-topic-title" href="/topics/transformations-symmetries-conservation-laws/">变换、对称性与守恒律</a>
+  <ol>
+    
+    
+      <li><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/" aria-current="page">镜像对称、宇称与手性——从几何变换到标准模型</a></li>
+    
+  </ol>
+</nav>
+
+  </div>
+</aside>
+
+      <div class="site-reading-body">
+        <div class="article-content prose dark:prose-invert max-w-none">
+          <p>这份讲义从“把一个东西放到镜子前”开始，最终回答一个更精确的问题：为什么空间定向的翻转，会交换狄拉克场的两个 Weyl 分量，而弱相互作用却不把它们平等对待？沿途需要区分几何映射、对象的对称性、量子态上的算符以及场的表示。它们相互联系，却不是同一个数学对象。</p>
+
+<h2 class="relative group">阅读路径、先修知识与全篇约定
+    <div id="阅读路径先修知识与全篇约定" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#%e9%98%85%e8%af%bb%e8%b7%af%e5%be%84%e5%85%88%e4%bf%ae%e7%9f%a5%e8%af%86%e4%b8%8e%e5%85%a8%e7%af%87%e7%ba%a6%e5%ae%9a" aria-label="锚点">#</a>
+    </span>
+    
+</h2>
+<table>
+	<thead>
+			<tr>
+					<th>章节</th>
+					<th>先修知识</th>
+					<th>本章要建立的联系</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>1—3</td>
+					<td>矩阵、内积、本征值</td>
+					<td>正交变换、定向与反演</td>
+			</tr>
+			<tr>
+					<td>4</td>
+					<td>薛定谔方程、算符、本征态</td>
+					<td>空间映射怎样作用于态</td>
+			</tr>
+			<tr>
+					<td>5</td>
+					<td>叉乘、经典力学、电磁学</td>
+					<td>定向如何影响物理量</td>
+			</tr>
+			<tr>
+					<td>6</td>
+					<td>第4—5章、概率分布</td>
+					<td>赝标量相关怎样检验宇称</td>
+			</tr>
+			<tr>
+					<td>7</td>
+					<td>第1—3、5章</td>
+					<td>几何不可叠合与定向</td>
+			</tr>
+			<tr>
+					<td>8</td>
+					<td>狭义相对论、复矩阵、泡利矩阵</td>
+					<td>Clifford 代数与 Weyl 分解</td>
+			</tr>
+			<tr>
+					<td>9</td>
+					<td>第8章、场的变换</td>
+					<td>宇称怎样连接两种旋量表示</td>
+			</tr>
+			<tr>
+					<td>10</td>
+					<td>第5、8—9章、平面波</td>
+					<td>场的手性与粒子螺旋度</td>
+			</tr>
+			<tr>
+					<td>11</td>
+					<td>第8—10章、拉格朗日量与规范群入门</td>
+					<td>表示不对称怎样造成宇称破缺</td>
+			</tr>
+			<tr>
+					<td>12</td>
+					<td>第8—9章、狄拉克共轭</td>
+					<td>系统判断相互作用的宇称</td>
+			</tr>
+			<tr>
+					<td>13—14</td>
+					<td>前十二章</td>
+					<td>统一关系与查阅索引</td>
+			</tr>
+	</tbody>
+</table>
+<p>主线为：线性代数 → 正交变换 → 空间反演 → 宇称算符 → 狄拉克旋量 → 手性与螺旋度 → 弱相互作用。第6章的动力学细节由第11章补充。</p>
+<p>全篇采用右手笛卡尔坐标，欧氏空间列向量用粗体表示；<span class="math inline">\(R\)</span> 是空间矩阵，<span class="math inline">\(\hat P\)</span> 是希尔伯特空间算符，<span class="math inline">\(P_L,P_R\)</span> 是旋量矩阵，不能相互替换。三维反演矩阵记 <span class="math inline">\(P_3=-I_3\)</span>，避免把它与 <span class="math inline">\(P_L\)</span> 混写。</p>
+<p>相对论部分取自然单位 <span class="math inline">\(\hbar=c=1\)</span>、度规 <span class="math inline">\(g_{\mu\nu}=\operatorname{diag}(1,-1,-1,-1)\)</span>。<span class="math inline">\(x^\mu=(t,\mathbf x)\)</span>，<span class="math inline">\(p^\mu=(E,\mathbf p)\)</span>，<span class="math inline">\(p\cdot x=Et-\mathbf p\cdot\mathbf x\)</span>；<span class="math inline">\(\partial_\mu=(\partial_t,\nabla)\)</span>，<span class="math inline">\(\partial^\mu=(\partial_t,-\nabla)\)</span>，重复希腊指标取 <span class="math inline">\(0,1,2,3\)</span> 并求和。正频平面波为 <span class="math inline">\(u(p)e^{-ip\cdot x}\)</span>，负频项为 <span class="math inline">\(v(p)e^{+ip\cdot x}\)</span>。<span class="math inline">\(\epsilon_{123}=+1\)</span>；伽马矩阵与 <span class="math inline">\(\gamma^5\)</span> 的号将在第8章固定。改变度规、<span class="math inline">\(\gamma^5\)</span> 定义或傅里叶号时，应整套变换，不能只移植其中一个符号。</p>
+<p>对场采用主动变换：<span class="math inline">\(\psi&#39;(x)=\hat P\psi(x)\hat P^{-1}\)</span>。这一定义固定本文的算符共轭方向；采用 <span class="math inline">\(\hat P^{-1}\psi\hat P\)</span> 的教材需相应转换相位。对普通空间反演取 <span class="math inline">\(\hat P^2=I\)</span> 的约定，较一般的费米场扩张问题见第4、9章说明。编号用全篇连续的 <code>\tag{n}</code>；未编号的中间算式服务于推导。</p>
+<div id="ch01" style="scroll-margin-top:110px;"></div>
+
+<h2 class="relative group">第一章：对称性的基本概念与数学基础
+    <div id="第一章对称性的基本概念与数学基础" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#%e7%ac%ac%e4%b8%80%e7%ab%a0%e5%af%b9%e7%a7%b0%e6%80%a7%e7%9a%84%e5%9f%ba%e6%9c%ac%e6%a6%82%e5%bf%b5%e4%b8%8e%e6%95%b0%e5%ad%a6%e5%9f%ba%e7%a1%80" aria-label="锚点">#</a>
+    </span>
+    
+</h2>
+
+<h3 class="relative group">1.1 从球、正方形和实验规律出发
+    <div id="11-从球正方形和实验规律出发" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#11-%e4%bb%8e%e7%90%83%e6%ad%a3%e6%96%b9%e5%bd%a2%e5%92%8c%e5%ae%9e%e9%aa%8c%e8%a7%84%e5%be%8b%e5%87%ba%e5%8f%91" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>转动一个没有标记的球，观察到的形状不变；把正方形转过 <span class="math inline">\(90^\circ\)</span>，它的点集也不变；任意不规则石块通常没有这些性质。变化的是各点的位置，保持的是整体对象。这里“没有标记”是条件：画有箭头的球不再拥有全部旋转对称性。</p>
+<blockquote><p>【核心定义】变换（transformation）是指定空间或状态集合上的映射 <span class="math inline">\(T:X\to X\)</span>。本讲义主要考虑可逆变换；一组可复合、包含恒等与逆变换的变换构成群。对象 <span class="math inline">\(S\subset X\)</span> 对 <span class="math inline">\(T\)</span> 对称，是指 <span class="math inline">\(T(S)=S\)</span>；物理理论的对称性则要求变换将允许的物理过程映成具有相同规律和对应概率的过程，并正确变换边界条件和外场。</p>
+</blockquote><p>对称性是“某个对象或理论在某个变换下的性质”。变换存在，不代表它是对称性。任意势场中都能定义 <span class="math inline">\(\mathbf x\mapsto-\mathbf x\)</span>，只有势场满足相应条件时它才是该系统的对称性。</p>
+
+<h3 class="relative group">1.2 主动、被动与坐标变换
+    <div id="12-主动被动与坐标变换" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#12-%e4%b8%bb%e5%8a%a8%e8%a2%ab%e5%8a%a8%e4%b8%8e%e5%9d%90%e6%a0%87%e5%8f%98%e6%8d%a2" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>固定正交基 <span class="math inline">\(\mathbf e_i\)</span>，主动转动物体使 <span class="math inline">\(\mathbf v\mapsto\mathbf v&#39;=R\mathbf v\)</span>。基不动，向量在空间中的方向改变。被动变换则保留同一向量，让新基满足 <span class="math inline">\(\mathbf e&#39;_i=\sum_j\mathbf e_jR_{ji}\)</span>。由 <span class="math inline">\(\sum_i\mathbf e_i v_i=\sum_i\mathbf e&#39;_iv&#39;_i\)</span> 得 <span class="math inline">\(v=Rv&#39;\)</span>，所以</p>
+<div class="math display">\[
+\mathbf v_{\rm active}&#39;=R\mathbf v,\qquad
+\mathbf v_{\rm passive}&#39;=R^{-1}\mathbf v=R^T\mathbf v.
+\tag{1}
+\]</div><p>这里最后一步限于正交 <span class="math inline">\(R\)</span>。若将“坐标变换”直接定义为 <span class="math inline">\(x&#39;=Rx\)</span>，那么它对应的基变化是逆矩阵；不能在不说明定义的情况下声称主动和被动总用同一个矩阵。反射恰好满足 <span class="math inline">\(R^{-1}=R\)</span>，会掩盖这一差别。</p>
+<p>一般坐标变换是同一事件的不同坐标标记 <span class="math inline">\(x&#39;^a=f^a(x)\)</span>，不必线性，也不必保持距离分量的简单形式。把牛顿定律用球坐标重写，是描述的更换；将实验装置实际反转而保持同样的动力学预测，是物理对称性的检验。</p>
+
+<h3 class="relative group">1.3 为什么保持长度导出正交矩阵
+    <div id="13-为什么保持长度导出正交矩阵" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#13-%e4%b8%ba%e4%bb%80%e4%b9%88%e4%bf%9d%e6%8c%81%e9%95%bf%e5%ba%a6%e5%af%bc%e5%87%ba%e6%ad%a3%e4%ba%a4%e7%9f%a9%e9%98%b5" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>对所有实列向量 <span class="math inline">\(\mathbf v\)</span>，要求 <span class="math inline">\(|R\mathbf v|^2=|\mathbf v|^2\)</span>。展开后 <span class="math inline">\(\mathbf v^T(R^TR-I)\mathbf v=0\)</span>。括号内是实对称矩阵：依次取标准基向量得到对角元为零，再取 <span class="math inline">\(\mathbf e_i+\mathbf e_j\)</span> 得非对角元为零。因此</p>
+<div class="math display">\[
+R^TR=I,\quad R^{-1}=R^T,\quad
+1=\det(R^TR)=(\det R)^2,\quad\det R=\pm1.
+\tag{2}
+\]</div><p>【关键公式】这不仅保持长度，也保持内积：<span class="math inline">\((R\mathbf a)\cdot(R\mathbf b)=\mathbf a\cdot\mathbf b\)</span>，故角度不变。它适用于同一欧氏度量下的线性等距变换；平移需要另加向量，不在这个矩阵中。</p>
+<p>三个有序基向量组成矩阵 <span class="math inline">\(B=(\mathbf a\ \mathbf b\ \mathbf c)\)</span>；<span class="math inline">\(\det B\)</span> 的正负表示相对于既定右手基的定向。变换后 <span class="math inline">\(\det(RB)=\det R\det B\)</span>。正行列式保持定向，负行列式翻转定向。体积大小由 <span class="math inline">\(|\det R|\)</span> 控制，不能由“体积未变”推出定向也未变。</p>
+
+<h3 class="relative group">1.4 O(3) 与 SO(3)
+    <div id="14-o3-与-so3" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#14-o3-%e4%b8%8e-so3" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<div class="math display">\[
+O(3)=\{R\in M_3(\mathbb R):R^TR=I\},\qquad
+SO(3)=\{R\in O(3):\det R=1\}.
+\tag{3}
+\]</div><p><span class="math inline">\(M_3(\mathbb R)\)</span> 是实 <span class="math inline">\(3\times3\)</span> 矩阵集合。<span class="math inline">\(SO(3)\)</span> 是三维绕轴的普通旋转群，属于 <span class="math inline">\(O(3)\)</span> 的单位元连通分支；另一分支的行列式是 <span class="math inline">\(-1\)</span>，包含镜面反射与反演。连续改变正交矩阵不能把行列式从 <span class="math inline">\(+1\)</span> 改到 <span class="math inline">\(-1\)</span>，因为途中不能离开 <span class="math inline">\(\{+1,-1\}\)</span>。</p>
+<p>空间反射（reflection）直观上把点送到镜面另一侧的等距位置；其严格矩阵将在第2章导出。行列式为负的正交变换不一定是单次镜面反射，它也可能是反射与旋转的复合。</p>
+
+<h3 class="relative group">本章总结与核心公式
+    <div id="本章总结与核心公式" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#%e6%9c%ac%e7%ab%a0%e6%80%bb%e7%bb%93%e4%b8%8e%e6%a0%b8%e5%bf%83%e5%85%ac%e5%bc%8f" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-1" >(1)</a>区分了物体运动和基变化；式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-2" >(2)</a>适用于欧氏线性等距变换；式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-3" >(3)</a>区分了正交群与普通旋转群。判断物理对称性时还必须检查动力学、外场和边界条件。思考：球的几何旋转对称性是否保证放在非均匀电场中的带电球具有相同的系统对称性？</p>
+<div id="ch02" style="scroll-margin-top:110px;"></div>
+
+<h2 class="relative group">第二章：数学中的镜像反射
+    <div id="第二章数学中的镜像反射" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#%e7%ac%ac%e4%ba%8c%e7%ab%a0%e6%95%b0%e5%ad%a6%e4%b8%ad%e7%9a%84%e9%95%9c%e5%83%8f%e5%8f%8d%e5%b0%84" aria-label="锚点">#</a>
+    </span>
+    
+</h2>
+
+<h3 class="relative group">2.1 二维镜像与坐标轴
+    <div id="21-二维镜像与坐标轴" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#21-%e4%ba%8c%e7%bb%b4%e9%95%9c%e5%83%8f%e4%b8%8e%e5%9d%90%e6%a0%87%e8%bd%b4" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>镜面在二维退化为镜线。关于 <span class="math inline">\(y\)</span> 轴反射，切向坐标 <span class="math inline">\(y\)</span> 不变，法向坐标 <span class="math inline">\(x\)</span> 反号；关于 <span class="math inline">\(x\)</span> 轴则相反：</p>
+<div class="math display">\[
+M_{y\text{-axis}}\binom{x}{y}=
+\begin{pmatrix}-1&amp;0\\0&amp;1\end{pmatrix}\binom{x}{y}=\binom{-x}{y},
+\qquad M_{x\text{-axis}}=\begin{pmatrix}1&amp;0\\0&amp;-1\end{pmatrix}.
+\tag{4}
+\]</div><p>这里的下标明确写“轴”，避免把“法线沿 <span class="math inline">\(x\)</span> 的反射”误叫成“关于 <span class="math inline">\(x\)</span> 轴反射”。</p>
+<p><figure><img
+    class="my-0 rounded-md"
+    loading="lazy"
+    decoding="async"
+    fetchpriority="auto"
+    alt="二维关于y轴的反射"
+    width="1418"
+    height="862"
+    src="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/attachments/chapter-01/Figure01-Plane-Reflection_hu_2c683069dbdc90f5.png"
+    srcset="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/attachments/chapter-01/Figure01-Plane-Reflection_hu_2c683069dbdc90f5.png 800w, /topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/attachments/chapter-01/Figure01-Plane-Reflection_hu_f4da288d61102e24.png 1280w"
+    sizes="(min-width: 768px) 50vw, 65vw"
+    data-zoom-src="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/attachments/chapter-01/Figure01-Plane-Reflection.png"></figure>
+</p>
+<p><strong>图1：二维镜像反射。</strong> 蓝三角形的每个点 <span class="math inline">\((x,y)\)</span> 映为橙三角形的 <span class="math inline">\((-x,y)\)</span>，虚线是镜线 <span class="math inline">\(x=0\)</span>。带标签顶点保留对应关系；这两个位置的对象互为镜像，不意味着单个三角形关于此镜线对称。</p>
+
+<h3 class="relative group">2.2 任意平面的反射：从投影完整构造
+    <div id="22-任意平面的反射从投影完整构造" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#22-%e4%bb%bb%e6%84%8f%e5%b9%b3%e9%9d%a2%e7%9a%84%e5%8f%8d%e5%b0%84%e4%bb%8e%e6%8a%95%e5%bd%b1%e5%ae%8c%e6%95%b4%e6%9e%84%e9%80%a0" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>取三维平面 <span class="math inline">\(\Pi:\mathbf n\cdot\mathbf x=d\)</span>，其中 <span class="math inline">\(\mathbf n\)</span> 是单位法向量，<span class="math inline">\(d\)</span> 是平面到原点的有向距离。点到平面的有向距离是 <span class="math inline">\(s=\mathbf n\cdot\mathbf x-d\)</span>，垂足 <span class="math inline">\(\mathbf x_\parallel=\mathbf x-s\mathbf n\)</span>。反射要求垂足不动、法向位移从 <span class="math inline">\(s\mathbf n\)</span> 变成 <span class="math inline">\(-s\mathbf n\)</span>，于是</p>
+<div class="math display">\[
+\mathbf x&#39;=\mathbf x_\parallel-s\mathbf n
+=\mathbf x-2(\mathbf n\cdot\mathbf x-d)\mathbf n
+=(I-2\mathbf n\mathbf n^T)\mathbf x+2d\mathbf n.
+\tag{5}
+\]</div><p>【重要推导】过原点时 <span class="math inline">\(d=0\)</span>，这是线性矩阵 <span class="math inline">\(M_\mathbf n=I-2\mathbf n\mathbf n^T\)</span>；不过原点时是仿射变换，不能遗漏平移项。非单位法向量 <span class="math inline">\(\mathbf N\)</span> 的写法是 <span class="math inline">\(\mathbf x&#39;=\mathbf x-2(\mathbf N\cdot\mathbf x-D)\mathbf N/(\mathbf N\cdot\mathbf N)\)</span>，其中平面为 <span class="math inline">\(\mathbf N\cdot\mathbf x=D\)</span>。</p>
+<p>令 <span class="math inline">\(Q=\mathbf n\mathbf n^T\)</span>。利用 <span class="math inline">\(\mathbf n^T\mathbf n=1\)</span>，有 <span class="math inline">\(Q^2=Q\)</span>、<span class="math inline">\(Q^T=Q\)</span>。从而 <span class="math inline">\(M^T=M\)</span>，<span class="math inline">\(M^2=I-4Q+4Q^2=I\)</span>，所以 <span class="math inline">\(M^TM=I\)</span>。对任意平面切向量 <span class="math inline">\(\mathbf t\)</span>，<span class="math inline">\(\mathbf n^T\mathbf t=0\)</span> 给出 <span class="math inline">\(M\mathbf t=\mathbf t\)</span>；对法线 <span class="math inline">\(M\mathbf n=-\mathbf n\)</span>。因此本征值为 <span class="math inline">\(1,1,-1\)</span>，乘积给出 <span class="math inline">\(\det M=-1\)</span>。这也说明固定点恰好组成镜面。</p>
+
+<h3 class="relative group">2.3 三个坐标平面及实例
+    <div id="23-三个坐标平面及实例" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#23-%e4%b8%89%e4%b8%aa%e5%9d%90%e6%a0%87%e5%b9%b3%e9%9d%a2%e5%8f%8a%e5%ae%9e%e4%be%8b" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<div class="math display">\[
+M_{yz}=\operatorname{diag}(-1,1,1),\quad
+M_{xz}=\operatorname{diag}(1,-1,1),\quad
+M_{xy}=\operatorname{diag}(1,1,-1).
+\tag{6}
+\]</div><p>例如 <span class="math inline">\(M_{yz}(x,y,z)^T=(-x,y,z)^T\)</span>。只翻一个分量的是单次镜面反射；第3章翻三个分量的是中心反演。</p>
+<p><figure><img
+    class="my-0 rounded-md"
+    loading="lazy"
+    decoding="async"
+    fetchpriority="auto"
+    alt="三维镜面反射"
+    width="1016"
+    height="1070"
+    src="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/attachments/chapter-01/Figure02-Spatial-Reflection_hu_729e9e783aca92f3.png"
+    srcset="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/attachments/chapter-01/Figure02-Spatial-Reflection_hu_729e9e783aca92f3.png 800w, /topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/attachments/chapter-01/Figure02-Spatial-Reflection.png 1280w"
+    sizes="(min-width: 768px) 50vw, 65vw"
+    data-zoom-src="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/attachments/chapter-01/Figure02-Spatial-Reflection.png"></figure>
+</p>
+<p><strong>图2：三维关于 <span class="math inline">\(yz\)</span> 平面的反射。</strong> 半透明区域为 <span class="math inline">\(x=0\)</span>，点 <span class="math inline">\((1,0.7,0.8)\)</span> 与 <span class="math inline">\((-1,0.7,0.8)\)</span> 沿法向对称，<span class="math inline">\(y,z\)</span> 不变。</p>
+<blockquote><p>【核心定义】镜像对象是 <span class="math inline">\(M(S)=\{M\mathbf x:\mathbf x\in S\}\)</span>；镜像对称性是集合相等 <span class="math inline">\(M(S)=S\)</span>。它要求每个原点都有镜像点属于原集合，且反射后没有新增点。由 <span class="math inline">\(M^2=I\)</span>，只证明 <span class="math inline">\(M(S)\subseteq S\)</span> 也足够。镜面对称面是使这一条件成立的平面，不是任意拿来照物体的镜面。</p>
+</blockquote><p>以中心在原点的圆为例，<span class="math inline">\(x^2+y^2=a^2\)</span> 在任意过圆心镜线反射下不变。正方形只有两条中线和两条对角线共四条镜线；非正方形矩形只有两条。等边三角形三条镜线，非等边的等腰三角形一条，不等边三角形没有镜线。无标记立方体有九个镜面：三个通过相对面中心且平行于面的平面，以及六个对角平面。给顶点不同颜色后必须把颜色视为对象结构的一部分，原有对称性可能消失。</p>
+<p>反射翻转定向，普通旋转保持定向；三维反射的固定点为平面，非平凡普通旋转的固定点为转轴。二维两次关于相交镜线的反射是旋转，转角是有向夹角的两倍；这不表示单次反射本身就是旋转。</p>
+
+<h3 class="relative group">本章总结与核心公式
+    <div id="本章总结与核心公式-1" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#%e6%9c%ac%e7%ab%a0%e6%80%bb%e7%bb%93%e4%b8%8e%e6%a0%b8%e5%bf%83%e5%85%ac%e5%bc%8f-1" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-4" >(4)</a>适用于二维坐标轴；式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-5" >(5)</a>是任意平面的完整公式，<span class="math inline">\(d\ne0\)</span> 时不能只用矩阵；式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-6" >(6)</a>是三维坐标镜面。核心判断始终是 <span class="math inline">\(M(S)=S\)</span>，而不是“能画出 <span class="math inline">\(M(S)\)</span>”。思考：一个球被截去不对称的一角后还剩哪些镜面？</p>
+<div id="ch03" style="scroll-margin-top:110px;"></div>
+
+<h2 class="relative group">第三章：中心对称与空间反演
+    <div id="第三章中心对称与空间反演" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#%e7%ac%ac%e4%b8%89%e7%ab%a0%e4%b8%ad%e5%bf%83%e5%af%b9%e7%a7%b0%e4%b8%8e%e7%a9%ba%e9%97%b4%e5%8f%8d%e6%bc%94" aria-label="锚点">#</a>
+    </span>
+    
+</h2>
+
+<h3 class="relative group">3.1 中心点、矩阵与维数
+    <div id="31-中心点矩阵与维数" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#31-%e4%b8%ad%e5%bf%83%e7%82%b9%e7%9f%a9%e9%98%b5%e4%b8%8e%e7%bb%b4%e6%95%b0" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>若点 <span class="math inline">\(\mathbf x\)</span> 和 <span class="math inline">\(\mathbf x&#39;\)</span> 的中点固定为 <span class="math inline">\(\mathbf c\)</span>，则 <span class="math inline">\((\mathbf x+\mathbf x&#39;)/2=\mathbf c\)</span>，所以</p>
+<div class="math display">\[
+I_\mathbf c(\mathbf x)=2\mathbf c-\mathbf x,\qquad
+P_n=-I_n\ (\mathbf c=0),\qquad\det P_n=(-1)^n.
+\tag{7}
+\]</div><p>对象关于 <span class="math inline">\(\mathbf c\)</span> 中心对称，是 <span class="math inline">\(I_\mathbf c(S)=S\)</span>。这是对象的性质；中心反演是映射本身。矩阵 <span class="math inline">\(-I_n\)</span> 的 <span class="math inline">\(n\)</span> 个本征值都是 <span class="math inline">\(-1\)</span>，故行列式是其乘积 <span class="math inline">\((-1)^n\)</span>，也可从每列提出 <span class="math inline">\(-1\)</span> 得到。</p>
+<p>二维普通旋转矩阵 <span class="math inline">\(R(\theta)=\left(\begin{smallmatrix}\cos\theta&amp;-\sin\theta\\\sin\theta&amp;\cos\theta\end{smallmatrix}\right)\)</span>；代入 <span class="math inline">\(\theta=\pi\)</span>，<span class="math inline">\(\sin\pi=0,\cos\pi=-1\)</span>，得到 <span class="math inline">\(R(\pi)=-I_2\)</span>。所以二维中心反演就是绕中心转 <span class="math inline">\(180^\circ\)</span>，行列式为 <span class="math inline">\(+1\)</span>。</p>
+<p>三维 <span class="math inline">\(P_3=-I_3\)</span> 给出</p>
+<div class="math display">\[
+(x,y,z)\mapsto(-x,-y,-z),\qquad
+\det(-I_2)=+1,\qquad\det(-I_3)=-1.
+\tag{8}
+\]</div><p>它不属于 <span class="math inline">\(SO(3)\)</span>，不能由任何普通三维旋转实现，也不能由若干普通旋转复合实现，因为这些矩阵的行列式之积始终为 <span class="math inline">\(+1\)</span>。此外非平凡三维旋转总有固定轴，而反演唯一固定点是原点。这是另一个直观判据。</p>
+<p><figure><img
+    class="my-0 rounded-md"
+    loading="lazy"
+    decoding="async"
+    fetchpriority="auto"
+    alt="空间中心反演与三次反射"
+    width="2011"
+    height="899"
+    src="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/attachments/chapter-01/Figure03-Inversion-and-Composition_hu_9d5df67954046f4f.png"
+    srcset="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/attachments/chapter-01/Figure03-Inversion-and-Composition_hu_9d5df67954046f4f.png 800w, /topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/attachments/chapter-01/Figure03-Inversion-and-Composition_hu_d783c035adfa61.png 1280w"
+    sizes="(min-width: 768px) 50vw, 65vw"
+    data-zoom-src="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/attachments/chapter-01/Figure03-Inversion-and-Composition.png"></figure>
+</p>
+<p><strong>图3：中心反演及其分解。</strong> 左图中原点是两点中点；右图沿三条坐标法向依次反射，展示 <span class="math inline">\(+++\to-++\to--+\to---\)</span> 的符号变化，三次后所有分量反号。右图是分量变化示意，不是时间演化轨迹。</p>
+
+<h3 class="relative group">3.2 三个互相垂直的镜面反射
+    <div id="32-三个互相垂直的镜面反射" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#32-%e4%b8%89%e4%b8%aa%e4%ba%92%e7%9b%b8%e5%9e%82%e7%9b%b4%e7%9a%84%e9%95%9c%e9%9d%a2%e5%8f%8d%e5%b0%84" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>本节用 <span class="math inline">\(R_x=M_{yz}\)</span> 表示“法线沿 <span class="math inline">\(x\)</span>”的反射，而非绕 <span class="math inline">\(x\)</span> 轴旋转；<span class="math inline">\(R_y=M_{xz}\)</span>、<span class="math inline">\(R_z=M_{xy}\)</span> 同理。逐项作用：先 <span class="math inline">\(R_z\)</span> 得 <span class="math inline">\((x,y,-z)\)</span>，再 <span class="math inline">\(R_y\)</span> 得 <span class="math inline">\((x,-y,-z)\)</span>，最后 <span class="math inline">\(R_x\)</span> 得 <span class="math inline">\((-x,-y,-z)\)</span>。因此</p>
+<div class="math display">\[
+R_xR_yR_z=
+\operatorname{diag}(-1,1,1)
+\operatorname{diag}(1,-1,1)
+\operatorname{diag}(1,1,-1)=-I_3=P_3.
+\tag{9}
+\]</div><p>矩阵乘法右侧先作用。本例三个对角矩阵可交换，图3按 <span class="math inline">\(R_x,R_y,R_z\)</span> 的时间次序画也得到相同结果。一般三个法向不正交的反射不能直接使用式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-9" >(9)</a>。对任意共同经过原点的三个正交平面，取法向为正交基，换基矩阵 <span class="math inline">\(U\)</span> 给出 <span class="math inline">\(U(-I_3)U^T=-I_3\)</span>，故结论不依赖坐标轴的选择；共同交于 <span class="math inline">\(\mathbf c\)</span> 时先平移到中心。</p>
+<p>单次反射本征值 <span class="math inline">\((1,1,-1)\)</span>，固定平面；中心反演本征值 <span class="math inline">\((-1,-1,-1)\)</span>，固定中心。它们同属反定向分支，但不是同一个变换。三维任意镜面反射可写成 <span class="math inline">\(M_\mathbf n=P_3\mathcal R_\mathbf n(\pi)\)</span>，其中 <span class="math inline">\(\mathcal R_\mathbf n(\pi)=2\mathbf n\mathbf n^T-I\)</span> 是绕法线转半圈。因此在已知旋转不变的理论中，检验单次镜像与检验宇称等价；没有旋转对称性时不能无条件这样说。</p>
+
+<h3 class="relative group">本章总结与核心公式
+    <div id="本章总结与核心公式-2" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#%e6%9c%ac%e7%ab%a0%e6%80%bb%e7%bb%93%e4%b8%8e%e6%a0%b8%e5%bf%83%e5%85%ac%e5%bc%8f-2" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-7" >(7)</a>适用于任意维和任意中心；式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-8" >(8)</a>强调维数奇偶；式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-9" >(9)</a>要求正交镜面。二维“中心对称”等于半周旋转，三维中心反演则翻转定向。思考：三维平面正方形既有中心反演对称性又有镜面对称性，是否意味着这两个变换相同？</p>
+<div id="ch04" style="scroll-margin-top:110px;"></div>
+
+<h2 class="relative group">第四章：物理中的镜像对称与宇称
+    <div id="第四章物理中的镜像对称与宇称" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#%e7%ac%ac%e5%9b%9b%e7%ab%a0%e7%89%a9%e7%90%86%e4%b8%ad%e7%9a%84%e9%95%9c%e5%83%8f%e5%af%b9%e7%a7%b0%e4%b8%8e%e5%ae%87%e7%a7%b0" aria-label="锚点">#</a>
+    </span>
+    
+</h2>
+
+<h3 class="relative group">4.1 从几何映射到动力学
+    <div id="41-从几何映射到动力学" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#41-%e4%bb%8e%e5%87%a0%e4%bd%95%e6%98%a0%e5%b0%84%e5%88%b0%e5%8a%a8%e5%8a%9b%e5%ad%a6" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>宇称（parity）以时间不变、三维位置反号为几何部分：</p>
+<div class="math display">\[
+x^\mu\mapsto\widetilde x^\mu=\Lambda_P{}^\mu{}_{\nu}x^\nu,
+\qquad \Lambda_P=\operatorname{diag}(1,-1,-1,-1),
+\qquad (t,\mathbf x)\mapsto(t,-\mathbf x).
+\tag{10}
+\]</div><p>经典轨道 <span class="math inline">\(\mathbf x&#39;(t)=-\mathbf x(t)\)</span> 给出 <span class="math inline">\(\mathbf v&#39;=-\mathbf v\)</span>、<span class="math inline">\(\mathbf a&#39;=-\mathbf a\)</span>。若 <span class="math inline">\(m\ddot{\mathbf x}=\mathbf F(\mathbf x,\mathbf v,t)\)</span>，代入变换后的轨道要求 <span class="math inline">\(\mathbf F(-\mathbf x,-\mathbf v,t)=-\mathbf F(\mathbf x,\mathbf v,t)\)</span>，才是同一个固定系统的对称性。例如 <span class="math inline">\(\mathbf F=-k\mathbf x\)</span> 满足；恒定外力 <span class="math inline">\(m\mathbf g\)</span> 在固定 <span class="math inline">\(\mathbf g\)</span> 下不满足。若把产生外场的整个装置也反演，则比较的是两个装置；这与固定背景系统的对称性应分开。</p>
+<p>对保守力，<span class="math inline">\(V(-\mathbf x)=V(\mathbf x)\)</span> 保证 <span class="math inline">\(-\nabla V\)</span> 为奇函数。这里不是说牛顿第二定律的形式本身规定了一切相互作用都具有宇称对称性，而是具体力律与背景也必须符合条件。</p>
+
+<h3 class="relative group">4.2 量子态上的宇称算符
+    <div id="42-量子态上的宇称算符" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#42-%e9%87%8f%e5%ad%90%e6%80%81%e4%b8%8a%e7%9a%84%e5%ae%87%e7%a7%b0%e7%ae%97%e7%ac%a6" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>先考虑无自旋、无额外内部指标的波函数。主动变换在同一点的振幅为原来反演位置的振幅：</p>
+<div class="math display">\[
+(\hat P\psi)(\mathbf x)=\psi(-\mathbf x),\qquad
+\hat P^\dagger=\hat P^{-1},\qquad \hat P^2=I.
+\tag{11}
+\]</div><p>幺正性来自变量替换 <span class="math inline">\(\mathbf y=-\mathbf x\)</span>，积分测度 <span class="math inline">\(d^3x=d^3y\)</span>，故内积不变。作用两次得到 <span class="math inline">\(\psi(-(-\mathbf x))=\psi(\mathbf x)\)</span>；再由幺正性得到 <span class="math inline">\(\hat P^\dagger=\hat P\)</span>。位置与动量算符满足 <span class="math inline">\(\hat P\hat{\mathbf x}\hat P^{-1}=-\hat{\mathbf x}\)</span>、<span class="math inline">\(\hat P\hat{\mathbf p}\hat P^{-1}=-\hat{\mathbf p}\)</span>，后者也可由 <span class="math inline">\(\hat{\mathbf p}=-i\hbar\nabla\)</span> 的链式法则验证。</p>
+<p>【易混淆】几何反演平方为恒等，不独自决定所有量子实现的相位。给波函数额外乘常相位 <span class="math inline">\(\eta\)</span> 后，平方是 <span class="math inline">\(\eta^2\)</span>；普通单粒子问题可选择 <span class="math inline">\(\hat P^2=I\)</span>，得到本章的 <span class="math inline">\(\pm1\)</span> 宇称。在含内部对称性、费米子宇称或 Majorana 条件的扩张讨论中，应先指定群的实现，不能把本章相位约定当作普遍证明。</p>
+<p>若 <span class="math inline">\(\hat P|\psi\rangle=\pi|\psi\rangle\)</span>，非零态上再次作用得到 <span class="math inline">\(|\psi\rangle=\pi^2|\psi\rangle\)</span>。于是</p>
+<div class="math display">\[
+\hat P|\psi\rangle=\pi|\psi\rangle,\qquad\pi^2=1,
+\qquad \pi=+1\ \text{或}\ -1.
+\tag{12}
+\]</div><p><span class="math inline">\(\pi\)</span> 是宇称本征值，不是圆周率。<span class="math inline">\(+1\)</span> 表示偶波函数，<span class="math inline">\(-1\)</span> 表示奇波函数。一般态是两种宇称的叠加，不一定有确定宇称；<span class="math inline">\(\frac12(I\pm\hat P)\)</span> 把它投影到两个子空间。</p>
+
+<h3 class="relative group">4.3 宇称守恒与时间演化的等价条件
+    <div id="43-宇称守恒与时间演化的等价条件" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#43-%e5%ae%87%e7%a7%b0%e5%ae%88%e6%81%92%e4%b8%8e%e6%97%b6%e9%97%b4%e6%bc%94%e5%8c%96%e7%9a%84%e7%ad%89%e4%bb%b7%e6%9d%a1%e4%bb%b6" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>对无显式时间依赖的哈密顿量 <span class="math inline">\(\hat H\)</span>，宇称是该动力学的对称性，意为 <span class="math inline">\(\hat P\hat H\hat P^{-1}=\hat H\)</span>，即</p>
+<div class="math display">\[
+[\hat H,\hat P]=0,\qquad
+U(t)=e^{-i\hat Ht/\hbar},\qquad [U(t),\hat P]=0.
+\tag{13}
+\]</div><p>【重要推导】由 <span class="math inline">\([H,P]=0\)</span> 逐次得 <span class="math inline">\([H^n,P]=0\)</span>，指数的幂级数也对易（无界算符需使用保持定义域的对称性与谱演算表述）。反过来，若对所有 <span class="math inline">\(t\)</span> 有 <span class="math inline">\([U(t),P]=0\)</span>，在 <span class="math inline">\(t=0\)</span> 求导得 <span class="math inline">\([-iH/\hbar,P]=0\)</span>。若初态宇称为 <span class="math inline">\(\pi\)</span>，则 <span class="math inline">\(P U(t)|\psi\rangle=U(t)P|\psi\rangle=\pi U(t)|\psi\rangle\)</span>，时间演化不会混入另一宇称。</p>
+<p>任意态的期望值也满足</p>
+<div class="math display">\[
+\frac{d}{dt}\langle\hat P\rangle
+=\frac{i}{\hbar}\langle[\hat H,\hat P]\rangle=0.
+\tag{14}
+\]</div><p>推导是将 <span class="math inline">\(i\hbar\partial_t|\psi\rangle=H|\psi\rangle\)</span> 及其伴随代入期望值的乘积求导。若 <span class="math inline">\(P\)</span> 本身显含时间，需加 <span class="math inline">\(\langle\partial_tP\rangle\)</span>；若 <span class="math inline">\(H(t)\)</span> 含时，要求每个时刻 <span class="math inline">\([H(t),P]=0\)</span>，时间排序演化仍与 <span class="math inline">\(P\)</span> 对易。仅在某一个态上期望值不变，不足以推出算符对易。</p>
+
+<h3 class="relative group">4.4 完整实例：一维谐振子
+    <div id="44-完整实例一维谐振子" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#44-%e5%ae%8c%e6%95%b4%e5%ae%9e%e4%be%8b%e4%b8%80%e7%bb%b4%e8%b0%90%e6%8c%af%e5%ad%90" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>取 <span class="math inline">\(H=p^2/(2m)+m\omega^2x^2/2\)</span>，<span class="math inline">\(m&gt;0,\omega&gt;0\)</span>。宇称使 <span class="math inline">\(x,p\)</span> 都反号，平方不变，故 <span class="math inline">\([H,P]=0\)</span>。定义 <span class="math inline">\(\xi=\sqrt{m\omega/\hbar}\,x\)</span>，归一化本征函数为</p>
+<div class="math display">\[
+\psi_n(x)=\frac{(m\omega/\pi\hbar)^{1/4}}{\sqrt{2^n n!}}
+H_n(\xi)e^{-\xi^2/2},\quad
+E_n=\hbar\omega(n+\tfrac12),\quad P\psi_n=(-1)^n\psi_n.
+\tag{15}
+\]</div><p>此处分母中的 <span class="math inline">\(\pi\)</span> 是圆周率。为说明最后一个结论，Hermite 多项式的 Rodrigues 定义为 <span class="math inline">\(H_n(\xi)=(-1)^n e^{\xi^2}(d/d\xi)^n e^{-\xi^2}\)</span>。高斯为偶函数，每求一次导数就交换奇偶性，所以 <span class="math inline">\(H_n(-\xi)=(-1)^nH_n(\xi)\)</span>；乘上偶高斯得到式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-15" >(15)</a>。基态 <span class="math inline">\(\psi_0\propto e^{-\xi^2/2}\)</span> 为偶，第一激发态 <span class="math inline">\(\psi_1\propto\xi e^{-\xi^2/2}\)</span> 为奇，第二激发态 <span class="math inline">\(\psi_2\propto(4\xi^2-2)e^{-\xi^2/2}\)</span> 为偶。</p>
+<p>另从升降算符看：<span class="math inline">\(a^\dagger=\sqrt{m\omega/(2\hbar)}x-ip/\sqrt{2m\hbar\omega}\)</span>，所以 <span class="math inline">\(Pa^\dagger P^{-1}=-a^\dagger\)</span>，而 <span class="math inline">\(|n\rangle=(a^\dagger)^n|0\rangle/\sqrt{n!}\)</span>，每次激发翻转一次宇称。奇波函数的概率密度仍为偶：<span class="math inline">\(|\psi_1(-x)|^2=|\psi_1(x)|^2\)</span>；负号关乎振幅与干涉，不表示负概率。</p>
+<p>若 <span class="math inline">\(|\psi(0)\rangle=c_0|0\rangle+c_1|1\rangle\)</span>，两个分量分别乘能量相位，<span class="math inline">\(\langle P\rangle=|c_0|^2-|c_1|^2\)</span> 恒定，但该态一般不是宇称本征态。非简并能级必可取确定宇称；有简并时应在能量子空间内再对角化 <span class="math inline">\(P\)</span>，不能声称每个任意选取的能量本征矢都自动是宇称本征矢。</p>
+
+<h3 class="relative group">本章总结与核心公式
+    <div id="本章总结与核心公式-3" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#%e6%9c%ac%e7%ab%a0%e6%80%bb%e7%bb%93%e4%b8%8e%e6%a0%b8%e5%bf%83%e5%85%ac%e5%bc%8f-3" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-10" >(10)</a>是时空几何部分，式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-11" >(11)</a>—(12)采用普通 <span class="math inline">\(P^2=1\)</span> 的量子实现，式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-13" >(13)</a>—(14)给出守恒的动力学条件，式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-15" >(15)</a>展示谐振子偶奇交替。宇称是离散对称性，宇称守恒并不需要直接套用连续变换的 Noether 定理。</p>
+<div id="ch05" style="scroll-margin-top:110px;"></div>
+
+<h2 class="relative group">第五章：极向量、轴向量与赝标量
+    <div id="第五章极向量轴向量与赝标量" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#%e7%ac%ac%e4%ba%94%e7%ab%a0%e6%9e%81%e5%90%91%e9%87%8f%e8%bd%b4%e5%90%91%e9%87%8f%e4%b8%8e%e8%b5%9d%e6%a0%87%e9%87%8f" aria-label="锚点">#</a>
+    </span>
+    
+</h2>
+
+<h3 class="relative group">5.1 用变换规律定义，而不是用箭头外观区分
+    <div id="51-用变换规律定义而不是用箭头外观区分" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#51-%e7%94%a8%e5%8f%98%e6%8d%a2%e8%a7%84%e5%be%8b%e5%ae%9a%e4%b9%89%e8%80%8c%e4%b8%8d%e6%98%af%e7%94%a8%e7%ae%ad%e5%a4%b4%e5%a4%96%e8%a7%82%e5%8c%ba%e5%88%86" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<blockquote><p>【核心定义】对任意 <span class="math inline">\(R\in O(3)\)</span>，极向量（polar vector）满足 <span class="math inline">\(\mathbf v&#39;=R\mathbf v\)</span>，轴向量（axial vector，也称 pseudovector，赝矢量）满足 <span class="math inline">\(\mathbf a&#39;=\det(R)R\mathbf a\)</span>；普通标量满足 <span class="math inline">\(s&#39;=s\)</span>，赝标量（pseudoscalar）满足 <span class="math inline">\(q&#39;=\det(R)q\)</span>。这是同一点对应的分量规律；场还须把自变量改成 <span class="math inline">\(R^{-1}\mathbf x\)</span>。</p>
+</blockquote><p>旋转下两类向量相同，反射下才可区分。质量、电荷是普通标量的例子；电荷在宇称下不变，电荷共轭是另一种操作。</p>
+
+<h3 class="relative group">5.2 叉乘变换的逐步推导
+    <div id="52-叉乘变换的逐步推导" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#52-%e5%8f%89%e4%b9%98%e5%8f%98%e6%8d%a2%e7%9a%84%e9%80%90%e6%ad%a5%e6%8e%a8%e5%af%bc" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>设 <span class="math inline">\(\mathbf A,\mathbf B\)</span> 是极向量。叉乘分量为 <span class="math inline">\((\mathbf A\times\mathbf B)_i=\epsilon_{ijk}A_jB_k\)</span>。行列式的定义给出
+<span class="math inline">\(\epsilon_{ijk}R_{ia}R_{jb}R_{kc}=\det(R)\epsilon_{abc}\)</span>。
+用正交性把一个 <span class="math inline">\(R\)</span> 移到另一边，得到
+<span class="math inline">\(\epsilon_{ijk}R_{ja}R_{kb}=\det(R)R_{ic}\epsilon_{cab}\)</span>，所以</p>
+<div class="math display">\[
+[(R\mathbf A)\times(R\mathbf B)]_i
+=\epsilon_{ijk}R_{ja}R_{kb}A_aB_b
+=\det(R)R_{ic}\epsilon_{cab}A_aB_b,
+\quad
+(R\mathbf A)\times(R\mathbf B)=\det(R)R(\mathbf A\times\mathbf B).
+\tag{16}
+\]</div><p>【物理解释】叉乘法向按右手规则选取。反射会把有序二向量的定向翻转，所以不能仅把结果当成普通箭头乘 <span class="math inline">\(R\)</span>。这里 <span class="math inline">\(R\)</span> 必须正交；一般可逆矩阵 <span class="math inline">\(A\)</span> 的相应公式是 <span class="math inline">\(\det(A)A^{-T}(\mathbf u\times\mathbf v)\)</span>。</p>
+<p>角动量 <span class="math inline">\(\mathbf L=\mathbf r\times\mathbf p\)</span> 的两个因子都是极向量，故是轴向量。反演下 <span class="math inline">\(\mathbf r&#39;=-\mathbf r\)</span>、<span class="math inline">\(\mathbf p&#39;=-\mathbf p\)</span>，双线性给出</p>
+<div class="math display">\[
+\mathbf L&#39;=(-\mathbf r)\times(-\mathbf p)=\mathbf L,
+\qquad \mathbf S&#39;=\mathbf S.
+\tag{17}
+\]</div><p>自旋 <span class="math inline">\(\mathbf S\)</span> 是内禀角动量，不能解释成小球自转的 <span class="math inline">\(\mathbf r\times\mathbf p\)</span>。其轴性可由旋转生成元推出：宇称与所有普通旋转可交换，<span class="math inline">\(P e^{-i\boldsymbol\theta\cdot\mathbf J}P^{-1}=e^{-i\boldsymbol\theta\cdot\mathbf J}\)</span>，对 <span class="math inline">\(\theta_i\)</span> 求导得 <span class="math inline">\(P J_iP^{-1}=J_i\)</span>；再减去同样不变的轨道角动量，得到 <span class="math inline">\(P S_iP^{-1}=S_i\)</span>。这假设讨论的态空间包含宇称作用所需的表示，并不声称哈密顿量一定宇称守恒。</p>
+<p><figure><img
+    class="my-0 rounded-md"
+    loading="lazy"
+    decoding="async"
+    fetchpriority="auto"
+    alt="极向量和轴向量"
+    width="1746"
+    height="699"
+    src="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/attachments/chapter-01/Figure04-Polar-and-Axial_hu_f6b552a6bd1ba094.png"
+    srcset="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/attachments/chapter-01/Figure04-Polar-and-Axial_hu_f6b552a6bd1ba094.png 800w, /topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/attachments/chapter-01/Figure04-Polar-and-Axial_hu_a8ffce8282b69e96.png 1280w"
+    sizes="(min-width: 768px) 50vw, 65vw"
+    data-zoom-src="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/attachments/chapter-01/Figure04-Polar-and-Axial.png"></figure>
+</p>
+<p><strong>图4：反演下极向量与轴向量。</strong> 两栏使用同一坐标轴；位置箭头反号，轴向自旋箭头不变。两个箭头是不同类型的量，不能仅凭画成箭头便采用相同变换。</p>
+
+<h3 class="relative group">5.3 从洛伦兹力推导 E 和 B
+    <div id="53-从洛伦兹力推导-e-和-b" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#53-%e4%bb%8e%e6%b4%9b%e4%bc%a6%e5%85%b9%e5%8a%9b%e6%8e%a8%e5%af%bc-e-%e5%92%8c-b" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>取电荷 <span class="math inline">\(q\)</span> 为宇称偶标量，洛伦兹力是</p>
+<div class="math display">\[
+\mathbf F=q(\mathbf E+\mathbf v\times\mathbf B).
+\tag{18}
+\]</div><p>质量不变，<span class="math inline">\(\mathbf F&#39;=m\mathbf a&#39;=-\mathbf F\)</span>，<span class="math inline">\(\mathbf v&#39;=-\mathbf v\)</span>。先取瞬时静止测试电荷 <span class="math inline">\(\mathbf v=0\)</span>，得 <span class="math inline">\(q\mathbf E&#39;=-q\mathbf E\)</span>，故 <span class="math inline">\(\mathbf E&#39;=-\mathbf E\)</span>。再用任意速度比较磁项，要求 <span class="math inline">\((-\mathbf v)\times\mathbf B&#39;=-\mathbf v\times\mathbf B\)</span>。对所有 <span class="math inline">\(\mathbf v\)</span> 成立意味着 <span class="math inline">\(\mathbf B&#39;=\mathbf B\)</span>；若差向量非零，总能选一个与它不平行的速度使叉乘非零。因而</p>
+<div class="math display">\[
+\mathbf E&#39;(t,\mathbf x)=-\mathbf E(t,-\mathbf x),\qquad
+\mathbf B&#39;(t,\mathbf x)=+\mathbf B(t,-\mathbf x).
+\tag{19}
+\]</div><p>对一般 <span class="math inline">\(R\)</span>，同样比较力得 <span class="math inline">\(E&#39;=RE\)</span>、<span class="math inline">\(B&#39;=\det(R)RB\)</span>。这是经典电磁学且不引入磁荷时的标准分类；洛伦兹力的协变形式与 Maxwell 方程相容。不能因固定电磁背景不对称就说电磁基本作用律违反宇称。</p>
+
+<h3 class="relative group">5.4 点积也可能是赝标量
+    <div id="54-点积也可能是赝标量" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#54-%e7%82%b9%e7%a7%af%e4%b9%9f%e5%8f%af%e8%83%bd%e6%98%af%e8%b5%9d%e6%a0%87%e9%87%8f" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>轴向量与极向量的点积满足</p>
+<div class="math display">\[
+\mathbf S&#39;\cdot\mathbf p&#39;=
+\det(R)(R\mathbf S)\cdot(R\mathbf p)
+=\det(R)\mathbf S\cdot\mathbf p.
+\tag{20}
+\]</div><p>因此 <span class="math inline">\(\mathbf S\cdot\mathbf p\)</span> 是赝标量；“点积”只保证旋转标量，不自动保证反射偶性。<span class="math inline">\(\mathbf E\cdot\mathbf B\)</span> 同样是赝标量；<span class="math inline">\(\mathbf E^2,\mathbf B^2\)</span> 是标量；两个轴向量的点积也是标量。</p>
+
+<h3 class="relative group">本章总结与核心公式
+    <div id="本章总结与核心公式-4" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#%e6%9c%ac%e7%ab%a0%e6%80%bb%e7%bb%93%e4%b8%8e%e6%a0%b8%e5%bf%83%e5%85%ac%e5%bc%8f-4" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-16" >(16)</a>控制所有叉乘的定向号；式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-17" >(17)</a>区分轨道与内禀角动量的由来；式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-18" >(18)</a>—(19)给出电磁场性质；式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-20" >(20)</a>是螺旋度和吴实验相关项的基础。思考：<span class="math inline">\(\mathbf E\times\mathbf B\)</span> 为什么是极向量？将两类向量的变换代入式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-16" >(16)</a>即可回答。</p>
+<div id="ch06" style="scroll-margin-top:110px;"></div>
+
+<h2 class="relative group">第六章：宇称破缺及其物理实验
+    <div id="第六章宇称破缺及其物理实验" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#%e7%ac%ac%e5%85%ad%e7%ab%a0%e5%ae%87%e7%a7%b0%e7%a0%b4%e7%bc%ba%e5%8f%8a%e5%85%b6%e7%89%a9%e7%90%86%e5%ae%9e%e9%aa%8c" aria-label="锚点">#</a>
+    </span>
+    
+</h2>
+
+<h3 class="relative group">6.1 历史问题究竟是什么
+    <div id="61-历史问题究竟是什么" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#61-%e5%8e%86%e5%8f%b2%e9%97%ae%e9%a2%98%e7%a9%b6%e7%ab%9f%e6%98%af%e4%bb%80%e4%b9%88" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>宇称守恒曾因强、电磁过程的成功经验被广泛假定。1956年李政道和杨振宁在 <em>Question of Parity Conservation in Weak Interactions</em> 中审查弱衰变的实验证据并提出检验方案；他们的工作不是从数学上证明宇称必须破缺，而是指出必须由实验决定。<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#ref-r1" >[R1]</a></p>
+<p>吴健雄、Ambler、Hayward、Hoppes、Hudson 在1956年底进行低温定向钴-60实验，论文发表于1957年。<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#ref-r2" >[R2]</a> 对实验原理与装置的历史说明可核对 NIST 记录。<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#ref-r3" >[R3]</a> 下述角分布形式是为说明宇称判据而写出的常用物理模型，不是对原始数据的重新拟合。</p>
+
+<h3 class="relative group">6.2 为什么要极化原子核
+    <div id="62-为什么要极化原子核" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#62-%e4%b8%ba%e4%bb%80%e4%b9%88%e8%a6%81%e6%9e%81%e5%8c%96%e5%8e%9f%e5%ad%90%e6%a0%b8" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>考察衰变 <span class="math inline">\(^{60}\mathrm{Co}\to{}^{60}\mathrm{Ni}^{*}+e^-+\bar\nu_e\)</span>，随后激发核退激发射 <span class="math inline">\(\gamma\)</span> 光子。若核自旋方向随机，任一方向的偏好会在平均后消失。实验以低温磁性环境使核系综具有净自旋极化；反转极化方向、监测升温后信号与 <span class="math inline">\(\gamma\)</span> 各向异性，有助于区分自旋相关效应与装置接受度。<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#ref-r2" >[R2</a>—<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#ref-r3" >R3]</a></p>
+<p>用 <span class="math inline">\(\mathbf J\)</span> 表示核自旋，量纲单位取 <span class="math inline">\(\hbar=1\)</span>；<span class="math inline">\(J\)</span> 是自旋量子数，定义无量纲极化向量 <span class="math inline">\(\boldsymbol{\mathcal P}=\langle\mathbf J\rangle/J\)</span>。在省略高阶角项、反冲和实验接受度的示意层次，电子方向分布可写为</p>
+<div class="math display">\[
+W(E_e,\widehat{\mathbf p}_e)
+=W_0(E_e)\left[1+A(E_e)\,
+\boldsymbol{\mathcal P}\cdot\frac{\mathbf p_e}{E_e}\right].
+\tag{21}
+\]</div><p><span class="math inline">\(E_e\)</span> 包括电子静质量能；<span class="math inline">\(W_0\)</span> 是无此方向相关的谱因子，<span class="math inline">\(A\)</span> 为无量纲不对称系数。<span class="math inline">\(|\mathbf p_e|/E_e\)</span> 是速度，故括号无量纲。式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-21" >(21)</a>足以展示奇宇称项；精密实验需加入完整核矩阵元、能谱、极化、效率和修正，本文不计算 <span class="math inline">\(A\)</span> 的数值。</p>
+
+<h3 class="relative group">6.3 逐量做宇称变换
+    <div id="63-逐量做宇称变换" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#63-%e9%80%90%e9%87%8f%e5%81%9a%e5%ae%87%e7%a7%b0%e5%8f%98%e6%8d%a2" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>核自旋是轴向量，故 <span class="math inline">\(\boldsymbol{\mathcal P}\mapsto\boldsymbol{\mathcal P}\)</span>；电子动量是极向量，故 <span class="math inline">\(\mathbf p_e\mapsto-\mathbf p_e\)</span>；能量是偶标量。因此相关项为赝标量：</p>
+<div class="math display">\[
+\boldsymbol{\mathcal P}\cdot\mathbf p_e
+\xrightarrow{P}-\boldsymbol{\mathcal P}\cdot\mathbf p_e,
+\quad
+W(\mathbf p_e)-W(-\mathbf p_e)
+=2W_0 A\,\boldsymbol{\mathcal P}\cdot\mathbf p_e/E_e.
+\tag{22}
+\]</div><p>若整个制备环境在反演后等价，且动力学守宇称，则左侧应为零：同一自旋方向下，沿自旋与反自旋发射的概率不能有这一奇项。实验发现电子统计上偏向核自旋相反方向。<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#ref-r2" >[R2</a>—<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#ref-r3" >R3]</a> 这不是“所有电子只能往下”，而是两侧计数不相等。式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-21" >(21)</a>中以正极化轴为参照，对应负的不对称项。</p>
+<p><figure><img
+    class="my-0 rounded-md"
+    loading="lazy"
+    decoding="async"
+    fetchpriority="auto"
+    alt="钴60宇称检验"
+    width="1956"
+    height="1417"
+    src="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/attachments/chapter-01/Figure05-Cobalt60-Parity-Test_hu_497855713004cb86.png"
+    srcset="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/attachments/chapter-01/Figure05-Cobalt60-Parity-Test_hu_497855713004cb86.png 800w, /topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/attachments/chapter-01/Figure05-Cobalt60-Parity-Test_hu_4daff8d6b5899495.png 1280w"
+    sizes="(min-width: 768px) 50vw, 65vw"
+    data-zoom-src="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/attachments/chapter-01/Figure05-Cobalt60-Parity-Test.png"></figure>
+</p>
+<p><strong>图5：钴-60实验的宇称判据与装置原理。</strong> 上栏用 <span class="math inline">\(\mathbf B\)</span> 和 <span class="math inline">\(\langle\mathbf J\rangle\)</span> 表示定向样品，电子计数方向与 <span class="math inline">\(\gamma\)</span> 监测器表示测量通道；这是原理图而非原装置比例复原。下栏蓝箭头是核自旋，橙箭头是较多电子的动量方向。反演保持自旋、反转动量；得到的分布与实测偏好不同。上下两侧计数可通过反转极化比较，不必假定原装置是两个完全对称的电子探测器。</p>
+<p>如果只对一个普通镜面作图，轴向自旋按 <span class="math inline">\(\det(M)M\mathbf J\)</span> 变化，不能把它当极向量照搬。第3章说明，在旋转不变的基本理论中，镜面检验和中心反演检验可互相转换；图5直接采用中心反演，避免“镜中自旋箭头”规则含糊。</p>
+
+<h3 class="relative group">6.4 对基本相互作用与 CP、CPT 的含义
+    <div id="64-对基本相互作用与-cpcpt-的含义" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#64-%e5%af%b9%e5%9f%ba%e6%9c%ac%e7%9b%b8%e4%ba%92%e4%bd%9c%e7%94%a8%e4%b8%8e-cpcpt-%e7%9a%84%e5%90%ab%e4%b9%89" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>常规 QED 的矢量耦合和取 <span class="math inline">\(\theta=0\)</span> 的 QCD 保持宇称；弱相互作用违反宇称。QCD 允许的 <span class="math inline">\(\theta\)</span> 项是额外的强 CP 问题，不能不加条件声称“任何可能的强作用项都守宇称”。实际原子或强子过程也可能含很小的弱作用宇称破缺贡献，不能把实验体系名称直接当作相互作用分类。</p>
+<p>电荷共轭 <span class="math inline">\(C\)</span> 交换粒子与反粒子，宇称 <span class="math inline">\(P\)</span> 反转空间，<span class="math inline">\(CP\)</span> 是复合操作。<span class="math inline">\(P\)</span> 破缺不逻辑蕴含 <span class="math inline">\(CP\)</span> 破缺；带电弱流在适当忽略复相位的模型中可破坏 <span class="math inline">\(P,C\)</span> 而保持 <span class="math inline">\(CP\)</span>。标准模型还可由夸克混合的复相位产生 <span class="math inline">\(CP\)</span> 破缺。<span class="math inline">\(CPT\)</span> 定理在通常的局域、洛伦兹不变、幺正相对论量子场论等假设下成立；吴实验不否定它。各假设和证明留待独立专题。<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#ref-r5" >[R5</a>—<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#ref-r6" >R6]</a></p>
+
+<h3 class="relative group">本章总结与核心公式
+    <div id="本章总结与核心公式-5" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#%e6%9c%ac%e7%ab%a0%e6%80%bb%e7%bb%93%e4%b8%8e%e6%a0%b8%e5%bf%83%e5%85%ac%e5%bc%8f-5" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-21" >(21)</a>是示意角分布，不是精密实验拟合；式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-22" >(22)</a>是宇称检验的核心。需要检验的是轴向自旋与极向动量的相关，而不是核的几何外形。思考：未极化样品测不到这一不对称，能否据此判定弱相互作用守宇称？不能，系综平均可能隐藏奇相关。</p>
+<div id="ch07" style="scroll-margin-top:110px;"></div>
+
+<h2 class="relative group">第七章：几何手性与数学上的手性
+    <div id="第七章几何手性与数学上的手性" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#%e7%ac%ac%e4%b8%83%e7%ab%a0%e5%87%a0%e4%bd%95%e6%89%8b%e6%80%a7%e4%b8%8e%e6%95%b0%e5%ad%a6%e4%b8%8a%e7%9a%84%e6%89%8b%e6%80%a7" aria-label="锚点">#</a>
+    </span>
+    
+</h2>
+
+<h3 class="relative group">7.1 左右手为什么不能靠搬动重合
+    <div id="71-左右手为什么不能靠搬动重合" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#71-%e5%b7%a6%e5%8f%b3%e6%89%8b%e4%b8%ba%e4%bb%80%e4%b9%88%e4%b8%8d%e8%83%bd%e9%9d%a0%e6%90%ac%e5%8a%a8%e9%87%8d%e5%90%88" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>把左手放在镜前，镜像具有右手的指序。保持手的刚性结构，仅靠平移和普通旋转，不能把拇指相对于其他手指的安排反过来。这里比较的是完整三维结构；若允许剪断、穿透、重新装配或任意形变，问题已改变。</p>
+<blockquote><p>【核心定义】对包含形状、标签和材料属性的刚性对象 <span class="math inline">\(S\)</span>，任选一个反定向欧氏等距变换 <span class="math inline">\(M\)</span>。若不存在 <span class="math inline">\(Q\in SO(3)\)</span> 和平移 <span class="math inline">\(\mathbf t\)</span> 使 <span class="math inline">\(QS+\mathbf t=M(S)\)</span>，称 <span class="math inline">\(S\)</span> 为几何手性（geometrically chiral）；若存在，则为非手性（achiral）。</p>
+</blockquote><p>这个定义不依赖选择哪一面镜子，因为任意两个反定向刚性等距变换的复合是保定向的。等价地，对象非手性当且仅当它有某种反定向刚性等距对称性；它可能是旋转反射，而不一定是单一镜面。镜面对称、中心反演对称都是非手性的充分条件；“没有镜面”不是手性的充分条件。</p>
+<p><figure><img
+    class="my-0 rounded-md"
+    loading="lazy"
+    decoding="async"
+    fetchpriority="auto"
+    alt="左右手和三维手性"
+    width="1609"
+    height="1451"
+    src="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/attachments/chapter-01/Figure06-Hands-and-Oriented-Frames_hu_93a788f7b785973c.png"
+    srcset="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/attachments/chapter-01/Figure06-Hands-and-Oriented-Frames_hu_93a788f7b785973c.png 800w, /topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/attachments/chapter-01/Figure06-Hands-and-Oriented-Frames_hu_c9d8e4a8eaeb0f3e.png 1280w"
+    sizes="(min-width: 768px) 50vw, 65vw"
+    data-zoom-src="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/attachments/chapter-01/Figure06-Hands-and-Oriented-Frames.png"></figure>
+</p>
+<p><strong>图6：左右手的镜像关系与带标签四面体。</strong> 上栏为双手掌面朝向观察者的简化轮廓，拇指与指序互换；轮廓只帮助认手，不充当三维不可叠合的证明。下栏以同一顶点发出的三个有序边为刚性结构：仅一个边反向便使三重积从正变负。物理证明依赖三维结构和标签。</p>
+
+<h3 class="relative group">7.2 三重积是有向体积
+    <div id="72-三重积是有向体积" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#72-%e4%b8%89%e9%87%8d%e7%a7%af%e6%98%af%e6%9c%89%e5%90%91%e4%bd%93%e7%a7%af" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>取共同起点的三条极向边 <span class="math inline">\(\mathbf a,\mathbf b,\mathbf c\)</span>，定义</p>
+<div class="math display">\[
+\chi=\mathbf a\cdot(\mathbf b\times\mathbf c)
+=\det(\mathbf a\ \mathbf b\ \mathbf c).
+\tag{23}
+\]</div><p>其绝对值是平行六面体体积；除以 <span class="math inline">\(6\)</span> 是相应四面体体积。向量按标签排序，交换两条边即反号；共面时 <span class="math inline">\(\chi=0\)</span>。</p>
+<p>【重要推导】用式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-16" >(16)</a>和正交性，逐步得到</p>
+<div class="math display">\[
+\begin{aligned}
+\chi&#39;&amp;=(R\mathbf a)\cdot[(R\mathbf b)\times(R\mathbf c)]\\
+&amp;=(R\mathbf a)\cdot[\det(R)R(\mathbf b\times\mathbf c)]\\
+&amp;=\det(R)\mathbf a^TR^TR(\mathbf b\times\mathbf c)
+=\det(R)\chi.
+\end{aligned}
+\tag{24}
+\]</div><p>也可从 <span class="math inline">\(\det(RB)=\det(R)\det B\)</span> 一步检验，但以上展开说明了叉乘与内积各自的作用。对一般可逆线性映射，行列式证明仍成立；对正交变换，<span class="math inline">\(|\chi|\)</span> 还保持不变。</p>
+<p>若三个带标签边构成 <span class="math inline">\(\chi\ne0\)</span> 的刚性结构，旋转与平移不改变 <span class="math inline">\(\chi\)</span>，反定向变换改变符号，故其镜像无法通过刚性搬动重合。这是一个严格的手性判据实例。</p>
+<p>【易混淆】任意挑三个向量得到的 <span class="math inline">\(\chi\)</span> 不是所有无标签几何体的“万能手性指标”。无标签对象可能允许交换等价顶点；单个选择的三重积并不尊重这种等价。<span class="math inline">\(\chi=0\)</span> 也不能证明复杂对象非手性。必须用整体不可叠合定义，或构造尊重对象全部等价关系的指标。</p>
+
+<h3 class="relative group">7.3 分子、螺旋与对称规律
+    <div id="73-分子螺旋与对称规律" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#73-%e5%88%86%e5%ad%90%e8%9e%ba%e6%97%8b%e4%b8%8e%e5%af%b9%e7%a7%b0%e8%a7%84%e5%be%8b" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>四面体中心连接四个不同取代基时，固定标签的有向结构可以出现一对镜像异构体。镜像异构体之间的差别是空间结构，不意味着其基本电磁哈密顿量破坏宇称；相反，宇称可把一个构型映到另一个构型。讨论稳定构型还应考虑化学键、能垒和可能的形变。</p>
+<p>理想螺旋 <span class="math inline">\(\mathbf r(t)=(a\cos t,a\sin t,bt)\)</span>，<span class="math inline">\(a&gt;0,b\ne0\)</span>。关于 <span class="math inline">\(xz\)</span> 平面反射给 <span class="math inline">\((a\cos t,-a\sin t,bt)\)</span>；令 <span class="math inline">\(s=-t\)</span>，写成 <span class="math inline">\((a\cos s,a\sin s,-bs)\)</span>，可见螺距号翻转。左右螺旋标签必须结合固定轴的观察和参数约定，不能仅凭纸面投影猜定。镜面反射与三维中心反演都改变空间定向，因而把手性对象送到相反的手性类别；二者相差一个普通旋转。</p>
+<p>几何手性与旋量手性都对宇称敏感，但对象不同：前者是刚性形状的不可叠合性，后者是洛伦兹群表示的分解。电子不是有一个“左手形状”；手性分量也不是可画成手掌的几何零件。</p>
+
+<h3 class="relative group">本章总结与核心公式
+    <div id="本章总结与核心公式-6" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#%e6%9c%ac%e7%ab%a0%e6%80%bb%e7%bb%93%e4%b8%8e%e6%a0%b8%e5%bf%83%e5%85%ac%e5%bc%8f-6" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-23" >(23)</a>—(24)适用于有序三向量，提供定向的局部指标。几何手性需检查完整对象在保定向刚性运动下的等价性。镜像形状的存在不推出物理规律宇称破缺。思考：无标记球上任取三条不共面半径可得非零三重积，为何球仍非手性？</p>
+<div id="ch08" style="scroll-margin-top:110px;"></div>
+
+<h2 class="relative group">第八章：相对论性量子力学中的手性
+    <div id="第八章相对论性量子力学中的手性" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#%e7%ac%ac%e5%85%ab%e7%ab%a0%e7%9b%b8%e5%af%b9%e8%ae%ba%e6%80%a7%e9%87%8f%e5%ad%90%e5%8a%9b%e5%ad%a6%e4%b8%ad%e7%9a%84%e6%89%8b%e6%80%a7" aria-label="锚点">#</a>
+    </span>
+    
+</h2>
+
+<h3 class="relative group">8.1 从能动关系到狄拉克方程
+    <div id="81-从能动关系到狄拉克方程" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#81-%e4%bb%8e%e8%83%bd%e5%8a%a8%e5%85%b3%e7%b3%bb%e5%88%b0%e7%8b%84%e6%8b%89%e5%85%8b%e6%96%b9%e7%a8%8b" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>自由粒子满足 <span class="math inline">\(E^2=\mathbf p^2+m^2\)</span>。希望找到一阶、局域、对波函数线性的演化方程，取 <span class="math inline">\(H=\boldsymbol\alpha\cdot\mathbf p+\beta m\)</span>，其中 <span class="math inline">\(\alpha_i,\beta\)</span> 是作用于内部复分量的厄米矩阵。要求 <span class="math inline">\(H^2=(\mathbf p^2+m^2)I\)</span>，比较独立的 <span class="math inline">\(p_ip_j,mp_i,m^2\)</span> 系数，得到
+<span class="math inline">\(\{\alpha_i,\alpha_j\}=2\delta_{ij}I\)</span>、<span class="math inline">\(\{\alpha_i,\beta\}=0\)</span>、<span class="math inline">\(\beta^2=I\)</span>。
+定义 <span class="math inline">\(\gamma^0=\beta\)</span>、<span class="math inline">\(\gamma^i=\beta\alpha_i\)</span>，将 <span class="math inline">\(i\partial_t\psi=H\psi\)</span> 左乘 <span class="math inline">\(\beta\)</span>，便得到</p>
+<div class="math display">\[
+(i\gamma^\mu\partial_\mu-m)\psi=0,
+\qquad \{\gamma^\mu,\gamma^\nu\}=2g^{\mu\nu}I_4.
+\tag{25}
+\]</div><p>这是一种动机与代数构造，不是仅从能动关系唯一推出所有自旋物理。复四分量 <span class="math inline">\(\psi\)</span> 是狄拉克旋量（Dirac spinor），不是时空四矢量：它的四个分量由旋量表示矩阵混合，不由洛伦兹矢量矩阵混合。最小复矩阵实现需要四维；二维泡利矩阵只有三个独立无迹方向，不能提供四个相互反对易且平方非零的生成元。</p>
+<p>将 <span class="math inline">\((i\gamma^\mu\partial_\mu+m)\)</span> 作用于式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-25" >(25)</a>，偏导可交换，反对易关系消去反对称部分，得到 <span class="math inline">\((\Box+m^2)\psi=0\)</span>。所以每个分量满足 Klein–Gordon 方程，但反过来任意四个 Klein–Gordon 解不一定满足一阶狄拉克约束。单粒子解释有负频率等局限，量子场论中 <span class="math inline">\(\psi\)</span> 成为算符值场，负频项与反粒子的产生联系起来。<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#ref-r4" >[R4，第4—5章提供课程定位]</a></p>
+
+<h3 class="relative group">8.2 明确写出手性表象
+    <div id="82-明确写出手性表象" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#82-%e6%98%8e%e7%a1%ae%e5%86%99%e5%87%ba%e6%89%8b%e6%80%a7%e8%a1%a8%e8%b1%a1" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>泡利矩阵与记号为</p>
+<div class="math display">\[
+\sigma^1=\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix},\quad
+\sigma^2=\begin{pmatrix}0&amp;-i\\i&amp;0\end{pmatrix},\quad
+\sigma^3=\begin{pmatrix}1&amp;0\\0&amp;-1\end{pmatrix},\quad
+\sigma^\mu=(I_2,\boldsymbol\sigma),\quad
+\bar\sigma^\mu=(I_2,-\boldsymbol\sigma).
+\tag{26}
+\]</div><p><span class="math inline">\(\sigma_i\sigma_j=\delta_{ij}I_2+i\epsilon_{ijk}\sigma_k\)</span>。手性（Weyl）表象取</p>
+<div class="math display">\[
+\gamma^\mu=
+\begin{pmatrix}0&amp;\sigma^\mu\\\bar\sigma^\mu&amp;0\end{pmatrix},\qquad
+\gamma^0=\begin{pmatrix}0&amp;I_2\\I_2&amp;0\end{pmatrix},\qquad
+\gamma^i=\begin{pmatrix}0&amp;\sigma^i\\-\sigma^i&amp;0\end{pmatrix}.
+\tag{27}
+\]</div><p>每个零块都是 <span class="math inline">\(2\times2\)</span>。直接相乘得 <span class="math inline">\((\gamma^0)^2=I_4\)</span>、<span class="math inline">\((\gamma^i)^2=-I_4\)</span>，不同指标反对易，与本文度规一致。<span class="math inline">\(\gamma^{0\dagger}=\gamma^0\)</span>、<span class="math inline">\(\gamma^{i\dagger}=-\gamma^i\)</span>；统一写为 <span class="math inline">\(\gamma^{\mu\dagger}=\gamma^0\gamma^\mu\gamma^0\)</span>。</p>
+
+<h3 class="relative group">8.3 gamma5 的代数：不能只背对角形式
+    <div id="83-gamma5-的代数不能只背对角形式" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#83-gamma5-%e7%9a%84%e4%bb%a3%e6%95%b0%e4%b8%8d%e8%83%bd%e5%8f%aa%e8%83%8c%e5%af%b9%e8%a7%92%e5%bd%a2%e5%bc%8f" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<blockquote><p>【核心定义】固定度规与矩阵乘积次序后，定义</p>
+</blockquote><div class="math display">\[
+\gamma^5=i\gamma^0\gamma^1\gamma^2\gamma^3,
+\quad(\gamma^5)^2=I_4,
+\quad\{\gamma^5,\gamma^\mu\}=0,
+\quad\gamma^{5\dagger}=\gamma^5.
+\tag{28}
+\]</div><p>令 <span class="math inline">\(G=\gamma^0\gamma^1\gamma^2\gamma^3\)</span>。把第二组相同矩阵移到第一组相邻位置，需要 <span class="math inline">\(3+2+1=6\)</span> 次反交换，故
+<span class="math inline">\(G^2=(-1)^6(\gamma^0)^2(\gamma^1)^2(\gamma^2)^2(\gamma^3)^2=-I_4\)</span>。
+于是 <span class="math inline">\((iG)^2=-G^2=I_4\)</span>。对任意固定指标 <span class="math inline">\(\mu\)</span>，将 <span class="math inline">\(\gamma^\mu\)</span> 穿过 <span class="math inline">\(G\)</span> 中其余三个不同矩阵产生 <span class="math inline">\((-1)^3=-1\)</span>，所以 <span class="math inline">\(\gamma^\mu G=-G\gamma^\mu\)</span>，得到反对易关系。</p>
+<p>再取厄米共轭：<span class="math inline">\(G^\dagger=(-\gamma^3)(-\gamma^2)(-\gamma^1)\gamma^0=-\gamma^3\gamma^2\gamma^1\gamma^0=-G\)</span>，因为逆序回原序有六次交换；乘上 <span class="math inline">\(i^*=-i\)</span> 得 <span class="math inline">\(\gamma^{5\dagger}=\gamma^5\)</span>。用式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-27" >(27)</a>逐块相乘，则</p>
+<div class="math display">\[
+\gamma^5=\begin{pmatrix}-I_2&amp;0\\0&amp;I_2\end{pmatrix}.
+\tag{29}
+\]</div><p>所以“左为负，右为正”是本文 <span class="math inline">\(\gamma^5\)</span> 及 <span class="math inline">\(L,R\)</span> 的约定；若教材同时交换 <span class="math inline">\(\gamma^5\)</span> 的号和标签，应比较完整结构。</p>
+
+<h3 class="relative group">8.4 投影算符及其全部基本性质
+    <div id="84-投影算符及其全部基本性质" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#84-%e6%8a%95%e5%bd%b1%e7%ae%97%e7%ac%a6%e5%8f%8a%e5%85%b6%e5%85%a8%e9%83%a8%e5%9f%ba%e6%9c%ac%e6%80%a7%e8%b4%a8" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<div class="math display">\[
+P_L=\frac{I_4-\gamma^5}{2},\qquad
+P_R=\frac{I_4+\gamma^5}{2},\qquad
+\psi_L=P_L\psi,\quad\psi_R=P_R\psi.
+\tag{30}
+\]</div><p>【重要推导】<span class="math inline">\(P_L^2=(I-2\gamma^5+(\gamma^5)^2)/4=(I-\gamma^5)/2=P_L\)</span>，<span class="math inline">\(P_R^2\)</span> 同理；<span class="math inline">\(P_LP_R=(I-(\gamma^5)^2)/4=0=P_RP_L\)</span>；两者之和为 <span class="math inline">\(I\)</span>；由 <span class="math inline">\(\gamma^5\)</span> 厄米得两投影厄米。再乘 <span class="math inline">\(\gamma^5\)</span>，有 <span class="math inline">\(\gamma^5P_L=-P_L\)</span>、<span class="math inline">\(\gamma^5P_R=P_R\)</span>。因此</p>
+<div class="math display">\[
+P_a^2=P_a=P_a^\dagger,\quad P_LP_R=0,\quad
+P_L+P_R=I_4,\quad\psi=\psi_L+\psi_R.
+\tag{31}
+\]</div><p>这里 <span class="math inline">\(a=L,R\)</span>。若写 <span class="math inline">\(\psi=\left(\begin{smallmatrix}\ell\\r\end{smallmatrix}\right)\)</span>，<span class="math inline">\(\ell,r\in\mathbb C^2\)</span>，则</p>
+<div class="math display">\[
+P_L=\begin{pmatrix}I_2&amp;0\\0&amp;0\end{pmatrix},\quad
+P_R=\begin{pmatrix}0&amp;0\\0&amp;I_2\end{pmatrix},\quad
+\psi_L=\begin{pmatrix}\ell_1\\\ell_2\\0\\0\end{pmatrix},\quad
+\psi_R=\begin{pmatrix}0\\0\\r_1\\r_2\end{pmatrix}.
+\tag{32}
+\]</div><p><span class="math inline">\(\ell\)</span> 和 <span class="math inline">\(r\)</span> 是两个 Weyl 旋量；<span class="math inline">\(\psi_L,\psi_R\)</span> 是它们嵌入四分量空间后的写法。下标 <span class="math inline">\(L,R\)</span> 不标记坐标空间左半边和右半边。</p>
+<p><figure><img
+    class="my-0 rounded-md"
+    loading="lazy"
+    decoding="async"
+    fetchpriority="auto"
+    alt="Weyl结构与宇称"
+    width="1956"
+    height="1056"
+    src="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/attachments/chapter-01/Figure07-Weyl-Blocks-and-Parity_hu_d773568ed52b0a52.png"
+    srcset="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/attachments/chapter-01/Figure07-Weyl-Blocks-and-Parity_hu_d773568ed52b0a52.png 800w, /topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/attachments/chapter-01/Figure07-Weyl-Blocks-and-Parity_hu_8d3eaf28da9dddb1.png 1280w"
+    sizes="(min-width: 768px) 50vw, 65vw"
+    data-zoom-src="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/attachments/chapter-01/Figure07-Weyl-Blocks-and-Parity.png"></figure>
+</p>
+<p><strong>图7：左右手分量与宇称交换。</strong> 上半部显示两个投影选择的非零块，下半部显示 <span class="math inline">\(\gamma^0\)</span> 交换上下块，同时自变量取 <span class="math inline">\((t,-\mathbf x)\)</span>。块内两个分量属于同一 Weyl 旋量，不应画成两个独立手性。</p>
+
+<h3 class="relative group">8.5 质量耦合与 Weyl 方程
+    <div id="85-质量耦合与-weyl-方程" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#85-%e8%b4%a8%e9%87%8f%e8%80%a6%e5%90%88%e4%b8%8e-weyl-%e6%96%b9%e7%a8%8b" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>把式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-27" >(27)</a>和 <span class="math inline">\(\psi=(\ell,r)^T\)</span> 代入式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-25" >(25)</a>，上下块分别是</p>
+<div class="math display">\[
+i\sigma^\mu\partial_\mu r=m\ell,\qquad
+i\bar\sigma^\mu\partial_\mu\ell=mr.
+\tag{33}
+\]</div><p><span class="math inline">\(m=0\)</span> 时，两式分别封闭，给出左右 Weyl 方程；<span class="math inline">\(m\ne0\)</span> 时，一个分量的导数由另一个分量决定。定义狄拉克共轭 <span class="math inline">\(\bar\psi=\psi^\dagger\gamma^0=(r^\dagger,\ell^\dagger)\)</span>，从而</p>
+<div class="math display">\[
+\bar\psi\psi=r^\dagger\ell+\ell^\dagger r
+=\bar\psi_L\psi_R+\bar\psi_R\psi_L,
+\quad
+\mathcal L_D=i\ell^\dagger\bar\sigma^\mu\partial_\mu\ell
++ir^\dagger\sigma^\mu\partial_\mu r
+-m(r^\dagger\ell+\ell^\dagger r).
+\tag{34}
+\]</div><p>注意 <span class="math inline">\(\bar\psi_L=\overline{P_L\psi}=\bar\psi P_R\)</span>，不是 <span class="math inline">\(\bar\psi P_L\)</span>：取伴随时还要通过 <span class="math inline">\(\gamma^0\)</span>。质量项连接两手性；动力学项在无质量时分别传播。质量破坏自由狄拉克理论独立的左右相位旋转中的轴向部分，但质量项本身可以守宇称，不能把“质量混合手性”误说成“质量导致宇称破缺”。</p>
+
+<h3 class="relative group">8.6 表象变化不改变物理内容
+    <div id="86-表象变化不改变物理内容" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#86-%e8%a1%a8%e8%b1%a1%e5%8f%98%e5%8c%96%e4%b8%8d%e6%94%b9%e5%8f%98%e7%89%a9%e7%90%86%e5%86%85%e5%ae%b9" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>常用狄拉克表象为 <span class="math inline">\(\gamma_D^0=\operatorname{diag}(I_2,-I_2)\)</span>、<span class="math inline">\(\gamma_D^i=\left(\begin{smallmatrix}0&amp;\sigma^i\\-\sigma^i&amp;0\end{smallmatrix}\right)\)</span>，<span class="math inline">\(\gamma_D^5=\left(\begin{smallmatrix}0&amp;I_2\\I_2&amp;0\end{smallmatrix}\right)\)</span>。取幺正矩阵</p>
+<div class="math display">\[
+U=\frac1{\sqrt2}\begin{pmatrix}I_2&amp;-I_2\\I_2&amp;I_2\end{pmatrix},\quad
+\psi=U\psi_D,\quad\gamma^\mu=U\gamma_D^\mu U^\dagger,
+\quad\gamma^5=U\gamma_D^5U^\dagger.
+\tag{35}
+\]</div><p>可逐块验证它给出式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-27" >(27)</a>、(29)。表象变换同时作用于旋量、算符和投影，不是将物理态主动做宇称变换。上两分量等于左手性只在式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-27" >(27)</a>的基中直接可见；在狄拉克基中必须真正作用 <span class="math inline">\(P_L\)</span>。</p>
+<p>在适当洛伦兹群的双覆盖表示中，常将 <span class="math inline">\(\ell\)</span> 标为 <span class="math inline">\((\frac12,0)\)</span>，<span class="math inline">\(r\)</span> 标为 <span class="math inline">\((0,\frac12)\)</span>。本文用旋转生成元 <span class="math inline">\(\mathbf J=\boldsymbol\sigma/2\)</span>， boost 矩阵分别为 <span class="math inline">\(e^{-\boldsymbol\zeta\cdot\boldsymbol\sigma/2}\)</span> 与 <span class="math inline">\(e^{+\boldsymbol\zeta\cdot\boldsymbol\sigma/2}\)</span> 来固定这一标签约定。它们是时空表示，不是弱同位旋双重态；同为“二分量”不意味着同一个空间。</p>
+
+<h3 class="relative group">本章总结与核心公式
+    <div id="本章总结与核心公式-7" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#%e6%9c%ac%e7%ab%a0%e6%80%bb%e7%bb%93%e4%b8%8e%e6%a0%b8%e5%bf%83%e5%85%ac%e5%bc%8f-7" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-25" >(25)</a>—(27)固定方程与表象；式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-28" >(28)</a>—(29)建立 <span class="math inline">\(\gamma^5\)</span>；式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-30" >(30)</a>—(32)建立正交手性分解；式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-33" >(33)</a>—(34)说明质量怎样耦合两者；式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-35" >(35)</a>用于检查不同表象。本文自行展开代数步骤；可沿 <a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#ref-r4" >[R4]</a> 第4.4节继续阅读旋量、手性与宇称的课程材料。</p>
+<div id="ch09" style="scroll-margin-top:110px;"></div>
+
+<h2 class="relative group">第九章：宇称变换如何交换左右手性？
+    <div id="第九章宇称变换如何交换左右手性" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#%e7%ac%ac%e4%b9%9d%e7%ab%a0%e5%ae%87%e7%a7%b0%e5%8f%98%e6%8d%a2%e5%a6%82%e4%bd%95%e4%ba%a4%e6%8d%a2%e5%b7%a6%e5%8f%b3%e6%89%8b%e6%80%a7" aria-label="锚点">#</a>
+    </span>
+    
+</h2>
+
+<h3 class="relative group">9.1 只换坐标为什么不够
+    <div id="91-只换坐标为什么不够" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#91-%e5%8f%aa%e6%8d%a2%e5%9d%90%e6%a0%87%e4%b8%ba%e4%bb%80%e4%b9%88%e4%b8%8d%e5%a4%9f" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>若仅令 <span class="math inline">\(\psi&#39;(t,\mathbf x)=\psi(t,-\mathbf x)\)</span>，链式法则使空间导数变号，时间导数不变。代回狄拉克方程得到 <span class="math inline">\(i\gamma^0\partial_t-i\gamma^i\partial_i-m\)</span>，不能和原方程一致。因为旋量不是标量，还要作用内部矩阵 <span class="math inline">\(B\)</span>。</p>
+<p>设 <span class="math inline">\(\psi&#39;(x)=B\psi(\widetilde x)\)</span>，其中 <span class="math inline">\(B\)</span> 为常矩阵。记 <span class="math inline">\(y=\widetilde x\)</span>，则</p>
+<div class="math display">\[
+(i\gamma^\mu\partial_\mu-m)B\psi(y)
+=B\left[i(B^{-1}\gamma^0B)\partial_{y^0}
+-i(B^{-1}\gamma^iB)\partial_{y^i}-m\right]\psi(y).
+\tag{36}
+\]</div><p>要使括号变成原狄拉克算符，必须有 <span class="math inline">\(B^{-1}\gamma^0B=\gamma^0\)</span>、<span class="math inline">\(B^{-1}\gamma^iB=-\gamma^i\)</span>。由 Clifford 代数，<span class="math inline">\(B=\eta_P\gamma^0\)</span> 满足：<span class="math inline">\(\gamma^0\gamma^0\gamma^0=\gamma^0\)</span>，<span class="math inline">\(\gamma^0\gamma^i\gamma^0=-\gamma^i\)</span>。在单一不可约复 Clifford 模块上，任意另一个解与 <span class="math inline">\(\gamma^0\)</span> 的比值同所有 <span class="math inline">\(\gamma^\mu\)</span> 对易，因而仅差常数；若有多种同量子数的场，还可出现味空间矩阵。</p>
+<p>因此得到</p>
+<div class="math display">\[
+\boxed{\psi&#39;(t,\mathbf x)=\eta_P\gamma^0\psi(t,-\mathbf x)},
+\qquad |\eta_P|=1.
+\tag{37}
+\]</div><p>【核心定义】<span class="math inline">\(\eta_P\)</span> 是该场宇称变换的内禀相位，模为1保证标准动能归一化与幺正实现。对于本文选定的普通 Dirac 场 <span class="math inline">\(P^2=1\)</span> 实现，连续作用两次得 <span class="math inline">\(\eta_P^2(\gamma^0)^2\psi=\eta_P^2\psi\)</span>，可选 <span class="math inline">\(\eta_P=\pm1\)</span>。这不是所有费米场相位的普适分类；有 Majorana 约束或允许 <span class="math inline">\(P^2=(-1)^F\)</span> 的讨论应单列。</p>
+<p>式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-37" >(37)</a>说明自由方程具有相容的宇称表示；加入任意相互作用后是否仍有对称性，还须检查整个理论，不能由这个变换公式单独保证。</p>
+
+<h3 class="relative group">9.2 投影交换的逐步推导
+    <div id="92-投影交换的逐步推导" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#92-%e6%8a%95%e5%bd%b1%e4%ba%a4%e6%8d%a2%e7%9a%84%e9%80%90%e6%ad%a5%e6%8e%a8%e5%af%bc" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>因为 <span class="math inline">\(\{\gamma^0,\gamma^5\}=0\)</span>，有</p>
+<div class="math display">\[
+\begin{aligned}
+\gamma^0P_L
+&amp;=\tfrac12(\gamma^0-\gamma^0\gamma^5)
+=\tfrac12(\gamma^0+\gamma^5\gamma^0)=P_R\gamma^0,\\
+\gamma^0P_R
+&amp;=\tfrac12(\gamma^0+\gamma^0\gamma^5)
+=\tfrac12(\gamma^0-\gamma^5\gamma^0)=P_L\gamma^0.
+\end{aligned}
+\tag{38}
+\]</div><p>交换两边也得 <span class="math inline">\(P_L\gamma^0=\gamma^0P_R\)</span>、<span class="math inline">\(P_R\gamma^0=\gamma^0P_L\)</span>。对变换后的全场先投影：</p>
+<div class="math display">\[
+\psi&#39;_L(x)=P_L\psi&#39;(x)=\eta_P\gamma^0\psi_R(\widetilde x),
+\qquad
+\psi&#39;_R(x)=\eta_P\gamma^0\psi_L(\widetilde x).
+\tag{39}
+\]</div><p>这是“变换后左分量来自原来右分量”。若输入的是纯左场 <span class="math inline">\(\psi=\psi_L\)</span>，则其宇称像 <span class="math inline">\(\eta_P\gamma^0\psi_L(\widetilde x)\)</span> 满足 <span class="math inline">\(P_R\psi&#39;=\psi&#39;\)</span>，是纯右场；两种说法完全一致。</p>
+<p>在手性基中式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-37" >(37)</a>直接给出</p>
+<div class="math display">\[
+\begin{pmatrix}\ell&#39;(x)\\r&#39;(x)\end{pmatrix}
+=\eta_P\begin{pmatrix}r(\widetilde x)\\\ell(\widetilde x)\end{pmatrix},
+\qquad P:\psi_L\longleftrightarrow\psi_R.
+\tag{40}
+\]</div><p>图7把这一关系画成块结构，但交换仍伴随自变量反演和内禀相位；不能省略成对两个人工标签的改名。也可计算 <span class="math inline">\(\gamma^0\gamma^5\gamma^0=-\gamma^5\)</span>，说明宇称把 <span class="math inline">\(\gamma^5\)</span> 的两个本征子空间交换。</p>
+
+<h3 class="relative group">9.3 为什么适当洛伦兹变换不这样交换
+    <div id="93-为什么适当洛伦兹变换不这样交换" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#93-%e4%b8%ba%e4%bb%80%e4%b9%88%e9%80%82%e5%bd%93%e6%b4%9b%e4%bc%a6%e5%85%b9%e5%8f%98%e6%8d%a2%e4%b8%8d%e8%bf%99%e6%a0%b7%e4%ba%a4%e6%8d%a2" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>定义 <span class="math inline">\(\sigma^{\mu\nu}=\frac{i}{2}[\gamma^\mu,\gamma^\nu]\)</span>，适当连续洛伦兹变换由其指数生成。<span class="math inline">\(\gamma^5\)</span> 与每个 <span class="math inline">\(\gamma^\mu\)</span> 反对易，所以穿过两个伽马矩阵产生两个负号，得到 <span class="math inline">\([\gamma^5,\sigma^{\mu\nu}]=0\)</span>，也就与旋量洛伦兹矩阵 <span class="math inline">\(S(\Lambda)\)</span> 对易。故两种手性各自封闭；宇称处在连续适当洛伦兹群之外，才把这两种不等价表示联系起来。</p>
+<p>一个孤立的 Weyl 场没有另一手性的同类伙伴时，不能在同一二分量空间内实现这个普通线性宇称。宇称交换两种表示是运动学事实；理论是否同时拥有匹配的场和相同耦合，是动力学问题。</p>
+
+<h3 class="relative group">本章总结与核心公式
+    <div id="本章总结与核心公式-8" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#%e6%9c%ac%e7%ab%a0%e6%80%bb%e7%bb%93%e4%b8%8e%e6%a0%b8%e5%bf%83%e5%85%ac%e5%bc%8f-8" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-36" >(36)</a>由链式法则决定内部矩阵的要求；式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-37" >(37)</a>给出 <span class="math inline">\(\gamma^0\)</span>；式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-38" >(38)</a>—(40)完整说明左右手性交换。几何手性翻转和旋量手性交换共有反定向的背景，但前者关乎形状，后者关乎表示。思考：若左右分量存在但电荷不同，能否只交换它们便保证对称性？还必须检查规范表示及全部耦合。</p>
+<div id="ch10" style="scroll-margin-top:110px;"></div>
+
+<h2 class="relative group">第十章：手性与螺旋度的区别
+    <div id="第十章手性与螺旋度的区别" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#%e7%ac%ac%e5%8d%81%e7%ab%a0%e6%89%8b%e6%80%a7%e4%b8%8e%e8%9e%ba%e6%97%8b%e5%ba%a6%e7%9a%84%e5%8c%ba%e5%88%ab" aria-label="锚点">#</a>
+    </span>
+    
+</h2>
+
+<h3 class="relative group">10.1 自旋相对于动量的投影
+    <div id="101-自旋相对于动量的投影" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#101-%e8%87%aa%e6%97%8b%e7%9b%b8%e5%af%b9%e4%ba%8e%e5%8a%a8%e9%87%8f%e7%9a%84%e6%8a%95%e5%bd%b1" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>螺旋度（helicity）是自旋沿运动方向的投影，不是物体的螺旋形状。对 <span class="math inline">\(\mathbf p\ne0\)</span>，定义</p>
+<div class="math display">\[
+\hat h=\frac{\mathbf S\cdot\mathbf p}{|\mathbf p|},\qquad
+\mathbf S=\frac12\boldsymbol\Sigma,\qquad
+\Sigma_i=\begin{pmatrix}\sigma_i&amp;0\\0&amp;\sigma_i\end{pmatrix}.
+\tag{41}
+\]</div><p>自然单位下自旋 <span class="math inline">\(1/2\)</span> 的本征值为 <span class="math inline">\(h=\pm\frac12\)</span>；有教材用 <span class="math inline">\(\boldsymbol\Sigma\cdot\widehat{\mathbf p}\)</span>，其本征值为 <span class="math inline">\(\lambda=\pm1\)</span>，即 <span class="math inline">\(\lambda=2h\)</span>。恢复单位时 <span class="math inline">\(h=\pm\hbar/2\)</span>。静止点 <span class="math inline">\(\mathbf p=0\)</span> 时运动方向未定义，不能给它指定螺旋度。</p>
+<p><figure><img
+    class="my-0 rounded-md"
+    loading="lazy"
+    decoding="async"
+    fetchpriority="auto"
+    alt="正负螺旋度"
+    width="1956"
+    height="695"
+    src="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/attachments/chapter-01/Figure08-Helicity_hu_27e665745263b00a.png"
+    srcset="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/attachments/chapter-01/Figure08-Helicity_hu_27e665745263b00a.png 800w, /topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/attachments/chapter-01/Figure08-Helicity_hu_23fc79769da69df8.png 1280w"
+    sizes="(min-width: 768px) 50vw, 65vw"
+    data-zoom-src="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/attachments/chapter-01/Figure08-Helicity.png"></figure>
+</p>
+<p><strong>图8：螺旋度的箭头图像。</strong> 正螺旋度自旋与动量同向，负螺旋度反向。宇称保留自旋箭头、反转动量箭头，所以交换两栏；这里展示期望方向，不把自旋当作可同时确定的三个经典分量。</p>
+<p>由第5章 <span class="math inline">\(\mathbf S&#39;=\mathbf S\)</span>、<span class="math inline">\(\mathbf p&#39;=-\mathbf p\)</span> 和 <span class="math inline">\(|\mathbf p&#39;|=|\mathbf p|\)</span>，立即得到</p>
+<div class="math display">\[
+P:h\mapsto-h.
+\tag{42}
+\]</div><p>这是螺旋度的赝标量性质；不依赖粒子质量。手性也在宇称下交换，但这还不足以把两者等同。</p>
+
+<h3 class="relative group">10.2 正能粒子：用平面波推导质量依赖
+    <div id="102-正能粒子用平面波推导质量依赖" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#102-%e6%ad%a3%e8%83%bd%e7%b2%92%e5%ad%90%e7%94%a8%e5%b9%b3%e9%9d%a2%e6%b3%a2%e6%8e%a8%e5%af%bc%e8%b4%a8%e9%87%8f%e4%be%9d%e8%b5%96" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>取 <span class="math inline">\(\psi=u(p)e^{-ip\cdot x}\)</span>、<span class="math inline">\(E&gt;0\)</span>、<span class="math inline">\(p=|\mathbf p|\)</span>。由式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-33" >(33)</a>得</p>
+<div class="math display">\[
+(E-\boldsymbol\sigma\cdot\mathbf p)r=m\ell,
+\qquad(E+\boldsymbol\sigma\cdot\mathbf p)\ell=mr.
+\tag{43}
+\]</div><p>取归一化二旋量 <span class="math inline">\(\xi_\lambda\)</span> 满足 <span class="math inline">\(\boldsymbol\sigma\cdot\widehat{\mathbf p}\,\xi_\lambda=\lambda\xi_\lambda\)</span>，<span class="math inline">\(\lambda=\pm1\)</span>。对 <span class="math inline">\(m\ge0\)</span>，一个满足上述方程且 <span class="math inline">\(u^\dagger u=2E\)</span> 的解为</p>
+<div class="math display">\[
+u_\lambda(p)=
+\begin{pmatrix}\sqrt{E-\lambda p}\,\xi_\lambda\\
+\sqrt{E+\lambda p}\,\xi_\lambda\end{pmatrix},
+\quad
+\frac{u_\lambda^\dagger P_Lu_\lambda}{u_\lambda^\dagger u_\lambda}
+=\frac{1-\lambda\beta}{2},\quad
+\frac{u_\lambda^\dagger P_Ru_\lambda}{u_\lambda^\dagger u_\lambda}
+=\frac{1+\lambda\beta}{2},\quad \beta=p/E.
+\tag{44}
+\]</div><p>验证第一式：<span class="math inline">\((E-\lambda p)\sqrt{E+\lambda p}=m\sqrt{E-\lambda p}\)</span>，因为 <span class="math inline">\(E^2-p^2=m^2\)</span>；另一块同理。然后上下块范数分别为 <span class="math inline">\(E-\lambda p\)</span>、<span class="math inline">\(E+\lambda p\)</span>，相加 <span class="math inline">\(2E\)</span>，便得到两个权重。它们是所选参考系中平面波旋量的投影范数比例，不可不加说明地当成任意散射截面的比例；过程还含矩阵元与相空间。</p>
+<p>当 <span class="math inline">\(m=0\)</span>、<span class="math inline">\(E=p&gt;0\)</span> 时，<span class="math inline">\(\lambda=-1\)</span> 的粒子只有上块，<span class="math inline">\(\lambda=+1\)</span> 的粒子只有下块，故</p>
+<div class="math display">\[
+\gamma^5u_\lambda=\lambda u_\lambda,
+\qquad h=\lambda/2\quad(m=0,\text{正能粒子}).
+\tag{45}
+\]</div><p>当 <span class="math inline">\(m&gt;0\)</span>、<span class="math inline">\(p\)</span> 有限时两个平方根都不为零，同一个确定螺旋度的能量本征解同时有左右手性。超相对论 <span class="math inline">\(\beta\approx1\)</span> 时，不占主导的手性权重为 <span class="math inline">\((1-\beta)/2\approx m^2/(4E^2)\)</span>，振幅量级为 <span class="math inline">\(m/(2E)\)</span>。这是质量压低“错误手性”成分的常见来源，但具体过程仍需实际计算。</p>
+
+<h3 class="relative group">10.3 自由演化与洛伦兹变换
+    <div id="103-自由演化与洛伦兹变换" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#103-%e8%87%aa%e7%94%b1%e6%bc%94%e5%8c%96%e4%b8%8e%e6%b4%9b%e4%bc%a6%e5%85%b9%e5%8f%98%e6%8d%a2" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>在手性基，<span class="math inline">\(H=\left(\begin{smallmatrix}-\boldsymbol\sigma\cdot\mathbf p&amp;mI_2\\mI_2&amp;\boldsymbol\sigma\cdot\mathbf p\end{smallmatrix}\right)\)</span>。利用同一 <span class="math inline">\(\boldsymbol\sigma\cdot\mathbf p\)</span> 的对易性，有 <span class="math inline">\([H,\hat h]=0\)</span>；而 <span class="math inline">\(\alpha_i=\gamma^0\gamma^i\)</span> 与 <span class="math inline">\(\gamma^5\)</span> 对易，<span class="math inline">\(\beta=\gamma^0\)</span> 与它反对易，故</p>
+<div class="math display">\[
+[H,\gamma^5]=2m\gamma^0\gamma^5.
+\tag{46}
+\]</div><p>所以自由有质量粒子的螺旋度可守恒，手性却不是一般的守恒量。某个固定能量态的手性期望不随时间改变，并不与式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-46" >(46)</a>矛盾；一个特定态的期望恒定不能推出对任意态算符守恒。</p>
+<p>适当、保持时间方向的洛伦兹变换不混合两手性表示；它们却可改变有质量粒子的螺旋度。沿动量方向追上并超过粒子，存在洛伦兹系使动量方向反转；共线 boost 不翻转原自旋轴，因而螺旋度反号。中间经过静止系，螺旋度在该点未定义。无质量正能粒子不能被亚光速观察者追上；对标准离散螺旋度的无质量粒子表示，适当、正时洛伦兹变换保持螺旋度。宇称是另外的离散变换，会把它反号。</p>
+
+<h3 class="relative group">10.4 反粒子：必须区分场、系数旋量和 Fock 态
+    <div id="104-反粒子必须区分场系数旋量和-fock-态" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#104-%e5%8f%8d%e7%b2%92%e5%ad%90%e5%bf%85%e9%a1%bb%e5%8c%ba%e5%88%86%e5%9c%ba%e7%b3%bb%e6%95%b0%e6%97%8b%e9%87%8f%e5%92%8c-fock-%e6%80%81" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>场的模式展开采用本篇固定的傅里叶约定：</p>
+<div class="math display">\[
+\psi(x)=\sum_{h=\pm1/2}\int\frac{d^3p}{(2\pi)^3\sqrt{2E_p}}
+\left[a_h(\mathbf p)u_h(p)e^{-ip\cdot x}
++b_h^\dagger(\mathbf p)v_h(p)e^{+ip\cdot x}\right].
+\tag{47}
+\]</div><p><span class="math inline">\(a_h\)</span> 湮灭物理螺旋度为 <span class="math inline">\(h\)</span> 的粒子，<span class="math inline">\(b_h^\dagger\)</span> 产生物理螺旋度为 <span class="math inline">\(h\)</span> 的反粒子。<span class="math inline">\(v_h\)</span> 是负频项的系数旋量，不是反粒子态本身。取通常与电荷共轭相容的标签，<span class="math inline">\(v_h\)</span> 的二分量基选为 <span class="math inline">\(\xi_{-2h}\)</span>，其 <span class="math inline">\(\boldsymbol\Sigma\cdot\widehat{\mathbf p}\)</span> 本征值为 <span class="math inline">\(-2h\)</span>。这个反号可从场产生项的变换解释：<span class="math inline">\(b^\dagger\)</span> 携带物理态的自旋表示，而系数必须与它配合，使总场按给定旋量表示变换；不能把系数旋量的自旋标签直接当成所产生态的标签。</p>
+<p>也可由电荷共轭检查：<span class="math inline">\(i\sigma^2\xi_\lambda^*\)</span> 满足 <span class="math inline">\(\boldsymbol\sigma\cdot\widehat{\mathbf p}(i\sigma^2\xi_\lambda^*)=-\lambda(i\sigma^2\xi_\lambda^*)\)</span>，因为 <span class="math inline">\(i\sigma^2\sigma_i^*=-\sigma_i i\sigma^2\)</span>。因此与粒子旋量配对的反粒子系数使用相反的二旋量本征值。</p>
+<p>负频项代入狄拉克方程给 <span class="math inline">\((\gamma^\mu p_\mu+m)v=0\)</span>。令 <span class="math inline">\(\lambda=2h\)</span> 为物理态螺旋度号，可取</p>
+<div class="math display">\[
+v_h(p)=\begin{pmatrix}
+\sqrt{E+\lambda p}\,\xi_{-\lambda}\\
+-\sqrt{E-\lambda p}\,\xi_{-\lambda}
+\end{pmatrix},\qquad
+\gamma^5v_h=-2h\,v_h\quad(m=0).
+\tag{48}
+\]</div><p>这满足 <span class="math inline">\((E-\boldsymbol\sigma\cdot\mathbf p)r=-m\ell\)</span>、<span class="math inline">\((E+\boldsymbol\sigma\cdot\mathbf p)\ell=-mr\)</span>。无质量时物理正螺旋度反粒子的 <span class="math inline">\(v\)</span> 只有左块，负螺旋度反粒子的 <span class="math inline">\(v\)</span> 只有右块。因此</p>
+<table>
+	<thead>
+			<tr>
+					<th>无质量场分量</th>
+					<th>湮灭的粒子</th>
+					<th>产生的反粒子</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><span class="math inline">\(\psi_L\)</span></td>
+					<td><span class="math inline">\(h=-1/2\)</span></td>
+					<td><span class="math inline">\(h=+1/2\)</span></td>
+			</tr>
+			<tr>
+					<td><span class="math inline">\(\psi_R\)</span></td>
+					<td><span class="math inline">\(h=+1/2\)</span></td>
+					<td><span class="math inline">\(h=-1/2\)</span></td>
+			</tr>
+	</tbody>
+</table>
+<p>【易混淆】“左手场产生右螺旋度反粒子”与“电荷共轭场 <span class="math inline">\((\psi_L)^c\)</span> 是右手性场”相容；它们不是给同一个对象同时赋相反标签。部分教材按 <span class="math inline">\(v\)</span> 的矩阵本征值而非物理态螺旋度标下标，此时 <span class="math inline">\(v\)</span> 的下标关系会变，最终物理表格不变。对 <span class="math inline">\(m\ne0\)</span> 的反粒子同样不能把场投影和物理螺旋度直接等同。</p>
+
+<h3 class="relative group">本章总结与核心公式
+    <div id="本章总结与核心公式-9" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#%e6%9c%ac%e7%ab%a0%e6%80%bb%e7%bb%93%e4%b8%8e%e6%a0%b8%e5%bf%83%e5%85%ac%e5%bc%8f-9" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-41" >(41)</a>—(42)定义螺旋度及其宇称；式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-43" >(43)</a>—(45)给粒子分量的质量依赖；式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-46" >(46)</a>区分自由守恒性；式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-47" >(47)</a>—(48)固定反粒子标签。手性关乎局域场的洛伦兹表示，螺旋度关乎态的运动方向。思考：一个正螺旋度的超相对论电子能否参与带电弱作用？其左手性成分虽小，通常并非严格为零。</p>
+<div id="ch11" style="scroll-margin-top:110px;"></div>
+
+<h2 class="relative group">第十一章：标准模型中的手性弱相互作用
+    <div id="第十一章标准模型中的手性弱相互作用" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#%e7%ac%ac%e5%8d%81%e4%b8%80%e7%ab%a0%e6%a0%87%e5%87%86%e6%a8%a1%e5%9e%8b%e4%b8%ad%e7%9a%84%e6%89%8b%e6%80%a7%e5%bc%b1%e7%9b%b8%e4%ba%92%e4%bd%9c%e7%94%a8" aria-label="锚点">#</a>
+    </span>
+    
+</h2>
+
+<h3 class="relative group">11.1 V-A 的含义与推导
+    <div id="111-v-a-的含义与推导" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#111-v-a-%e7%9a%84%e5%90%ab%e4%b9%89%e4%b8%8e%e6%8e%a8%e5%af%bc" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>先取两个费米场 <span class="math inline">\(f,g\)</span>。矢量流为 <span class="math inline">\(V^\mu=\bar f\gamma^\mu g\)</span>，轴矢量流为 <span class="math inline">\(A^\mu=\bar f\gamma^\mu\gamma^5g\)</span>。两者的差称矢量减轴矢量（vector minus axial vector，V-A）结构：</p>
+<div class="math display">\[
+J_L^\mu=\bar f\gamma^\mu(1-\gamma^5)g
+=2\bar f\gamma^\mu P_Lg
+=2\bar f_L\gamma^\mu g_L.
+\tag{49}
+\]</div><p>最后一步用 <span class="math inline">\(\bar f_L=\bar fP_R\)</span> 和 <span class="math inline">\(P_R\gamma^\mu=\gamma^\mu P_L\)</span>，所以 <span class="math inline">\(\bar f_L\gamma^\mu g_L=\bar f\gamma^\mu P_Lg\)</span>。取 <span class="math inline">\(f=g=\psi\)</span> 即用户要求的 <span class="math inline">\(J^\mu=\bar\psi\gamma^\mu(1-\gamma^5)\psi\)</span>；真实带电流经常连接不同粒子，例如 <span class="math inline">\(\bar\nu_e\gamma^\mu P_Le\)</span>，不能把示意的同种流当成全部弱流。</p>
+<p>对具有相同内禀宇称相位的配对场，用第9章变换和第12章将证的共轭规律，得到</p>
+<div class="math display">\[
+J_L^{\prime\mu}(x)=\Lambda_P{}^\mu{}_{\nu}J_R^\nu(\widetilde x),
+\qquad J_R^\mu=\bar f\gamma^\mu(1+\gamma^5)g.
+\tag{50}
+\]</div><p>若两场的内禀相位不同，右侧另有 <span class="math inline">\(\eta_f^*\eta_g\)</span>，不会改变 <span class="math inline">\(L\leftrightarrow R\)</span> 的事实。证明为 <span class="math inline">\(\gamma^0\gamma^\mu\gamma^0=\Lambda_P{}^\mu{}_{\nu}\gamma^\nu\)</span>，并用 <span class="math inline">\(\gamma^0\gamma^5\gamma^0=-\gamma^5\)</span>；插入两个 <span class="math inline">\(\gamma^0\)</span> 即把 <span class="math inline">\(1-\gamma^5\)</span> 变为 <span class="math inline">\(1+\gamma^5\)</span>。故只有左流而没有匹配右流的相互作用，一般不在宇称下映回自身。V-A 本身是一种洛伦兹结构，不是说一个有空间左手形状的场在运动。</p>
+
+<h3 class="relative group">11.2 左右手的规范表示到底差在哪里
+    <div id="112-左右手的规范表示到底差在哪里" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#112-%e5%b7%a6%e5%8f%b3%e6%89%8b%e7%9a%84%e8%a7%84%e8%8c%83%e8%a1%a8%e7%a4%ba%e5%88%b0%e5%ba%95%e5%b7%ae%e5%9c%a8%e5%93%aa%e9%87%8c" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>标准模型的局域规范代数通常以 <span class="math inline">\(SU(3)_c\times SU(2)_L\times U(1)_Y\)</span> 表示；全局群还可能涉及中心商，此处不展开。采用 <span class="math inline">\(Q=T_3+Y\)</span>，其中 <span class="math inline">\(Q\)</span> 是以正电子电荷为单位的电荷数，<span class="math inline">\(T_3\)</span> 是弱同位旋第三分量，<span class="math inline">\(Y\)</span> 是超荷。若教材取 <span class="math inline">\(Q=T_3+Y&#39;/2\)</span>，则 <span class="math inline">\(Y&#39;=2Y\)</span>，表中的超荷不能直接混用。</p>
+<p>单代费米子和 Higgs 场的表示如下。括号为 <span class="math inline">\((SU(3)_c\text{维数},SU(2)_L\text{维数},Y)\)</span>：</p>
+<table>
+	<thead>
+			<tr>
+					<th>场</th>
+					<th>具体结构</th>
+					<th>规范表示</th>
+					<th>电荷</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><span class="math inline">\(L_L\)</span></td>
+					<td><span class="math inline">\((\nu_{eL},e_L)^T\)</span></td>
+					<td><span class="math inline">\((1,2,-1/2)\)</span></td>
+					<td><span class="math inline">\(0,-1\)</span></td>
+			</tr>
+			<tr>
+					<td><span class="math inline">\(e_R\)</span></td>
+					<td>右手电子场</td>
+					<td><span class="math inline">\((1,1,-1)\)</span></td>
+					<td><span class="math inline">\(-1\)</span></td>
+			</tr>
+			<tr>
+					<td><span class="math inline">\(Q_L\)</span></td>
+					<td><span class="math inline">\((u_L,d_L)^T\)</span></td>
+					<td><span class="math inline">\((3,2,+1/6)\)</span></td>
+					<td><span class="math inline">\(+2/3,-1/3\)</span></td>
+			</tr>
+			<tr>
+					<td><span class="math inline">\(u_R\)</span></td>
+					<td>右手上夸克场</td>
+					<td><span class="math inline">\((3,1,+2/3)\)</span></td>
+					<td><span class="math inline">\(+2/3\)</span></td>
+			</tr>
+			<tr>
+					<td><span class="math inline">\(d_R\)</span></td>
+					<td>右手下夸克场</td>
+					<td><span class="math inline">\((3,1,-1/3)\)</span></td>
+					<td><span class="math inline">\(-1/3\)</span></td>
+			</tr>
+			<tr>
+					<td><span class="math inline">\(H\)</span></td>
+					<td><span class="math inline">\((H^+,H^0)^T\)</span></td>
+					<td><span class="math inline">\((1,2,+1/2)\)</span></td>
+					<td><span class="math inline">\(+1,0\)</span></td>
+			</tr>
+			<tr>
+					<td><span class="math inline">\(\nu_R\)</span>（扩展时）</td>
+					<td>右手中微子场</td>
+					<td><span class="math inline">\((1,1,0)\)</span></td>
+					<td><span class="math inline">\(0\)</span></td>
+			</tr>
+	</tbody>
+</table>
+<p>这里 <span class="math inline">\(L_L\)</span> 的两行是弱同位旋指标；每一行本身仍是左手 Weyl 场，带两个洛伦兹旋量分量。“弱双重态”与“两分量 Weyl”作用于不同空间。</p>
+<div class="math display">\[
+L_L=\begin{pmatrix}\nu_{eL}\\e_L\end{pmatrix},
+\qquad e_R\text{ 是 }SU(2)_L\text{ 单态},
+\qquad T^a_{\rm doublet}=\tau^a/2.
+\tag{51}
+\]</div><p>这里 <span class="math inline">\(\tau^a\)</span> 是弱同位旋空间泡利矩阵，应与式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-26" >(26)</a>作用于旋量空间的 <span class="math inline">\(\sigma^i\)</span> 区分。协变导数的 <span class="math inline">\(SU(2)_L\)</span> 部分 <span class="math inline">\(D_\mu=\partial_\mu-igW_\mu^aT^a+\cdots\)</span> 进入 <span class="math inline">\(\bar L_Li\gamma^\mu D_\mu L_L\)</span>；展开升降生成元得到 <span class="math inline">\(\bar\nu_{eL}\gamma^\mu e_LW^+_\mu\)</span> 及其厄米共轭，整体系数为 <span class="math inline">\(g/\sqrt2\)</span>（按上述 <span class="math inline">\(D_\mu,W^\pm\)</span> 约定）。<span class="math inline">\(e_R\)</span> 的 <span class="math inline">\(T^a=0\)</span>，所以没有对应的右手带电弱流。</p>
+<p>右手电子不是“不参与任何弱相互作用”：它有超荷，电弱破缺后可耦合 <span class="math inline">\(Z\)</span>，也有电磁耦合。准确结论是它不是 <span class="math inline">\(SU(2)_L\)</span> 双重态，没有标准模型的 <span class="math inline">\(W^\pm\)</span> 右手带电流。中性弱流也可含左右两种耦合，其强度不相等，仍可违反宇称。</p>
+<p><figure><img
+    class="my-0 rounded-md"
+    loading="lazy"
+    decoding="async"
+    fetchpriority="auto"
+    alt="标准模型规范表示"
+    width="1956"
+    height="876"
+    src="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/attachments/chapter-01/Figure09-Electroweak-Representations_hu_27299e8e89807fbb.png"
+    srcset="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/attachments/chapter-01/Figure09-Electroweak-Representations_hu_27299e8e89807fbb.png 800w, /topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/attachments/chapter-01/Figure09-Electroweak-Representations_hu_24add17142b741e.png 1280w"
+    sizes="(min-width: 768px) 50vw, 65vw"
+    data-zoom-src="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/attachments/chapter-01/Figure09-Electroweak-Representations.png"></figure>
+</p>
+<p><strong>图9：电子扇区的不同表示与质量联系。</strong> 左框是弱双重态，右框是弱单态；<span class="math inline">\(W\)</span> 连接双重态内部，Higgs 的 Yukawa 耦合连接 <span class="math inline">\(e_L,e_R\)</span>。箭头表示允许的耦合结构，不表示电子在一条经典轨迹上不断变成中微子。夸克对应关系见表格。</p>
+
+<h3 class="relative group">11.3 一个可比的过程：β 衰变与它的宇称像
+    <div id="113-一个可比的过程β-衰变与它的宇称像" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#113-%e4%b8%80%e4%b8%aa%e5%8f%af%e6%af%94%e7%9a%84%e8%bf%87%e7%a8%8b%ce%b2-%e8%a1%b0%e5%8f%98%e4%b8%8e%e5%ae%83%e7%9a%84%e5%ae%87%e7%a7%b0%e5%83%8f" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>在低于 <span class="math inline">\(W\)</span> 质量的能标，核子层次的 β 衰变有效耦合可示意写为</p>
+<div class="math display">\[
+\mathcal L_\beta=-\frac{G_FV_{ud}}{\sqrt2}
+[\bar p\gamma^\mu(g_V-g_A\gamma^5)n]
+[\bar e\gamma_\mu(1-\gamma^5)\nu_e]+\mathrm{h.c.}
+\tag{52}
+\]</div><p><span class="math inline">\(G_F\)</span> 是 Fermi 常数，<span class="math inline">\(V_{ud}\)</span> 是夸克混合矩阵元，<span class="math inline">\(g_V,g_A\)</span> 是核子矢量、轴矢量有效耦合；核衰变还需核矩阵元。这不是把质子中子当作基本点粒子的完整理论，而是低能说明。宇称把轻子左流变成右流；标准模型没有相同强度的对应右手带电流，所以反演后的过程不必有相同振幅。具体在极化钴-60中，这种结构允许第6章的 <span class="math inline">\(\langle\mathbf J\rangle\cdot\mathbf p_e\)</span> 奇相关；它的实际系数还由核跃迁决定，不能仅用“电子左手”推出数值。</p>
+<p>另一个直观极限是高能弱散射：负螺旋度电子的左手成分占主导，正螺旋度电子的左手成分受质量压低。对具有相应中微子与靶的带电流过程，宇称翻转所有动量、自旋相对关系，产生的右手性费米子流不具有匹配的 <span class="math inline">\(W\)</span> 耦合。比较完整过程时应一同反演入射态、靶和出射态；不能只翻某一个电子箭头。</p>
+
+<h3 class="relative group">11.4 为什么电子质量需要 Higgs
+    <div id="114-为什么电子质量需要-higgs" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#114-%e4%b8%ba%e4%bb%80%e4%b9%88%e7%94%b5%e5%ad%90%e8%b4%a8%e9%87%8f%e9%9c%80%e8%a6%81-higgs" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>在电弱未破缺阶段，裸项 <span class="math inline">\(\bar e_Le_R\)</span> 不能单独成为规范标量：<span class="math inline">\(e_L\)</span> 属于双重态的一部分，<span class="math inline">\(e_R\)</span> 是单态，超荷也不同。Higgs 双重态可以收缩所需指标：</p>
+<div class="math display">\[
+\mathcal L_Y=-y_e\bar L_LHe_R+\mathrm{h.c.}
+\tag{53}
+\]</div><p>具体为 <span class="math inline">\(\bar L_{L,a}H_a e_R\)</span>，对 <span class="math inline">\(a=1,2\)</span> 求和，<span class="math inline">\(\bar2\otimes2\)</span> 含单态；超荷之和为 <span class="math inline">\(+1/2+1/2-1=0\)</span>；洛伦兹指标由左右手狄拉克双线性收缩。故这是真正的规范和洛伦兹标量。<span class="math inline">\(y_e\)</span> 为无量纲 Yukawa 耦合，在单代电子扇区可通过相位重定义选为实正。</p>
+<p>在幺正规范下写 <span class="math inline">\(H=(0,(v+\varphi_H)/\sqrt2)^T\)</span>，<span class="math inline">\(v\)</span> 是 Higgs 真空期望值，<span class="math inline">\(\varphi_H\)</span> 是物理 Higgs 涨落（避免与螺旋度 <span class="math inline">\(h\)</span> 混名）。代入并展开：</p>
+<div class="math display">\[
+\begin{aligned}
+\mathcal L_Y
+&amp;=-\frac{y_ev}{\sqrt2}\bar e_Le_R
+-\frac{y_e\varphi_H}{\sqrt2}\bar e_Le_R+\mathrm{h.c.}\\
+&amp;=-m_e(\bar e_Le_R+\bar e_Re_L)
+-\frac{m_e}{v}\varphi_H\bar e e,\qquad
+m_e=\frac{y_ev}{\sqrt2}.
+\end{aligned}
+\tag{54}
+\]</div><p>第一项正是式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-34" >(34)</a>的 Dirac 质量耦合，第二项把质量与 Higgs 耦合联系起来。对多代费米子 <span class="math inline">\(y\)</span> 是矩阵，需要进行味空间对角化；这里没有假装已推导质量混合的完整理论。质量把左右分量连接，并不把它们在未破缺理论中的规范表示改成相同，也不会恢复缺失的右手 <span class="math inline">\(W\)</span> 耦合。</p>
+
+<h3 class="relative group">11.5 中微子：三个问题分开回答
+    <div id="115-中微子三个问题分开回答" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#115-%e4%b8%ad%e5%be%ae%e5%ad%90%e4%b8%89%e4%b8%aa%e9%97%ae%e9%a2%98%e5%88%86%e5%bc%80%e5%9b%9e%e7%ad%94" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<ol>
+<li><strong>最小可重整化标准模型含什么？</strong> 不含 <span class="math inline">\(\nu_R\)</span>，没有通常的中微子 Dirac Yukawa 质量；在此最小场内容和可重整化假设下中微子无质量。</li>
+<li><strong>实验已说明什么？</strong> 振荡要求非零质量平方差，因此全部中微子严格无质量的最小描述不够；振荡本身不判定 Dirac 或 Majorana 性质，也不证明可探测的右手中微子存在。<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#ref-r6" >[R6，§14.2—14.4]</a></li>
+<li><strong>可以怎样扩展？</strong> 加入规范单态 <span class="math inline">\(\nu_R\)</span>，用 <span class="math inline">\(-y_\nu\bar L_L\widetilde H\nu_R+\mathrm{h.c.}\)</span>（<span class="math inline">\(\widetilde H=i\tau^2H^*\)</span>）可生成 Dirac 质量；也可允许单态 Majorana 质量并构造 seesaw；在有效理论中，双 <span class="math inline">\(L_L\)</span> 双 <span class="math inline">\(H\)</span> 的维五 Weinberg 算符可生成轻中微子 Majorana 质量而不把轻的 <span class="math inline">\(\nu_R\)</span> 作为低能独立粒子加入。</li>
+</ol>
+<p>实际高能带电弱过程主要产生负螺旋度中微子和正螺旋度反中微子，这是轻质量与左手性弱流结合的结果，不是有质量情况下的严格“螺旋度等于手性”。Majorana 情形中粒子与反粒子的语言涉及同一场的不同螺旋度和过程，需另立专题。</p>
+
+<h3 class="relative group">本章总结与核心公式
+    <div id="本章总结与核心公式-10" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#%e6%9c%ac%e7%ab%a0%e6%80%bb%e7%bb%93%e4%b8%8e%e6%a0%b8%e5%bf%83%e5%85%ac%e5%bc%8f-10" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-49" >(49)</a>—(50)展示 V-A 的手性选择与宇称像；式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-51" >(51)</a>及表示表说明缺少匹配的右手弱双重态；式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-52" >(52)</a>连接实验；式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-53" >(53)</a>—(54)推导质量来自规范不变的左右手耦合。手性规范理论是左右 Weyl 场的规范表示安排不对称的理论，不是“有手性分解就必然破坏宇称”。参考课程定位见 <a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#ref-r5" >[R5]</a> 第5、7章。</p>
+<div id="ch12" style="scroll-margin-top:110px;"></div>
+
+<h2 class="relative group">第十二章：量子场论中的宇称与手性
+    <div id="第十二章量子场论中的宇称与手性" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#%e7%ac%ac%e5%8d%81%e4%ba%8c%e7%ab%a0%e9%87%8f%e5%ad%90%e5%9c%ba%e8%ae%ba%e4%b8%ad%e7%9a%84%e5%ae%87%e7%a7%b0%e4%b8%8e%e6%89%8b%e6%80%a7" aria-label="锚点">#</a>
+    </span>
+    
+</h2>
+
+<h3 class="relative group">12.1 先固定场、自变量与内禀宇称
+    <div id="121-先固定场自变量与内禀宇称" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#121-%e5%85%88%e5%9b%ba%e5%ae%9a%e5%9c%ba%e8%87%aa%e5%8f%98%e9%87%8f%e4%b8%8e%e5%86%85%e7%a6%80%e5%ae%87%e7%a7%b0" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>对实标量 <span class="math inline">\(\phi\)</span> 与赝标量 <span class="math inline">\(a\)</span> 的基本例子，取</p>
+<div class="math display">\[
+\phi&#39;(x)=+\phi(\widetilde x),\qquad a&#39;(x)=-a(\widetilde x),
+\quad
+V&#39;^{\mu}(x)=\Lambda_P{}^\mu{}_{\nu}V^\nu(\widetilde x),
+\quad
+A&#39;^{\mu}(x)=-\Lambda_P{}^\mu{}_{\nu}A^\nu(\widetilde x).
+\tag{55}
+\]</div><p>因此普通四矢量的时间分量偶、空间分量奇；轴四矢量的时间分量奇、空间分量偶。这里的“赝”描述反定向变换，不否认它们在适当洛伦兹群下分别也是标量和四矢量。复场、多味场可有额外相位或混合矩阵，需明确指定；式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-55" >(55)</a>给出最基本的内禀宇称选择。</p>
+
+<h3 class="relative group">12.2 共轭场怎样变换
+    <div id="122-共轭场怎样变换" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#122-%e5%85%b1%e8%bd%ad%e5%9c%ba%e6%80%8e%e6%a0%b7%e5%8f%98%e6%8d%a2" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>从式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-37" >(37)</a>而非猜测出发：</p>
+<div class="math display">\[
+\bar\psi&#39;(x)=\psi&#39;^\dagger(x)\gamma^0
+=\eta_P^*\psi^\dagger(\widetilde x)\gamma^0\gamma^0
+=\eta_P^*\bar\psi(\widetilde x)\gamma^0.
+\tag{56}
+\]</div><p>于是同一场双线性的相位相消，任意 <span class="math inline">\(4\times4\)</span> 矩阵 <span class="math inline">\(\Gamma\)</span> 都满足</p>
+<div class="math display">\[
+[\bar\psi\Gamma\psi]&#39;(x)
+=\bar\psi(\widetilde x)\gamma^0\Gamma\gamma^0\psi(\widetilde x).
+\tag{57}
+\]</div><p>这是系统计算的工具，不需要逐个死记。不同场构成双线性时相位不一定相消。</p>
+
+<h3 class="relative group">12.3 五类双线性量的完整分类
+    <div id="123-五类双线性量的完整分类" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#123-%e4%ba%94%e7%b1%bb%e5%8f%8c%e7%ba%bf%e6%80%a7%e9%87%8f%e7%9a%84%e5%ae%8c%e6%95%b4%e5%88%86%e7%b1%bb" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>将 <span class="math inline">\(\Gamma=I,i\gamma^5,\gamma^\mu,\gamma^\mu\gamma^5,\sigma^{\mu\nu}\)</span> 依次代入。第一类 <span class="math inline">\(\gamma^0I\gamma^0=I\)</span>；第二类由反对易性得到 <span class="math inline">\(\gamma^0 i\gamma^5\gamma^0=-i\gamma^5\)</span>。宇称是幺正而非反幺正变换，所以这里的 <span class="math inline">\(i\)</span> 不被复共轭。第三类用式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-36" >(36)</a>条件；第四类在中间插入 <span class="math inline">\(I=(\gamma^0)^2\)</span> 得
+<span class="math inline">\(\gamma^0\gamma^\mu\gamma^5\gamma^0=(\gamma^0\gamma^\mu\gamma^0)(\gamma^0\gamma^5\gamma^0)=-\Lambda_P{}^\mu{}_{\nu}\gamma^\nu\gamma^5\)</span>。</p>
+<div class="math display">\[
+\begin{aligned}
+(\bar\psi\psi)&#39;(x)&amp;=+\bar\psi\psi(\widetilde x),\\
+(\bar\psi i\gamma^5\psi)&#39;(x)&amp;=-\bar\psi i\gamma^5\psi(\widetilde x),\\
+(\bar\psi\gamma^\mu\psi)&#39;(x)&amp;=\Lambda_P{}^\mu{}_{\nu}(\bar\psi\gamma^\nu\psi)(\widetilde x),\\
+(\bar\psi\gamma^\mu\gamma^5\psi)&#39;(x)&amp;=-\Lambda_P{}^\mu{}_{\nu}(\bar\psi\gamma^\nu\gamma^5\psi)(\widetilde x).
+\end{aligned}
+\tag{58}
+\]</div><p>这里右侧 <span class="math inline">\((\bar\psi\Gamma\psi)(\widetilde x)\)</span> 表示两个场都在同一反演位置取值，不是只改变最后一个 <span class="math inline">\(\psi\)</span> 的自变量。赝标量里加入 <span class="math inline">\(i\)</span> 使通常的双线性厄米：<span class="math inline">\(\gamma^0(i\gamma^5)^\dagger\gamma^0=i\gamma^5\)</span>；单独的 <span class="math inline">\(\bar\psi\gamma^5\psi\)</span> 是反厄米的。</p>
+<p>张量定义 <span class="math inline">\(\sigma^{\mu\nu}=\frac i2[\gamma^\mu,\gamma^\nu]\)</span>，逐项在两个伽马矩阵间插入 <span class="math inline">\(\gamma^0\gamma^0\)</span>，得</p>
+<div class="math display">\[
+T^{\mu\nu}=\bar\psi\sigma^{\mu\nu}\psi,\qquad
+T&#39;^{\mu\nu}(x)=\Lambda_P{}^\mu{}_{\rho}\Lambda_P{}^\nu{}_{\sigma}
+T^{\rho\sigma}(\widetilde x).
+\tag{59}
+\]</div><p>所以 <span class="math inline">\(T^{0i}\)</span> 为奇，<span class="math inline">\(T^{ij}\)</span> 为偶。<span class="math inline">\(1+1+4+4+6=16\)</span>，这五类构成复 <span class="math inline">\(4\times4\)</span> 矩阵空间的一组基；这里六来自反对称张量的独立分量，不需要再把对偶张量算作独立的额外六类。</p>
+<table>
+	<thead>
+			<tr>
+					<th>双线性</th>
+					<th>空间宇称分量</th>
+					<th>典型角色</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><span class="math inline">\(\bar\psi\psi\)</span></td>
+					<td>偶</td>
+					<td>Dirac 质量</td>
+			</tr>
+			<tr>
+					<td><span class="math inline">\(\bar\psi i\gamma^5\psi\)</span></td>
+					<td>奇</td>
+					<td>赝标量耦合</td>
+			</tr>
+			<tr>
+					<td><span class="math inline">\(\bar\psi\gamma^\mu\psi\)</span></td>
+					<td><span class="math inline">\(V^0\)</span> 偶，<span class="math inline">\(V^i\)</span> 奇</td>
+					<td>电荷流</td>
+			</tr>
+			<tr>
+					<td><span class="math inline">\(\bar\psi\gamma^\mu\gamma^5\psi\)</span></td>
+					<td><span class="math inline">\(A^0\)</span> 奇，<span class="math inline">\(A^i\)</span> 偶</td>
+					<td>轴矢量流</td>
+			</tr>
+			<tr>
+					<td><span class="math inline">\(\bar\psi\sigma^{\mu\nu}\psi\)</span></td>
+					<td><span class="math inline">\(T^{0i}\)</span> 奇，<span class="math inline">\(T^{ij}\)</span> 偶</td>
+					<td>磁矩等张量结构</td>
+			</tr>
+	</tbody>
+</table>
+
+<h3 class="relative group">12.4 从局部项到作用量
+    <div id="124-从局部项到作用量" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#124-%e4%bb%8e%e5%b1%80%e9%83%a8%e9%a1%b9%e5%88%b0%e4%bd%9c%e7%94%a8%e9%87%8f" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>作用量 <span class="math inline">\(S=\int dt\,d^3x\,\mathcal L\)</span>。宇称的雅可比行列式是 <span class="math inline">\(-1\)</span>，但普通积分测度使用其绝对值，所以 <span class="math inline">\(dt\,d^3x\)</span> 不变。若 <span class="math inline">\(\mathcal L&#39;(x)=\mathcal L(\widetilde x)\)</span>，变量代换给出 <span class="math inline">\(S&#39;=S\)</span>；允许相差不影响边界条件的全导数。还要保证边界条件、积分区域、量子测度与真空状态的有关条件，不把经典局部判据冒充所有量子问题的完整证明。</p>
+<p>自由狄拉克动能中导数和伽马矩阵的两个空间负号相消，质量项由式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-58" >(58)</a>为偶，所以 <span class="math inline">\(\bar\psi(i\gamma^\mu\partial_\mu-m)\psi\)</span> 守宇称。QED 的 <span class="math inline">\(\bar\psi\gamma^\mu\psi A_\mu\)</span> 是矢量与矢量缩并，也为偶。</p>
+<p>若 <span class="math inline">\(s\)</span> 为偶标量，则 <span class="math inline">\(s\bar\psi i\gamma^5\psi\)</span> 为奇，固定非零耦合通常破坏宇称；若 <span class="math inline">\(a\)</span> 为奇赝标量，则 <span class="math inline">\(a\bar\psi i\gamma^5\psi\)</span> 是两个奇量相乘，可以守宇称。若奇场获得非零真空期望值，则理论的作用量对称与选定真空是否对称又是两回事。</p>
+<p>同理，V 与 A 的混合缩并 <span class="math inline">\(V_\mu A^\mu\)</span> 为奇；只含 <span class="math inline">\((V-A)_\mu(V-A)^\mu\)</span> 时展开为 <span class="math inline">\(V^2+A^2-2V\cdot A\)</span>（不同流时应保留次序和各自指标），显露出宇称奇的交叉项。把 <span class="math inline">\(L\)</span> 耦合换成相等的 <span class="math inline">\(R\)</span> 耦合并非标准模型已有的操作，它会改造理论。</p>
+
+<h3 class="relative group">本章总结与核心公式
+    <div id="本章总结与核心公式-11" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#%e6%9c%ac%e7%ab%a0%e6%80%bb%e7%bb%93%e4%b8%8e%e6%a0%b8%e5%bf%83%e5%85%ac%e5%bc%8f-11" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-55" >(55)</a>区分各种场；式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-56" >(56)</a>—(57)是双线性推导工具；式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-58" >(58)</a>—(59)给出完整分类。判断拉格朗日量需要同时变换所有场、导数、自变量和背景。洛伦兹标量只保证连续适当洛伦兹不变，可能仍是宇称奇项。</p>
+<div id="ch13" style="scroll-margin-top:110px;"></div>
+
+<h2 class="relative group">第十三章：统一数学框架与概念关系
+    <div id="第十三章统一数学框架与概念关系" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#%e7%ac%ac%e5%8d%81%e4%b8%89%e7%ab%a0%e7%bb%9f%e4%b8%80%e6%95%b0%e5%ad%a6%e6%a1%86%e6%9e%b6%e4%b8%8e%e6%a6%82%e5%bf%b5%e5%85%b3%e7%b3%bb" aria-label="锚点">#</a>
+    </span>
+    
+</h2>
+
+<h3 class="relative group">13.1 空间正交群怎样组织所有定向规律
+    <div id="131-空间正交群怎样组织所有定向规律" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#131-%e7%a9%ba%e9%97%b4%e6%ad%a3%e4%ba%a4%e7%be%a4%e6%80%8e%e6%a0%b7%e7%bb%84%e7%bb%87%e6%89%80%e6%9c%89%e5%ae%9a%e5%90%91%e8%a7%84%e5%be%8b" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>行列式映射 <span class="math inline">\(\det:O(3)\to\{+1,-1\}\)</span> 是群同态，核为 <span class="math inline">\(SO(3)\)</span>。三维中心反演 <span class="math inline">\(P_3=-I_3\)</span> 与全部矩阵对易。对任意 <span class="math inline">\(R\in O(3)\)</span>，若 <span class="math inline">\(\det R=-1\)</span>，则 <span class="math inline">\(Q=P_3R\)</span> 的行列式为 <span class="math inline">\(+1\)</span>，故 <span class="math inline">\(R=P_3Q\)</span>；若 <span class="math inline">\(\det R=+1\)</span>，则 <span class="math inline">\(R=Q\)</span>。于是三维有</p>
+<div class="math display">\[
+O(3)\simeq SO(3)\times\mathbb Z_2,\qquad
+\mathbf v&#39;=R\mathbf v,\quad
+\mathbf a&#39;=\det(R)R\mathbf a,\quad
+s&#39;=s,\quad q&#39;=\det(R)q.
+\tag{60}
+\]</div><p>这里 <span class="math inline">\(\mathbb Z_2\)</span> 由 <span class="math inline">\(I_3,P_3\)</span> 生成。二维 <span class="math inline">\(-I_2\)</span> 已在 <span class="math inline">\(SO(2)\)</span> 内，不能直接用同一中心反演构造这个直积；一般 <span class="math inline">\(O(n)\)</span> 的结构要按维数讨论。式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-60" >(60)</a>只主张三维。</p>
+<p>极向量表示与轴向量表示在 <span class="math inline">\(SO(3)\)</span> 上相同，在整个 <span class="math inline">\(O(3)\)</span> 上相差一个行列式因子。赝标量也正是给普通标量乘上这个一维符号表示。这给“赝”的命名一个统一而具体的意义。</p>
+
+<h3 class="relative group">13.2 旋量需要的群比 SO(3) 更细
+    <div id="132-旋量需要的群比-so3-更细" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#132-%e6%97%8b%e9%87%8f%e9%9c%80%e8%a6%81%e7%9a%84%e7%be%a4%e6%af%94-so3-%e6%9b%b4%e7%bb%86" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>自旋 <span class="math inline">\(1/2\)</span> 在转 <span class="math inline">\(2\pi\)</span> 时旋量变号，而普通三维向量回到自身；因此旋量是 <span class="math inline">\(SO(3)\)</span> 的投影表示，等价地是其双覆盖 <span class="math inline">\(Spin(3)\simeq SU(2)\)</span> 的线性表示。不能用空间 <span class="math inline">\(3\times3\)</span> 正交矩阵直接乘四分量狄拉克旋量。</p>
+<p>相对论中，<span class="math inline">\(Spin^+(1,3)\simeq SL(2,\mathbb C)\)</span> 覆盖保持空间、时间定向的洛伦兹群连通部分。两种 Weyl 表示在连续群下不混合；Dirac 表示为两者直和，宇称由额外矩阵 <span class="math inline">\(\gamma^0\)</span> 交换两块。包含反射的覆盖群涉及 Pin 结构及其平方约定，留待后续专题，本篇仅采用已经明确的平直时空普通 Dirac 实现。</p>
+<p>几何手性的两类形状与 Weyl 表示的两类旋量都被宇称联系起来；这是一种结构上的对应，不是形状分类和洛伦兹表示分类之间的一一同构。几何手性并不提供弱超荷，也不能推导 V-A 耦合。</p>
+
+<h3 class="relative group">13.3 对称性、守恒量与自然界的选择
+    <div id="133-对称性守恒量与自然界的选择" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#133-%e5%af%b9%e7%a7%b0%e6%80%a7%e5%ae%88%e6%81%92%e9%87%8f%e4%b8%8e%e8%87%aa%e7%84%b6%e7%95%8c%e7%9a%84%e9%80%89%e6%8b%a9" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>空间旋转的连续对称性与角动量守恒相连；离散宇称对称性则意味着演化保持两个宇称子空间，并不自动给出一个连续 Noether 流。手性还有第二种常见用法：“手性对称性”指左右场独立的内部变换，例如无质量自由 Dirac 场的左右相位旋转；这与一个旋量的 <span class="math inline">\(\gamma^5\)</span> 投影相关，却不等于宇称，更不等于几何手性。量子异常可能改变轴流守恒，当前不展开。</p>
+<p>为什么弱相互作用能区分左右？直接的实验回答是存在奇宇称相关；标准模型的回答是左右场属于不同规范表示，<span class="math inline">\(W\)</span> 只具有左手费米子流，没有宇称所需的对应右流。标准模型描述并解释了这种结构如何产生观测结果，却没有从单纯空间几何推出“自然界必须选择这一结构”。向更深层追问可进入左右对称扩展等研究方向，不能把未证假说写成必然结论。</p>
+
+<h3 class="relative group">13.4 概念关系图
+    <div id="134-概念关系图" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#134-%e6%a6%82%e5%bf%b5%e5%85%b3%e7%b3%bb%e5%9b%be" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p><figure><img
+    class="my-0 rounded-md"
+    loading="lazy"
+    decoding="async"
+    fetchpriority="low"
+    alt="概念关系图"
+    src="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/attachments/chapter-01/Figure10-Concept-Relations.svg"
+    ></figure>
+</p>
+<p><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/attachments/chapter-01/Figure10-Concept-Relations.svg" >查看原图</a></p>
+<p><strong>图10：概念关系图。</strong> 几何手性和场手性位于不同分支；在宇称处发生联系。箭头表示知识或结构联系，不都表示因果或逻辑蕴含。</p>
+
+<h3 class="relative group">13.5 数学公式关系图
+    <div id="135-数学公式关系图" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#135-%e6%95%b0%e5%ad%a6%e5%85%ac%e5%bc%8f%e5%85%b3%e7%b3%bb%e5%9b%be" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p><figure><img
+    class="my-0 rounded-md"
+    loading="lazy"
+    decoding="async"
+    fetchpriority="low"
+    alt="数学公式关系图"
+    src="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/attachments/chapter-01/Figure11-Formula-Relations.svg"
+    ></figure>
+</p>
+<p><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/attachments/chapter-01/Figure11-Formula-Relations.svg" >查看原图</a></p>
+<p><strong>图11：数学关系图。</strong> 精确指标、相位及适用条件以式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-16" >(16)</a>、(37)—(50)为准；图中缩写只用于定位公式。两个基础分支分别是欧氏定向与 Clifford 代数，不能把 <span class="math inline">\(3\times3\)</span> 矩阵和 <span class="math inline">\(4\times4\)</span> 矩阵当作同一对象。</p>
+
+<h3 class="relative group">本章总结与核心公式
+    <div id="本章总结与核心公式-12" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#%e6%9c%ac%e7%ab%a0%e6%80%bb%e7%bb%93%e4%b8%8e%e6%a0%b8%e5%bf%83%e5%85%ac%e5%bc%8f-12" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-60" >(60)</a>统一三维张量定向规律。宇称的几何部分、量子表示与相互作用检验是三个层次；既可存在宇称相容的 Dirac 表示，也可有不守宇称的具体动力学。图10、11提供跨章查阅入口。</p>
+<div id="ch14" style="scroll-margin-top:110px;"></div>
+
+<h2 class="relative group">第十四章：综合比较与知识总结
+    <div id="第十四章综合比较与知识总结" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#%e7%ac%ac%e5%8d%81%e5%9b%9b%e7%ab%a0%e7%bb%bc%e5%90%88%e6%af%94%e8%be%83%e4%b8%8e%e7%9f%a5%e8%af%86%e6%80%bb%e7%bb%93" aria-label="锚点">#</a>
+    </span>
+    
+</h2>
+
+<h3 class="relative group">14.1 定义、数学对象与变换：第一张对照表
+    <div id="141-定义数学对象与变换第一张对照表" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#141-%e5%ae%9a%e4%b9%89%e6%95%b0%e5%ad%a6%e5%af%b9%e8%b1%a1%e4%b8%8e%e5%8f%98%e6%8d%a2%e7%ac%ac%e4%b8%80%e5%bc%a0%e5%af%b9%e7%85%a7%e8%a1%a8" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>为避免过宽表格难以阅读，将八个比较维度分成两张表，以同名概念逐行对应。</p>
+<table>
+	<thead>
+			<tr>
+					<th>概念</th>
+					<th>学科</th>
+					<th>数学定义</th>
+					<th>数学对象</th>
+					<th>变换性质</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>镜像变换</td>
+					<td>欧氏几何</td>
+					<td><span class="math inline">\(M_\mathbf n=I-2\mathbf n\mathbf n^T\)</span>，非原点平面加平移</td>
+					<td>线性或仿射映射</td>
+					<td>单个法向反号，<span class="math inline">\(\det M=-1\)</span></td>
+			</tr>
+			<tr>
+					<td>镜像对称</td>
+					<td>几何、物理</td>
+					<td><span class="math inline">\(M(S)=S\)</span>；物理还检查规律</td>
+					<td>对象或理论的性质</td>
+					<td>被该反射保持</td>
+			</tr>
+			<tr>
+					<td>中心对称</td>
+					<td>几何</td>
+					<td><span class="math inline">\(2\mathbf c-S=S\)</span></td>
+					<td>对象的性质</td>
+					<td>二维保定向，三维反定向</td>
+			</tr>
+			<tr>
+					<td>空间反演</td>
+					<td>几何、物理</td>
+					<td><span class="math inline">\(\mathbf x\mapsto-\mathbf x\)</span>，<span class="math inline">\(t\)</span> 不变</td>
+					<td>空间或时空映射</td>
+					<td>三维 <span class="math inline">\(P_3=-I_3\)</span></td>
+			</tr>
+			<tr>
+					<td>宇称</td>
+					<td>量子力学、场论</td>
+					<td>空间反演的量子实现及其对称性</td>
+					<td><span class="math inline">\(\hat P\)</span>、场的变换规则、本征值</td>
+					<td>常用 <span class="math inline">\(\hat P^2=I\)</span>，Dirac 内部矩阵 <span class="math inline">\(\gamma^0\)</span></td>
+			</tr>
+			<tr>
+					<td>几何手性</td>
+					<td>几何、分子物理</td>
+					<td>与镜像不能由保定向刚性运动重合</td>
+					<td>完整有结构对象的等价类</td>
+					<td>反定向变换交换镜像类别</td>
+			</tr>
+			<tr>
+					<td>场论手性</td>
+					<td>相对论、场论</td>
+					<td><span class="math inline">\(\gamma^5\psi_{L,R}=\mp\psi_{L,R}\)</span></td>
+					<td>Weyl 表示、场分量</td>
+					<td>连续适当洛伦兹不混合，宇称交换</td>
+			</tr>
+			<tr>
+					<td>螺旋度</td>
+					<td>粒子物理</td>
+					<td><span class="math inline">\(h=\mathbf S\cdot\widehat{\mathbf p}\)</span></td>
+					<td>态的量子数与动量相关算符</td>
+					<td>旋转不变，宇称反号；有质量时可随 boost 改变</td>
+			</tr>
+			<tr>
+					<td>极向量</td>
+					<td>力学、电磁学</td>
+					<td><span class="math inline">\(\mathbf v&#39;=R\mathbf v\)</span></td>
+					<td><span class="math inline">\(O(3)\)</span> 向量表示</td>
+					<td>反演反号</td>
+			</tr>
+			<tr>
+					<td>轴向量</td>
+					<td>力学、电磁学</td>
+					<td><span class="math inline">\(\mathbf a&#39;=\det(R)R\mathbf a\)</span></td>
+					<td>扭转的向量表示</td>
+					<td>反演不变</td>
+			</tr>
+			<tr>
+					<td>赝标量</td>
+					<td>几何、场论</td>
+					<td><span class="math inline">\(q&#39;=\det(R)q\)</span></td>
+					<td>一维符号表示</td>
+					<td>旋转不变，反射反号</td>
+			</tr>
+	</tbody>
+</table>
+
+<h3 class="relative group">14.2 物理意义、实例与误区：第二张对照表
+    <div id="142-物理意义实例与误区第二张对照表" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#142-%e7%89%a9%e7%90%86%e6%84%8f%e4%b9%89%e5%ae%9e%e4%be%8b%e4%b8%8e%e8%af%af%e5%8c%ba%e7%ac%ac%e4%ba%8c%e5%bc%a0%e5%af%b9%e7%85%a7%e8%a1%a8" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<table>
+	<thead>
+			<tr>
+					<th>概念</th>
+					<th>物理含义与实例</th>
+					<th>与其他概念的关系</th>
+					<th>常见误区</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>镜像变换</td>
+					<td>理想镜子两侧对应点</td>
+					<td>三次正交反射给三维反演</td>
+					<td>能构造镜像不等于对象对称</td>
+			</tr>
+			<tr>
+					<td>镜像对称</td>
+					<td>无标记球、正方形某镜线</td>
+					<td>是指定变换下的性质</td>
+					<td>任何物体都有镜像，所以都镜面对称</td>
+			</tr>
+			<tr>
+					<td>中心对称</td>
+					<td>圆心、立方体中心</td>
+					<td>原点中心的映射是反演</td>
+					<td>二维、三维都等于普通半周旋转</td>
+			</tr>
+			<tr>
+					<td>空间反演</td>
+					<td>反转全部空间坐标</td>
+					<td>是宇称的几何部分，与单面反射差旋转</td>
+					<td>只改一个坐标就叫三维中心反演</td>
+			</tr>
+			<tr>
+					<td>宇称</td>
+					<td>偶奇波函数、衰变镜像检验</td>
+					<td>由 <span class="math inline">\([H,P]=0\)</span> 判断是否守恒</td>
+					<td>定义了算符就一定守恒；忽略内部矩阵</td>
+			</tr>
+			<tr>
+					<td>几何手性</td>
+					<td>左右手、镜像异构体、螺旋</td>
+					<td>反定向敏感，但不是旋量分类</td>
+					<td>没镜面就一定手性；有手性就一定 P 破缺</td>
+			</tr>
+			<tr>
+					<td>场论手性</td>
+					<td>左、右 Weyl 场</td>
+					<td>质量耦合两分量，P 交换它们</td>
+					<td>等于手掌形状；等于任意质量下的螺旋度</td>
+			</tr>
+			<tr>
+					<td>螺旋度</td>
+					<td>自旋沿或逆运动方向</td>
+					<td>无质量对应须区别粒子、反粒子</td>
+					<td>静止粒子也有固定螺旋度；所有 boost 都保持</td>
+			</tr>
+			<tr>
+					<td>极向量</td>
+					<td>位置、动量、电场</td>
+					<td>两个极向量叉乘成轴向量</td>
+					<td>所有箭头在反射下都一样</td>
+			</tr>
+			<tr>
+					<td>轴向量</td>
+					<td>角动量、自旋、磁场</td>
+					<td>与极向量点积成赝标量</td>
+					<td>自旋一定是小球自转；轴向量在任何镜面下都不变</td>
+			</tr>
+			<tr>
+					<td>赝标量</td>
+					<td>三重积、<span class="math inline">\(\mathbf S\cdot\mathbf p\)</span>、<span class="math inline">\(\mathbf E\cdot\mathbf B\)</span></td>
+					<td>承载反定向符号表示</td>
+					<td>点积必然宇称偶；赝标量不能出现在守P作用量中</td>
+			</tr>
+	</tbody>
+</table>
+
+<h3 class="relative group">14.3 核心公式清单与连续编号索引
+    <div id="143-核心公式清单与连续编号索引" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#143-%e6%a0%b8%e5%bf%83%e5%85%ac%e5%bc%8f%e6%b8%85%e5%8d%95%e4%b8%8e%e8%bf%9e%e7%bb%ad%e7%bc%96%e5%8f%b7%e7%b4%a2%e5%bc%95" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>这里汇总正文全部编号，便于查阅；适用条件仍以各章为准。</p>
+<table>
+	<thead>
+			<tr>
+					<th>编号</th>
+					<th>公式主题或核心形式</th>
+					<th>使用范围与提醒</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-1" >(1)</a></td>
+					<td>主动 <span class="math inline">\(Rv\)</span>，被动 <span class="math inline">\(R^{-1}v\)</span></td>
+					<td>按第1章的新基定义</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-2" >(2)</a></td>
+					<td><span class="math inline">\(R^TR=I\)</span>，<span class="math inline">\(\det R=\pm1\)</span></td>
+					<td>欧氏线性等距</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-3" >(3)</a></td>
+					<td><span class="math inline">\(O(3),SO(3)\)</span></td>
+					<td>正交与普通旋转</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-4" >(4)</a></td>
+					<td><span class="math inline">\((x,y)\mapsto(-x,y)\)</span></td>
+					<td>关于 <span class="math inline">\(y\)</span> 轴</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-5" >(5)</a></td>
+					<td><span class="math inline">\(x&#39;=x-2(n\cdot x-d)n\)</span></td>
+					<td>单位法向，任意仿射平面</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-6" >(6)</a></td>
+					<td>三个坐标镜面矩阵</td>
+					<td>只翻法向分量</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-7" >(7)</a></td>
+					<td><span class="math inline">\(I_c(x)=2c-x\)</span>，<span class="math inline">\(\det(-I_n)=(-1)^n\)</span></td>
+					<td>任意维</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-8" >(8)</a></td>
+					<td>三维 <span class="math inline">\((x,y,z)\mapsto(-x,-y,-z)\)</span></td>
+					<td>与二维比较</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-9" >(9)</a></td>
+					<td><span class="math inline">\(P_3=R_xR_yR_z\)</span></td>
+					<td>正交镜面，共同中心</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-10" >(10)</a></td>
+					<td><span class="math inline">\(\widetilde x=(t,-\mathbf x)\)</span></td>
+					<td>时空宇称几何部分</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-11" >(11)</a></td>
+					<td><span class="math inline">\((P\psi)(x)=\psi(-x)\)</span>，<span class="math inline">\(P^2=I\)</span></td>
+					<td>无自旋常用相位约定</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-12" >(12)</a></td>
+					<td><span class="math inline">\(P\lvert\psi\rangle=\pi\lvert\psi\rangle\)</span>，<span class="math inline">\(\pi=\pm1\)</span></td>
+					<td><span class="math inline">\(P^2=I\)</span> 的非零本征态</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-13" >(13)</a></td>
+					<td><span class="math inline">\([H,P]=0\Leftrightarrow[U(t),P]=0\)</span></td>
+					<td>定义域条件；含时见正文</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-14" >(14)</a></td>
+					<td><span class="math inline">\(d\langle P\rangle/dt=(i/\hbar)\langle[H,P]\rangle\)</span></td>
+					<td>P 无显式时间依赖</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-15" >(15)</a></td>
+					<td>谐振子 <span class="math inline">\(P\psi_n=(-1)^n\psi_n\)</span></td>
+					<td>偶势的一维标准谐振子</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-16" >(16)</a></td>
+					<td><span class="math inline">\((RA)\times(RB)=\det(R)R(A\times B)\)</span></td>
+					<td>R 正交，A、B 极向量</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-17" >(17)</a></td>
+					<td><span class="math inline">\(L&#39;=L\)</span>，<span class="math inline">\(S&#39;=S\)</span></td>
+					<td>三维中心反演</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-18" >(18)</a></td>
+					<td><span class="math inline">\(F=q(E+v\times B)\)</span></td>
+					<td>电荷宇称偶</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-19" >(19)</a></td>
+					<td><span class="math inline">\(E&#39;(x)=-E(\widetilde x)\)</span>，<span class="math inline">\(B&#39;(x)=B(\widetilde x)\)</span></td>
+					<td>经典电磁场</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-20" >(20)</a></td>
+					<td><span class="math inline">\((S\cdot p)&#39;=\det(R)S\cdot p\)</span></td>
+					<td>轴向量乘极向量</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-21" >(21)</a></td>
+					<td><span class="math inline">\(W=W_0[1+A\mathcal P\cdot p_e/E_e]\)</span></td>
+					<td>示意极化角分布，非精密拟合</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-22" >(22)</a></td>
+					<td><span class="math inline">\(\mathcal P\cdot p_e\to-\mathcal P\cdot p_e\)</span></td>
+					<td>β 衰变宇称判据</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-23" >(23)</a></td>
+					<td><span class="math inline">\(\chi=a\cdot(b\times c)\)</span></td>
+					<td>有序三边有向体积</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-24" >(24)</a></td>
+					<td><span class="math inline">\(\chi&#39;=\det(R)\chi\)</span></td>
+					<td>非万能整体手性判据</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-25" >(25)</a></td>
+					<td><span class="math inline">\((i\gamma^\mu\partial_\mu-m)\psi=0\)</span>，Clifford 代数</td>
+					<td>自由 Dirac 方程</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-26" >(26)</a></td>
+					<td>泡利矩阵、<span class="math inline">\(\sigma^\mu,\bar\sigma^\mu\)</span></td>
+					<td>本文度规与号</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-27" >(27)</a></td>
+					<td>手性基具体 <span class="math inline">\(\gamma^\mu\)</span></td>
+					<td>2×2 块</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-28" >(28)</a></td>
+					<td><span class="math inline">\(\gamma^5=i\gamma^0\gamma^1\gamma^2\gamma^3\)</span> 及代数</td>
+					<td>次序、度规须固定</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-29" >(29)</a></td>
+					<td><span class="math inline">\(\gamma^5=\operatorname{diag}(-I_2,I_2)\)</span></td>
+					<td>手性基</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-30" >(30)</a></td>
+					<td><span class="math inline">\(P_{L,R}=(I\mp\gamma^5)/2\)</span></td>
+					<td>投影定义</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-31" >(31)</a></td>
+					<td>幂等、厄米、正交、完备</td>
+					<td>任意等价伽马表象</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-32" >(32)</a></td>
+					<td><span class="math inline">\(\psi_L=(\ell,0)^T,\psi_R=(0,r)^T\)</span></td>
+					<td>手性基的嵌入</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-33" >(33)</a></td>
+					<td><span class="math inline">\(i\sigma\partial r=m\ell\)</span>，<span class="math inline">\(i\bar\sigma\partial\ell=mr\)</span></td>
+					<td>m=0 解耦</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-34" >(34)</a></td>
+					<td><span class="math inline">\(\bar\psi\psi=r^\dagger\ell+\ell^\dagger r\)</span></td>
+					<td>质量联系两手性</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-35" >(35)</a></td>
+					<td><span class="math inline">\(\gamma=U\gamma_DU^\dagger\)</span></td>
+					<td>旋量同步换基</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-36" >(36)</a></td>
+					<td>反演后的 Dirac 算符</td>
+					<td>链式法则推内部矩阵</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-37" >(37)</a></td>
+					<td><span class="math inline">\(\psi&#39;(x)=\eta_P\gamma^0\psi(\widetilde x)\)</span></td>
+					<td>普通 Dirac 宇称</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-38" >(38)</a></td>
+					<td><span class="math inline">\(\gamma^0P_L=P_R\gamma^0\)</span> 及互换式</td>
+					<td>由反对易关系</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-39" >(39)</a></td>
+					<td><span class="math inline">\(\psi&#39;_L=\eta_P\gamma^0\psi_R(\widetilde x)\)</span></td>
+					<td>先变换后投影</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-40" >(40)</a></td>
+					<td><span class="math inline">\((\ell&#39;,r&#39;)=\eta_P(r,\ell)(\widetilde x)\)</span></td>
+					<td>与图7对应</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-41" >(41)</a></td>
+					<td><span class="math inline">\(h=S\cdot p/\lvert p\rvert\)</span></td>
+					<td>p 非零，单位本征值约定明确</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-42" >(42)</a></td>
+					<td><span class="math inline">\(P:h\to-h\)</span></td>
+					<td>有无质量均成立</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-43" >(43)</a></td>
+					<td>正频平面波的两块方程</td>
+					<td><span class="math inline">\(e^{-ipx}\)</span></td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-44" >(44)</a></td>
+					<td>粒子左右权重 <span class="math inline">\((1\mp\lambda\beta)/2\)</span></td>
+					<td>正能平面波，非通用截面</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-45" >(45)</a></td>
+					<td><span class="math inline">\(\gamma^5u_\lambda=\lambda u_\lambda\)</span></td>
+					<td>无质量粒子</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-46" >(46)</a></td>
+					<td><span class="math inline">\([H,\gamma^5]=2m\gamma^0\gamma^5\)</span></td>
+					<td>自由 Dirac 动力学</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-47" >(47)</a></td>
+					<td>场的粒子、反粒子展开</td>
+					<td>傅里叶约定固定</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-48" >(48)</a></td>
+					<td><span class="math inline">\(\gamma^5v_h=-2hv_h\)</span></td>
+					<td>无质量；h 标物理反粒子态</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-49" >(49)</a></td>
+					<td><span class="math inline">\(J_L=\bar f\gamma(1-\gamma^5)g=2\bar f_L\gamma g_L\)</span></td>
+					<td>V-A</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-50" >(50)</a></td>
+					<td><span class="math inline">\(J&#39;_L=\Lambda_PJ_R(\widetilde x)\)</span></td>
+					<td>不同场注意内禀相位</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-51" >(51)</a></td>
+					<td><span class="math inline">\(L_L=(\nu_{eL},e_L)^T\)</span></td>
+					<td>弱同位旋，不是旋量两分量</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-52" >(52)</a></td>
+					<td>低能 β 衰变有效耦合</td>
+					<td>核子层次，需核矩阵元</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-53" >(53)</a></td>
+					<td><span class="math inline">\(\mathcal L_Y=-y_e\bar L_LHe_R+\mathrm{h.c.}\)</span></td>
+					<td>规范不变 Yukawa</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-54" >(54)</a></td>
+					<td><span class="math inline">\(m_e=y_ev/\sqrt2\)</span>，Higgs 耦合</td>
+					<td>单代实正 y 约定</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-55" >(55)</a></td>
+					<td>标量、赝标量、矢量、轴矢量场</td>
+					<td>自变量也变换</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-56" >(56)</a></td>
+					<td><span class="math inline">\(\bar\psi&#39;=\eta_P^*\bar\psi(\widetilde x)\gamma^0\)</span></td>
+					<td>共轭不能漏矩阵</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-57" >(57)</a></td>
+					<td><span class="math inline">\(\Gamma\mapsto\gamma^0\Gamma\gamma^0\)</span></td>
+					<td>同一场双线性</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-58" >(58)</a></td>
+					<td>S、P、V、A 双线性宇称</td>
+					<td>i 不被宇称共轭</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-59" >(59)</a></td>
+					<td><span class="math inline">\(T&#39;^{\mu\nu}=\Lambda^\mu{}_{\rho}\Lambda^\nu{}_{\sigma}T^{\rho\sigma}\)</span></td>
+					<td>张量时间空间分量奇</td>
+			</tr>
+			<tr>
+					<td><a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-60" >(60)</a></td>
+					<td><span class="math inline">\(O(3)\simeq SO(3)\times\mathbb Z_2\)</span> 及四类表示</td>
+					<td>三维，不能照搬二维</td>
+			</tr>
+	</tbody>
+</table>
+
+<h3 class="relative group">14.4 用四个判断步骤避免混淆
+    <div id="144-用四个判断步骤避免混淆" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#144-%e7%94%a8%e5%9b%9b%e4%b8%aa%e5%88%a4%e6%96%ad%e6%ad%a5%e9%aa%a4%e9%81%bf%e5%85%8d%e6%b7%b7%e6%b7%86" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>遇到“左右”时，先问它描述的是形状、场表示还是动量投影；遇到“变换”时，先说明主动或被动，以及坐标、态、场分量分别怎样动；遇到“对称”时，检查整个系统而不仅是公式外形；遇到“守恒”时，给出具体哈密顿量和条件。</p>
+<p>【物理结论】宇称不只是“互换左右手”这一句形象说法，而是空间反演在所有物理对象上的相容作用。弱作用破坏的是这一整体等价性；手性投影、几何手性、螺旋度分别提供不同层次的描述，不能互相取代。</p>
+
+<h3 class="relative group">本章总结与核心公式
+    <div id="本章总结与核心公式-13" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#%e6%9c%ac%e7%ab%a0%e6%80%bb%e7%bb%93%e4%b8%8e%e6%a0%b8%e5%bf%83%e5%85%ac%e5%bc%8f-13" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>两张概念表与式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-1" >(1)</a>—(60)构成查阅索引。最短的推导主线是式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-2" >(2)</a> → (16)、(24)，以及式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-25" >(25)</a> → (28) → (38) → (49)—(50)；前一条说明定向，后一条说明旋量宇称与弱流。它们在实验中通过式<a href="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/#eq-22" >(22)</a>相接。</p>
+<div id="references" style="scroll-margin-top:110px;"></div>
+
+<h2 class="relative group">参考资料与来源定位
+    <div id="参考资料与来源定位" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#%e5%8f%82%e8%80%83%e8%b5%84%e6%96%99%e4%b8%8e%e6%9d%a5%e6%ba%90%e5%ae%9a%e4%bd%8d" aria-label="锚点">#</a>
+    </span>
+    
+</h2>
+<p>正文中的 [R编号] 指向下表。实验史和经验事实来自原论文或机构记录；正文数学步骤为按本文约定重新展开的推导，示意图不是文献图片或实验数据。网络来源核对日期：2026-12-04。未核对的印刷版页码不列出。</p>
+<table>
+	<thead>
+			<tr>
+					<th>编号</th>
+					<th>可查证资料</th>
+					<th>本文用途与定位</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><span id="ref-r1" style="scroll-margin-top:110px;">R1</span></td>
+					<td>T. D. Lee and C. N. Yang, <em>Question of Parity Conservation in Weak Interactions</em>, Physical Review <strong>104</strong>, 254–258 (1956), <a href="https://doi.org/10.1103/PhysRev.104.254"  target="_blank" rel="noreferrer">DOI:10.1103/PhysRev.104.254</a>；勘误 Phys. Rev. <strong>106</strong>, 1371 (1957)</td>
+					<td>弱作用宇称问题与实验建议；核对出版社题录和摘要，不声称逐页复现历史论证</td>
+			</tr>
+			<tr>
+					<td><span id="ref-r2" style="scroll-margin-top:110px;">R2</span></td>
+					<td>C. S. Wu, E. Ambler, R. W. Hayward, D. D. Hoppes and R. P. Hudson, <em>Experimental Test of Parity Conservation in Beta Decay</em>, Physical Review <strong>105</strong>, 1413–1415 (1957), <a href="https://doi.org/10.1103/PhysRev.105.1413"  target="_blank" rel="noreferrer">DOI:10.1103/PhysRev.105.1413</a></td>
+					<td>钴-60实验原始文献；题录、作者与发表日期由出版社核对；装置与结论另见 R3，未重新拟合原始数据</td>
+			</tr>
+			<tr>
+					<td><span id="ref-r3" style="scroll-margin-top:110px;">R3</span></td>
+					<td>NIST, <a href="https://www.nist.gov/pml/fall-parity/reversal-parity-law-nuclear-physics"  target="_blank" rel="noreferrer"><em>The Reversal of Parity Law in Nuclear Physics</em></a></td>
+					<td>低温极化、β 计数、γ 监测、反转极化与发射偏好；机构实验史记录</td>
+			</tr>
+			<tr>
+					<td><span id="ref-r4" style="scroll-margin-top:110px;">R4</span></td>
+					<td>David Tong, <a href="https://www.damtp.cam.ac.uk/user/tong/qft.htm"  target="_blank" rel="noreferrer"><em>Quantum Field Theory</em></a>，<a href="https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S4.html"  target="_blank" rel="noreferrer">第4章 The Dirac Equation</a></td>
+					<td>公开课程阅读定位：§4.4 Chiral Spinors、§4.4.2 gamma5、§4.4.3 Parity、§4.7.2 Helicity；本篇采用自身明示的矩阵、傅里叶和反粒子标签</td>
+			</tr>
+			<tr>
+					<td><span id="ref-r5" style="scroll-margin-top:110px;">R5</span></td>
+					<td>David Tong, <a href="https://www.davidtong.org/teaching/standard-model/"  target="_blank" rel="noreferrer"><em>The Standard Model</em></a></td>
+					<td>公开课程导航：第1章 Symmetries，第3章 Strong Force，第5章 Electroweak Interactions，第7章 Neutrinos；用于后续系统阅读，不虚构具体纸本页码</td>
+			</tr>
+			<tr>
+					<td><span id="ref-r6" style="scroll-margin-top:110px;">R6</span></td>
+					<td>M. C. Gonzalez-Garcia and R. Wendell, Particle Data Group, <a href="https://pdg.lbl.gov/2025/reviews/rpp2025-rev-neutrino-mixing.pdf"  target="_blank" rel="noreferrer"><em>Neutrino Masses, Mixing, and Oscillations</em>, 2025 review</a></td>
+					<td>已打开并核对目录、§14.1 最小标准模型、§14.2 质量扩展、§14.4 振荡、§14.9.2 Dirac/Majorana 检验的来源定位；不引用未核对的最新拟合数值</td>
+			</tr>
+	</tbody>
+</table>
+
+<h3 class="relative group">教材延伸阅读
+    <div id="教材延伸阅读" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#%e6%95%99%e6%9d%90%e5%bb%b6%e4%bc%b8%e9%98%85%e8%af%bb" aria-label="锚点">#</a>
+    </span>
+    
+</h3>
+<p>下列均为真实教材，列作学习路线；本次未提供本地版本、未逐页查阅，不声称以上每项推导直接摘自其指定页码。购买或借阅不同版次时，以实际目录与符号约定为准。</p>
+<ul>
+<li>J. J. Sakurai and Jim Napolitano, <em>Modern Quantum Mechanics</em>：量子对称性、离散变换和角动量。</li>
+<li>J. D. Bjorken and S. D. Drell, <em>Relativistic Quantum Mechanics</em>：狄拉克方程、旋量和离散对称性。</li>
+<li>Michael E. Peskin and Daniel V. Schroeder, <em>An Introduction to Quantum Field Theory</em>：Dirac 场、双线性、弱相互作用与电弱理论。</li>
+<li>Mark Srednicki, <em>Quantum Field Theory</em>：二分量与四分量旋量、离散对称性、标准模型。</li>
+<li>Steven Weinberg, <em>The Quantum Theory of Fields, Volume I: Foundations</em>：从粒子表示到量子场与离散对称性。</li>
+<li>David Griffiths, <em>Introduction to Elementary Particles</em>：弱相互作用和粒子物理实验背景。</li>
+</ul>
+<p>不同教材的 <span class="math inline">\(\gamma^5\)</span>、度规、超荷、宇称共轭方向及 <span class="math inline">\(v\)</span> 旋量标签可能不同。核对时先翻译约定，再比较相同物理对象与过程，不能把一个单独的负号差异直接判作错误。</p>
+
+        </div>
+        
+          <section class="site-downloads" aria-labelledby="downloads-title">
+            <h2 id="downloads-title">下载</h2>
+            
+              <ul><li><a href="/attachments/zh/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/markdown.zip" download>Markdown &#43; resources</a></li></ul>
+            
+            
+          </section>
+        
+        
+          <footer class="site-article-footer">
+
+
+
+
+  
+    
+    
+  
+
+
+</footer>
+        
+        
+
+  
+  
+  
+  <section id="comments" class="site-comments" aria-labelledby="comments-title"
+    data-site-comments data-repo="PeterBenjaminZhu/peterbenjaminzhu.github.io" data-repo-id="R_kgDOVqUVYg"
+    data-category="Website Notes" data-category-id="DIC_kwDOVqUVYs4DLMiy"
+    data-term="/topics/transformations-symmetries-conservation-laws/reflection-parity-chirality/" data-lang="zh-CN"
+    data-loading-text="正在连接评论服务…"
+    data-ready-text="评论框已载入。请在下方查看讨论或登录参与。"
+    data-empty-text="这篇笔记尚无讨论，首次提交留言后会自动创建。"
+    data-error-text="评论区出现错误或连接超时。请查看下方提示、刷新重试，或通过 GitHub 讨论入口查看。"
+    data-discussion-link-text="在 GitHub 查看本篇讨论">
+    <h2 id="comments-title">评论与提问</h2>
+    <p class="site-comments-intro">使用 GitHub 账户留言、提问或勘误。内容公开保存于 GitHub Discussions；回复提醒由个人 GitHub 通知设置决定。</p>
+    <p class="site-comments-status" role="status" aria-live="polite">滚动到这里后加载评论。</p>
+    <p><a class="site-comments-link" href="https://github.com/PeterBenjaminZhu/peterbenjaminzhu.github.io/discussions/categories/website-notes" target="_blank" rel="noopener noreferrer">在 GitHub 查看网站讨论分类</a></p>
+    <div id="giscus-comments" class="giscus"></div>
+    <noscript><p>评论需要 JavaScript。你也可以通过上方链接访问 GitHub 讨论分类。</p></noscript>
+  </section>
+  
+  <script defer src="/js/comments.min.549eb599f43e88a559283c161bbcfdf528438c4a6d6708b10e7b43208c31b132447e7bd66ca29c4e6df42e7cee619d0d363f40db1eb7b5c5735c487a83c43d78.js" integrity="sha512-VJ61mfQ&#43;iKVZKDwWG7z99ShDjEptZwixDntDIIwxsTJEfnvWbKKcTm30LnzuYZ0NNj9A2x63tcVzXEh6g8Q9eA=="></script>
+
+
+      </div>
+      
+        <aside class="site-page-toc">
+          <details class="site-toc-directory toc" open>
+            <summary>本页目录</summary>
+            <nav id="TableOfContents">
+  <ul>
+    <li><a href="#阅读路径先修知识与全篇约定">阅读路径、先修知识与全篇约定</a></li>
+    <li><a href="#第一章对称性的基本概念与数学基础">第一章：对称性的基本概念与数学基础</a>
+      <ul>
+        <li><a href="#11-从球正方形和实验规律出发">1.1 从球、正方形和实验规律出发</a></li>
+        <li><a href="#12-主动被动与坐标变换">1.2 主动、被动与坐标变换</a></li>
+        <li><a href="#13-为什么保持长度导出正交矩阵">1.3 为什么保持长度导出正交矩阵</a></li>
+        <li><a href="#14-o3-与-so3">1.4 O(3) 与 SO(3)</a></li>
+        <li><a href="#本章总结与核心公式">本章总结与核心公式</a></li>
+      </ul>
+    </li>
+    <li><a href="#第二章数学中的镜像反射">第二章：数学中的镜像反射</a>
+      <ul>
+        <li><a href="#21-二维镜像与坐标轴">2.1 二维镜像与坐标轴</a></li>
+        <li><a href="#22-任意平面的反射从投影完整构造">2.2 任意平面的反射：从投影完整构造</a></li>
+        <li><a href="#23-三个坐标平面及实例">2.3 三个坐标平面及实例</a></li>
+        <li><a href="#本章总结与核心公式-1">本章总结与核心公式</a></li>
+      </ul>
+    </li>
+    <li><a href="#第三章中心对称与空间反演">第三章：中心对称与空间反演</a>
+      <ul>
+        <li><a href="#31-中心点矩阵与维数">3.1 中心点、矩阵与维数</a></li>
+        <li><a href="#32-三个互相垂直的镜面反射">3.2 三个互相垂直的镜面反射</a></li>
+        <li><a href="#本章总结与核心公式-2">本章总结与核心公式</a></li>
+      </ul>
+    </li>
+    <li><a href="#第四章物理中的镜像对称与宇称">第四章：物理中的镜像对称与宇称</a>
+      <ul>
+        <li><a href="#41-从几何映射到动力学">4.1 从几何映射到动力学</a></li>
+        <li><a href="#42-量子态上的宇称算符">4.2 量子态上的宇称算符</a></li>
+        <li><a href="#43-宇称守恒与时间演化的等价条件">4.3 宇称守恒与时间演化的等价条件</a></li>
+        <li><a href="#44-完整实例一维谐振子">4.4 完整实例：一维谐振子</a></li>
+        <li><a href="#本章总结与核心公式-3">本章总结与核心公式</a></li>
+      </ul>
+    </li>
+    <li><a href="#第五章极向量轴向量与赝标量">第五章：极向量、轴向量与赝标量</a>
+      <ul>
+        <li><a href="#51-用变换规律定义而不是用箭头外观区分">5.1 用变换规律定义，而不是用箭头外观区分</a></li>
+        <li><a href="#52-叉乘变换的逐步推导">5.2 叉乘变换的逐步推导</a></li>
+        <li><a href="#53-从洛伦兹力推导-e-和-b">5.3 从洛伦兹力推导 E 和 B</a></li>
+        <li><a href="#54-点积也可能是赝标量">5.4 点积也可能是赝标量</a></li>
+        <li><a href="#本章总结与核心公式-4">本章总结与核心公式</a></li>
+      </ul>
+    </li>
+    <li><a href="#第六章宇称破缺及其物理实验">第六章：宇称破缺及其物理实验</a>
+      <ul>
+        <li><a href="#61-历史问题究竟是什么">6.1 历史问题究竟是什么</a></li>
+        <li><a href="#62-为什么要极化原子核">6.2 为什么要极化原子核</a></li>
+        <li><a href="#63-逐量做宇称变换">6.3 逐量做宇称变换</a></li>
+        <li><a href="#64-对基本相互作用与-cpcpt-的含义">6.4 对基本相互作用与 CP、CPT 的含义</a></li>
+        <li><a href="#本章总结与核心公式-5">本章总结与核心公式</a></li>
+      </ul>
+    </li>
+    <li><a href="#第七章几何手性与数学上的手性">第七章：几何手性与数学上的手性</a>
+      <ul>
+        <li><a href="#71-左右手为什么不能靠搬动重合">7.1 左右手为什么不能靠搬动重合</a></li>
+        <li><a href="#72-三重积是有向体积">7.2 三重积是有向体积</a></li>
+        <li><a href="#73-分子螺旋与对称规律">7.3 分子、螺旋与对称规律</a></li>
+        <li><a href="#本章总结与核心公式-6">本章总结与核心公式</a></li>
+      </ul>
+    </li>
+    <li><a href="#第八章相对论性量子力学中的手性">第八章：相对论性量子力学中的手性</a>
+      <ul>
+        <li><a href="#81-从能动关系到狄拉克方程">8.1 从能动关系到狄拉克方程</a></li>
+        <li><a href="#82-明确写出手性表象">8.2 明确写出手性表象</a></li>
+        <li><a href="#83-gamma5-的代数不能只背对角形式">8.3 gamma5 的代数：不能只背对角形式</a></li>
+        <li><a href="#84-投影算符及其全部基本性质">8.4 投影算符及其全部基本性质</a></li>
+        <li><a href="#85-质量耦合与-weyl-方程">8.5 质量耦合与 Weyl 方程</a></li>
+        <li><a href="#86-表象变化不改变物理内容">8.6 表象变化不改变物理内容</a></li>
+        <li><a href="#本章总结与核心公式-7">本章总结与核心公式</a></li>
+      </ul>
+    </li>
+    <li><a href="#第九章宇称变换如何交换左右手性">第九章：宇称变换如何交换左右手性？</a>
+      <ul>
+        <li><a href="#91-只换坐标为什么不够">9.1 只换坐标为什么不够</a></li>
+        <li><a href="#92-投影交换的逐步推导">9.2 投影交换的逐步推导</a></li>
+        <li><a href="#93-为什么适当洛伦兹变换不这样交换">9.3 为什么适当洛伦兹变换不这样交换</a></li>
+        <li><a href="#本章总结与核心公式-8">本章总结与核心公式</a></li>
+      </ul>
+    </li>
+    <li><a href="#第十章手性与螺旋度的区别">第十章：手性与螺旋度的区别</a>
+      <ul>
+        <li><a href="#101-自旋相对于动量的投影">10.1 自旋相对于动量的投影</a></li>
+        <li><a href="#102-正能粒子用平面波推导质量依赖">10.2 正能粒子：用平面波推导质量依赖</a></li>
+        <li><a href="#103-自由演化与洛伦兹变换">10.3 自由演化与洛伦兹变换</a></li>
+        <li><a href="#104-反粒子必须区分场系数旋量和-fock-态">10.4 反粒子：必须区分场、系数旋量和 Fock 态</a></li>
+        <li><a href="#本章总结与核心公式-9">本章总结与核心公式</a></li>
+      </ul>
+    </li>
+    <li><a href="#第十一章标准模型中的手性弱相互作用">第十一章：标准模型中的手性弱相互作用</a>
+      <ul>
+        <li><a href="#111-v-a-的含义与推导">11.1 V-A 的含义与推导</a></li>
+        <li><a href="#112-左右手的规范表示到底差在哪里">11.2 左右手的规范表示到底差在哪里</a></li>
+        <li><a href="#113-一个可比的过程β-衰变与它的宇称像">11.3 一个可比的过程：β 衰变与它的宇称像</a></li>
+        <li><a href="#114-为什么电子质量需要-higgs">11.4 为什么电子质量需要 Higgs</a></li>
+        <li><a href="#115-中微子三个问题分开回答">11.5 中微子：三个问题分开回答</a></li>
+        <li><a href="#本章总结与核心公式-10">本章总结与核心公式</a></li>
+      </ul>
+    </li>
+    <li><a href="#第十二章量子场论中的宇称与手性">第十二章：量子场论中的宇称与手性</a>
+      <ul>
+        <li><a href="#121-先固定场自变量与内禀宇称">12.1 先固定场、自变量与内禀宇称</a></li>
+        <li><a href="#122-共轭场怎样变换">12.2 共轭场怎样变换</a></li>
+        <li><a href="#123-五类双线性量的完整分类">12.3 五类双线性量的完整分类</a></li>
+        <li><a href="#124-从局部项到作用量">12.4 从局部项到作用量</a></li>
+        <li><a href="#本章总结与核心公式-11">本章总结与核心公式</a></li>
+      </ul>
+    </li>
+    <li><a href="#第十三章统一数学框架与概念关系">第十三章：统一数学框架与概念关系</a>
+      <ul>
+        <li><a href="#131-空间正交群怎样组织所有定向规律">13.1 空间正交群怎样组织所有定向规律</a></li>
+        <li><a href="#132-旋量需要的群比-so3-更细">13.2 旋量需要的群比 SO(3) 更细</a></li>
+        <li><a href="#133-对称性守恒量与自然界的选择">13.3 对称性、守恒量与自然界的选择</a></li>
+        <li><a href="#134-概念关系图">13.4 概念关系图</a></li>
+        <li><a href="#135-数学公式关系图">13.5 数学公式关系图</a></li>
+        <li><a href="#本章总结与核心公式-12">本章总结与核心公式</a></li>
+      </ul>
+    </li>
+    <li><a href="#第十四章综合比较与知识总结">第十四章：综合比较与知识总结</a>
+      <ul>
+        <li><a href="#141-定义数学对象与变换第一张对照表">14.1 定义、数学对象与变换：第一张对照表</a></li>
+        <li><a href="#142-物理意义实例与误区第二张对照表">14.2 物理意义、实例与误区：第二张对照表</a></li>
+        <li><a href="#143-核心公式清单与连续编号索引">14.3 核心公式清单与连续编号索引</a></li>
+        <li><a href="#144-用四个判断步骤避免混淆">14.4 用四个判断步骤避免混淆</a></li>
+        <li><a href="#本章总结与核心公式-13">本章总结与核心公式</a></li>
+      </ul>
+    </li>
+    <li><a href="#参考资料与来源定位">参考资料与来源定位</a>
+      <ul>
+        <li><a href="#教材延伸阅读">教材延伸阅读</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+          </details>
+        </aside>
+      
+    </section>
+  </article>
+
+        
+
+
+  
+
+
+
+
+
+
+
+
+
+
+<div
+  id="scroll-to-top"
+  class="fixed bottom-6 end-6 z-50 transform translate-y-4 opacity-0 duration-200">
+  <a
+    href="#the-top"
+    class="pointer-events-auto flex h-12 w-12 items-center justify-center rounded-full bg-neutral/50 text-xl text-neutral-700 hover:text-primary-600 dark:bg-neutral-800/50 dark:text-neutral dark:hover:text-primary-400"
+    aria-label="返回顶部"
+    title="返回顶部">
+    &uarr;
+  </a>
+</div>
+
+      </main><footer id="site-footer" class="py-10 print:hidden">
+  
+  
+  <div class="flex items-center justify-between">
+    
+    
+      <p class="text-sm text-neutral-500 dark:text-neutral-400">
+          &copy;
+          2026
+          Peter Benjamin Zhu
+      </p>
+    
+
+    
+    
+      <p class="text-xs text-neutral-500 dark:text-neutral-400">
+        
+        
+        由 <a class="hover:underline hover:decoration-primary-400 hover:text-primary-500"
+          href="https://gohugo.io/" target="_blank" rel="noopener noreferrer">Hugo</a> &amp; <a class="hover:underline hover:decoration-primary-400 hover:text-primary-500"
+          href="https://blowfish.page/" target="_blank" rel="noopener noreferrer">Blowfish</a> 强力驱动
+      </p>
+    
+  </div>
+  
+  
+    
+
+  
+</footer>
+<div id="search-wrapper" class="site-search-wrapper invisible" role="dialog" aria-modal="true" aria-label="站内搜索" data-url="/" data-empty="没有找到相关内容。" data-prompt="输入关键词，查找标题与正文。" data-error="搜索索引加载失败，请刷新后重试。">
+  <div id="search-modal" class="site-search-modal">
+    <header class="site-search-header">
+      <form role="search">
+        <label class="sr-only" for="search-query">站内搜索</label>
+        <input type="search" id="search-query" placeholder="搜索标题与正文…" autocomplete="off">
+      </form>
+      <button id="close-search-button" type="button" aria-label="关闭搜索"><span class="relative block icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><path fill="currentColor" d="M310.6 361.4c12.5 12.5 12.5 32.75 0 45.25C304.4 412.9 296.2 416 288 416s-16.38-3.125-22.62-9.375L160 301.3L54.63 406.6C48.38 412.9 40.19 416 32 416S15.63 412.9 9.375 406.6c-12.5-12.5-12.5-32.75 0-45.25l105.4-105.4L9.375 150.6c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L160 210.8l105.4-105.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-105.4 105.4L310.6 361.4z"/></svg>
+</span></button>
+    </header>
+    <div id="search-tag-filter" class="site-search-tag-filter hidden" data-label="标签">
+      <span id="search-tag-label"></span>
+      <button id="clear-search-tag" type="button">清除标签筛选</button>
+    </div>
+    <p id="search-status" role="status" aria-live="polite">输入关键词，查找标题与正文。</p>
+    <ul id="search-results"></ul>
+    <footer class="site-search-footer">Esc 关闭 · ↑ ↓ 选择 · Enter 打开</footer>
+  </div>
+</div>
+
+    </div>
+    
+  </body>
+  
+  
+</html>
